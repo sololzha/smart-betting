@@ -128,12 +128,7 @@
     penche = true;
     viser(.5 + Math.max(-1, Math.min(1, e.gamma / 35)) * .9, .5 + Math.max(-1, Math.min(1, (e.beta - 45) / 35)) * .9);
   };
-  if (typeof DeviceOrientationEvent !== 'undefined') {
-    if (DeviceOrientationEvent.requestPermission) {
-      // l'iPhone exige un accord, donné après un appui sur le menu
-      document.querySelector('.menu').addEventListener('click', () => DeviceOrientationEvent.requestPermission()
-        .then(reponse => { if (reponse === 'granted') addEventListener('deviceorientation', incliner); }).catch(() => {}), {once: true});
-    } else addEventListener('deviceorientation', incliner);
-  }
+  // L'iPhone redemanderait l'accès au capteur à chaque ouverture : l'inclinaison ne sert que là où elle est libre.
+  if (typeof DeviceOrientationEvent !== 'undefined' && !DeviceOrientationEvent.requestPermission) addEventListener('deviceorientation', incliner);
   window.verre(document.querySelector('.menu'));
 }
