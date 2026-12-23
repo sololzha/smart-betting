@@ -136,13 +136,20 @@
     return bouton;
   }
 
+  // le score vu en direct, sinon celui que le site connaît déjà
+  const scoreDe = m => direct.de(m) ?? (m.score ? {etat: 'fini', buts: m.score.split('-').map(Number)} : null);
+  function moment(match, balise = 'span') {
+    const d = scoreDe(match);
+    if (d?.etat === 'direct') return el(balise, {class: 'heure en-direct'}, d.minute);
+    return el(balise, {class: 'heure'}, d?.etat === 'fini' ? 'Fini' : d?.etat === 'reporte' ? 'Reporté' : match.instant ? heure.format(match.instant) : '–');
+  }
   function rangee(match) {
-    const p = match.pronostic, choisie = CHOISIE[p?.marche];
+    const p = match.pronostic, choisie = CHOISIE[p?.marche], d = scoreDe(match);
     const bouton = el('button', {type: 'button', class: 'match', 'data-cle': cle(match), clic: evenement => ouvrir(match, evenement.currentTarget)},
-      el('span', {class: 'heure'}, match.instant ? heure.format(match.instant) : '–'),
-      el('span', {class: 'equipes'}, ...[['dom', match.domicile], ['ext', match.exterieur]].map(([cote, nom]) =>
-        el('span', {class: choisie === cote ? 'equipe choisie' : 'equipe'}, blason(nom), el('span', {}, nom)))),
-      p && el('span', {class: 'avis'}, note(p), el('span', {}, VERBE[p.marche] ?? p.texte)));
+      moment(match),
+      el('span', {class: 'equipes'}, ...[['dom', match.domicile], ['ext', match.exterieur]].map(([cote, nom], i) =>
+        el('span', {class: choisie === cote ? 'equipe choisie' : 'equipe'}, blason(nom), el('span', {}, nom), d?.buts && d.etat !== 'reporte' ? el('b', {class: 'but'}, String(d.buts[i])) : null))),
+      p && el('span', {class: 'avis'}, d?.etat === 'fini' ? el('b', {class: direct.verdict(p.marche, d.buts) ? 'score fort' : 'score rate'}, direct.verdict(p.marche, d.buts) ? 'Juste' : 'Raté') : note(p), el('span', {}, VERBE[p.marche] ?? p.texte)));
     return el('div', {class: 'ligne'}, bouton, p && boutonSuivre(match, false));
   }
   const pays = div => el('i', {class: `pays ${div.replace(/\d/, '')}`, 'aria-hidden': 'true'});
@@ -180,7 +187,9 @@
     const muets = visibles.filter(m => !m.pronostic).sort((a, b) => (a.instant ?? 0) - (b.instant ?? 0));
     const blocs = retenus.length ? parLigue(retenus) : [el('p', {class: 'carte vide'}, matchs.length ? 'Aucun match assez clair ce jour-là.' : 'Aucun match dans les prochains jours.')];
     if (muets.length) blocs.push(el('details', {}, el('summary', {}, `${muets.length} match${muets.length > 1 ? 's' : ''} sans pronostic`), ...parLigue(muets)));
+    const deplie = $('liste').querySelector(':scope > details')?.open;
     $('liste').replaceChildren(...blocs);
+    if (deplie && $('liste').querySelector(':scope > details')) $('liste').querySelector(':scope > details').open = true;
 
     if (grandEcran.matches) {
       const garde = visibles.find(m => cle(m) === vue.choisi) ?? retenus[0] ?? visibles[0];
@@ -189,6 +198,7 @@
   }
 
   function selectionner(match) {
+    const meme = vue.choisi === cle(match);
     vue.choisi = cle(match);
     for (const bouton of document.querySelectorAll('[data-cle]')) {
       if (bouton.dataset.cle === vue.choisi) bouton.setAttribute('aria-current', 'true'); else bouton.removeAttribute('aria-current');
@@ -203,7 +213,7 @@
     $('detail').replaceChildren(
       verre(el('button', {type: 'button', class: 'fermer', 'aria-label': 'Fermer', clic: fermer}, dessin('M7 7l10 10M17 7L7 17'))),
       el('div', {class: 'barre'}, pays(match.div), match.championnat),
-      el('div', {class: 'affiche'}, el('span', {}, blason(match.domicile), match.domicile), el('b', {}, match.instant ? heure.format(match.instant) : '–'),
+      el('div', {class: 'affiche'}, el('span', {}, blason(match.domicile), match.domicile), el('div', {class: 'tableau'}, scoreDe(match)?.buts && scoreDe(match).etat !== 'reporte' ? el('b', {}, scoreDe(match).buts.join(' – ')) : null, moment(match, scoreDe(match) ? 'span' : 'b')),
         el('span', {}, blason(match.exterieur), match.exterieur)),
       p ? el('div', {class: 'carte texte'}, el('div', {class: 'verdict'}, el('h2', {}, p.texte), note(p)), ...p.raisons.map(r => el('p', {}, r)),
           el('h3', {}, 'Le risque'), el('p', {}, p.risque), boutonSuivre(match, true))
@@ -213,7 +223,7 @@
           duel('Points par match', 'points_match'), duel('Buts marqués', 'marques'), duel('Buts encaissés', 'encaisses', true), duel('Tirs cadrés', 'tirs_cadres')))),
       ...(marches.length ? [el('div', {class: 'carte'}, el('h3', {}, 'Autres possibilités'), ...marches.slice(0, 4),
         el('details', {}, el('summary', {}, 'Voir tout'), ...marches.slice(4)))] : []));
-    $('detail').scrollTop = 0;
+    if (!meme) $('detail').scrollTop = 0;
   }
   function ouvrir(match, bouton) {
     selectionner(match);
@@ -239,11 +249,11 @@
   const cal = {jours: new Map(), mois: null, jour: null, lancement: null};
 
   function rangeeReglee(l) {
-    const choisie = CHOISIE[l.marche], buts = l.score?.split('-') ?? ['', ''];
+    const vif = l.juste === null ? direct.de(l) : null, choisie = CHOISIE[l.marche], buts = l.score?.split('-') ?? vif?.buts ?? ['', ''];
     return el('div', {class: 'match regle'},
       el('span', {class: 'equipes'}, ...[['dom', l.domicile], ['ext', l.exterieur]].map(([cote, nom], i) =>
         el('span', {class: choisie === cote ? 'equipe choisie' : 'equipe'}, blason(nom), el('span', {}, nom), el('b', {class: 'but'}, buts[i])))),
-      el('span', {class: 'avis'}, el('b', {class: l.juste === null ? 'score' : l.juste ? 'score fort' : 'score rate'}, l.juste === null ? 'À venir' : l.juste ? 'Juste' : 'Raté'),
+      el('span', {class: 'avis'}, el('b', {class: l.juste === null ? 'score' : l.juste ? 'score fort' : 'score rate'}, l.juste === null ? vif?.etat === 'direct' ? vif.minute : vif?.etat === 'reporte' ? 'Reporté' : 'À venir' : l.juste ? 'Juste' : 'Raté'),
         el('span', {}, VERBE[l.marche] ?? l.texte)));
   }
   function changerMois(pas) {
@@ -317,26 +327,33 @@
     if (!derniersBillets) return;
     const [liste, bilan] = derniersBillets, entier = new Intl.NumberFormat('fr-FR');
     const complets = liste.map(t => ({...t, paris: t.matchs.map(p => matchs.find(m => m.domicile === p.domicile && m.exterieur === p.exterieur)).filter(m => m?.pronostic)}))
-      .filter(t => t.paris.length === t.matchs.length && !t.paris.some(commence));
+      .filter(t => t.paris.length === t.matchs.length)
+      .sort((a, b) => a.paris.some(commence) - b.paris.some(commence) || b.confiance - a.confiance);
     if (!complets.length) {
       $('tickets').replaceChildren(el('p', {class: 'carte vide'}, 'Pas de ticket assez sûr pour les prochains jours. Mieux vaut attendre.'));
       return;
     }
+    const bilanBillet = t => {
+      const sorts = t.paris.map(m => { const d = scoreDe(m); return d?.etat === 'fini' ? direct.verdict(m.pronostic.marche, d.buts) : null; });
+      if (sorts.includes(false)) return el('p', {}, 'Ticket', el('b', {}, 'Perdu'));
+      if (sorts.every(Boolean)) return el('p', {}, 'Ticket', el('b', {}, 'Gagné'));
+      return el('p', {}, t.paris.some(commence) ? 'En cours' : 'Confiance', el('b', {}, pct.format(t.confiance)));
+    };
     // deux moitiés détachables, une par match, aux couleurs de l'équipe choisie
     const moitie = (t, m, haut) => {
       const cote = CHOISIE[m.pronostic.marche], choisie = cote === 'ext' ? m.exterieur : m.domicile, autre = cote === 'ext' ? m.domicile : m.exterieur;
       return habiller(el('div', {class: `moitie ${haut ? 'haut' : 'bas'}`}, el('i', {class: 'motif', 'aria-hidden': 'true'}), el('i', {class: 'reflet', 'aria-hidden': 'true'}), el('i', {class: 'grain', 'aria-hidden': 'true'}),
         haut ? el('div', {class: 'entete'}, el('span', {}, 'Ticket'), el('p', {}, majuscule(jourLong.format(enDate(m.jour))))) : null,
         el('div', {class: 'pari'}, blason(choisie, true), el('div', {}, el('h2', {}, m.pronostic.texte),
-          el('p', {}, `${cote ? `Contre ${autre}` : `${m.domicile} – ${m.exterieur}`}, ${m.instant ? heure.format(m.instant) : 'heure à fixer'}`))),
-        haut ? null : el('div', {class: 'pied'}, el('p', {}, 'Confiance', el('b', {}, pct.format(t.confiance))), el('span', {class: 'code', 'aria-hidden': 'true'}))), choisie);
+          el('p', {}, `${cote ? `Contre ${autre}` : `${m.domicile} – ${m.exterieur}`}, ${(d => d?.etat === 'fini' || d?.etat === 'direct' ? `${d.buts.join('–')}${d.minute && d.etat === 'direct' ? `, ${d.minute}` : ''}` : m.instant ? heure.format(m.instant) : 'heure à fixer')(scoreDe(m))}`))),
+        haut ? null : el('div', {class: 'pied'}, bilanBillet(t), el('span', {class: 'code', 'aria-hidden': 'true'}))), choisie);
     };
     const fiches = complets.map((t, i) => el('article', {class: 'billet', 'aria-label': `Ticket ${i + 1} sur ${complets.length}`}, ...t.paris.map((m, k) => moitie(t, m, k === 0))));
     const piste = el('div', {class: 'piste', tabindex: 0, role: 'group', 'aria-label': 'Tickets, à faire glisser'}, ...fiches);
     const points = complets.map((_, i) => el('button', {type: 'button', 'aria-label': `Voir le ticket ${i + 1}`, clic: () => aller(i)}));
     const suivre = el('button', {type: 'button', class: 'suivre large'}, caseACocher(), el('span'));
     const complet = () => complets[billetVu].paris.every(suivi);
-    const etat = () => { suivre.setAttribute('aria-pressed', String(complet())); suivre.lastChild.textContent = complet() ? 'Paris suivis' : `Suivre ces ${complets[billetVu].paris.length} paris`; };
+    const etat = () => { suivre.setAttribute('aria-pressed', String(complet())); suivre.disabled = complets[billetVu].paris.some(commence); suivre.lastChild.textContent = complet() ? 'Paris suivis' : suivre.disabled ? 'Matchs commencés' : `Suivre ces ${complets[billetVu].paris.length} paris`; };
     suivre.addEventListener('click', () => { const cible = !complet(); for (const m of complets[billetVu].paris) if (Boolean(suivi(m)) !== cible) basculer(m); etat(); });
     const centre = i => fiches[i].offsetLeft + fiches[i].offsetWidth / 2 - piste.clientWidth / 2;
     const aller = (i, doux = true) => piste.scrollTo({left: centre(Math.min(Math.max(i, 0), fiches.length - 1)), behavior: doux && !calme.matches ? 'smooth' : 'instant'});
@@ -471,6 +488,25 @@
     profil();
   }
 
+  // Direct : une lecture par minute quand un match suivi par l'application se joue, sinon rien.
+  let registre = [], bilanSaisons = null;
+  const aSurveiller = () => matchs.filter(m => !m.score);
+  function reporterScores() {
+    for (const l of registre) {
+      const d = l.juste === null && direct.de(l);
+      if (d && d.etat === 'fini') { l.score = d.buts.join('-'); l.juste = direct.verdict(l.marche, d.buts); }
+    }
+    regler(registre);
+  }
+  async function suivreLeDirect() {
+    if (document.hidden || !bilanSaisons || !await direct.lire(direct.aSuivre(aSurveiller()))) return;
+    reporterScores();
+    afficher();
+    resultats(registre, bilanSaisons);
+    billets();
+    profil();
+  }
+
   const VUES = ['matchs', 'ticket', 'resultats', 'profil'];
   function montrer(nom) {
     fermer();
@@ -505,11 +541,15 @@
         const instant = m.coup_d_envoi ? new Date(m.coup_d_envoi) : null;
         return {...m, instant, jour: instant ? cleJour.format(instant) : m.date};
       }).filter(m => m.jour >= cleJour.format(new Date()));
-      $('etat').textContent = `Mis à jour le ${dateCourte.format(enDate(donnees.mis_a_jour))}`;
+      const instant = await lire('heure').then(h => new Date(h.instant), () => null);
+      $('etat').textContent = `Analyse de l’IA : ${dateCourte.format(instant ?? enDate(donnees.mis_a_jour))}${instant ? ` à ${heure.format(instant)}` : ''}`;
       const age = Math.floor((enDate(cleJour.format(new Date())) - enDate(donnees.mis_a_jour)) / 864e5);
       $('retard').hidden = age < 2;
       $('retard').textContent = `Pronostics pas à jour depuis ${age} jours. Ne t’y fie pas pour l’instant.`;
-      regler(journal);
+      registre = journal;
+      bilanSaisons = fiabilite;
+      await direct.lire(direct.aSuivre(aSurveiller()));
+      reporterScores();
       afficher();
       resultats(journal, fiabilite);
       billets(pronostics.tickets ?? [], fiabilite.tickets);
@@ -534,6 +574,8 @@
   });
   grandEcran.addEventListener('change', () => { fermer(); if (donnees) afficher(); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) charger(); });
+  setInterval(suivreLeDirect, 6e4);
+  setInterval(() => { if (!document.hidden) charger(); }, 9e5);
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { appliquerTheme(garde.lire('theme', 'auto')); redessiner(); });
   profil();

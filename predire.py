@@ -111,11 +111,23 @@ def figer(fiches, fichier):
             fiche["pronostic"] = {cle: ligne[cle] for cle in ("marche", "texte", "confiance", "niveau", "raisons", "risque")}
 
 
-def tickets(fiches):
-    """Des tickets de deux matchs du même jour, seulement s'ils sont assez sûrs."""
-    sortie = []
+def garder(fiches, anciennes, matchs, aujourd_hui):
+    """Un match du jour reste affiché quand il est terminé, avec son score."""
+    presents, joues = {(f["domicile"], f["exterieur"]) for f in fiches}, {(m["dom"], m["ext"], m["jour"].isoformat()): m for m in matchs[-3000:]}
+    for f in anciennes:
+        if f["date"] >= aujourd_hui.isoformat() and (f["domicile"], f["exterieur"]) not in presents:
+            match = joues.get((f["domicile"], f["exterieur"], f["date"]))
+            if match:
+                fiches.append({**f, "score": "{}-{}".format(*match["buts"])})
+
+
+def tickets(fiches, anciens=()):
+    """Des tickets de deux matchs du même jour, assez sûrs. Un ticket déjà publié ne change plus."""
+    presents = {(f["domicile"], f["exterieur"]) for f in fiches if f["pronostic"]}
+    sortie = [t for t in anciens if all((m["domicile"], m["exterieur"]) in presents for m in t["matchs"])]
+    pris = {(m["domicile"], m["exterieur"]) for t in sortie for m in t["matchs"]}
     for jour in sorted({f["date"] for f in fiches}):
-        retenues = [f for f in fiches if f["date"] == jour and f["pronostic"]]
+        retenues = [f for f in fiches if f["date"] == jour and f["pronostic"] and not f.get("score") and (f["domicile"], f["exterieur"]) not in pris]
         for positions, confiance in composer_tickets([f["pronostic"]["confiance"] for f in retenues]):
             sortie.append({"date": jour, "confiance": round(confiance, 3),
                            "matchs": [{"domicile": retenues[i]["domicile"], "exterieur": retenues[i]["exterieur"]} for i in positions]})
@@ -143,7 +155,7 @@ def tenir_journal(fichier, fiches, matchs, aujourd_hui):
 def copie_locale(dossier):
     """Les mêmes données en script, pour ouvrir le site par double-clic."""
     contenu = {nom: json.loads((dossier / f"{nom}.json").read_text(encoding="utf-8"))
-               for nom in ("pronostics", "journal", "fiabilite") if (dossier / f"{nom}.json").exists()}
+               for nom in ("pronostics", "journal", "fiabilite", "heure") if (dossier / f"{nom}.json").exists()}
     (dossier / "local.js").write_text("window.DONNEES = " + json.dumps(contenu, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
 
 
@@ -170,9 +182,13 @@ def main():
     options.sortie.mkdir(parents=True, exist_ok=True)
     bilan = tenir_journal(options.sortie / "journal.json", fiches, matchs, aujourd_hui)
     figer(fiches, options.sortie / "journal.json")
+    publie = options.sortie / "pronostics.json"
+    ancien = {"tickets": [], "matchs": [], **(json.loads(publie.read_text(encoding="utf-8")) if publie.exists() else {})}
+    garder(fiches, ancien["matchs"], matchs, aujourd_hui)
+    (options.sortie / "heure.json").write_text(json.dumps({"instant": datetime.now(timezone.utc).isoformat(timespec="seconds")}), encoding="utf-8")
     (options.sortie / "pronostics.json").write_text(json.dumps(
         {"mis_a_jour": aujourd_hui.isoformat(), "dernier_match_connu": matchs[-1]["jour"].isoformat(),
-         "bilan": {"regles": len(bilan), "justes": sum(bilan)}, "tickets": tickets(fiches), "matchs": fiches}, ensure_ascii=False, indent=1), encoding="utf-8")
+         "bilan": {"regles": len(bilan), "justes": sum(bilan)}, "tickets": tickets(fiches, ancien["tickets"]), "matchs": fiches}, ensure_ascii=False, indent=1), encoding="utf-8")
     copie_locale(options.sortie)
     print(f"{len(fiches)} matchs étudiés, {sum(f['pronostic'] is not None for f in fiches)} pronostics retenus.\n")
     for f in fiches:

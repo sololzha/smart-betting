@@ -5,9 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '23 5 * * *'
-    - cron: '41 15 * * *'
-    - cron: '52 21 * * *'
+    - cron: '17 5-23 * * *'     # chaque heure, de 6 h 17 à 0 h 17 en hiver à Paris
 
 concurrency:
   group: foot-ia

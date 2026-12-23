@@ -1,5 +1,6 @@
 """Charge les matchs de foot (format football-data.co.uk) : data/<saison>/<division>.csv."""
 import csv
+import time
 import urllib.request
 from datetime import date, datetime
 from pathlib import Path
@@ -86,7 +87,10 @@ def telecharger(dossier: Path = DOSSIER, depuis: int = 2009, aujourd_hui: date |
             code = code_saison(annee)
             cibles.append((f"{SITE}/mmz4281/{code}/{div}.csv", dossier / code / f"{div}.csv", annee == en_cours))
     for adresse, fichier, renouveler in cibles:
-        if fichier.exists() and not renouveler:
+        frais = fichier.exists() and time.time() - fichier.stat().st_mtime < 36000     # inutile de redemander avant dix heures
+        if fichier.exists() and (not renouveler or frais):
+            calendrier |= fichier.name == "fixtures.csv"
+            renouveles += renouveler and fichier.name != "fixtures.csv"
             continue
         fichier.parent.mkdir(parents=True, exist_ok=True)
         try:

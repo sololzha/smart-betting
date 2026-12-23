@@ -1,6 +1,7 @@
 """python -m unittest"""
 import io
 import json
+import os
 import unittest
 from datetime import date, timedelta
 from pathlib import Path
@@ -13,7 +14,7 @@ import donnees
 import espn
 from cerveau import reponses
 from connaissance import etudier
-from predire import figer, tenir_journal
+from predire import figer, garder, tenir_journal, tickets
 from strategie import choisir, composer_tickets, resultat
 
 
@@ -68,6 +69,15 @@ class Tests(unittest.TestCase):
         self.assertEqual(composer_tickets([.83, .73]), [])   # 61 % ensemble : pas assez sûr
         self.assertEqual(composer_tickets([.95]), [])
 
+    def test_jour_en_cours(self):
+        jour = date(2026, 12, 26)
+        f = lambda n, c: {"date": jour.isoformat(), "domicile": n, "exterieur": n + "2", "pronostic": {"confiance": c}}
+        publies = tickets([f("A", .9), f("B", .85)])
+        fiches = [f("B", .85), f("C", .95), f("D", .8)]             # A est terminé, C et D arrivent
+        garder(fiches, [f("A", .9)], [match(jour, "A", "A2", (1, 0))], jour)
+        self.assertEqual(fiches[-1]["score"], "1-0")
+        self.assertEqual([[m["domicile"] for m in t["matchs"]] for t in tickets(fiches, publies)], [["A", "B"], ["C", "D"]])
+
     def test_journal_fige_puis_regle(self):
         jour = date(2026, 1, 3)
         fiche = lambda c: {"date": jour.isoformat(), "championnat": "Ligue 1", "domicile": "A", "exterieur": "B", "pronostic": {"marche": "1X", "confiance": c}}
@@ -94,6 +104,11 @@ class Tests(unittest.TestCase):
         with TemporaryDirectory() as dossier, patch("urllib.request.urlopen", ouvrir), patch("builtins.print"):
             donnees.telecharger(Path(dossier), 2024, date(2026, 1, 4))
             premier = len(vus)
+            donnees.telecharger(Path(dossier), 2024, date(2026, 1, 4))
+            self.assertEqual(len(vus) - premier, 2)            # tout est frais, sauf les deux échecs retentés
+            del vus[premier:]
+            for fichier in Path(dossier).rglob("*.csv"):
+                os.utime(fichier, (0, 0))
             donnees.telecharger(Path(dossier), 2024, date(2026, 1, 4))
             self.assertEqual((premier, len(donnees.charger(Path(dossier)))), (33, 1))
             self.assertIn("https://www.football-data.co.uk/mmz4281/2526/F1.csv", vus)
