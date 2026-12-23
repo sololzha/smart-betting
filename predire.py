@@ -9,6 +9,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 
 import donnees
+import espn
 from cerveau import Cerveau, reponses
 from connaissance import NOMS, etudier
 from strategie import choisir, composer_ticket, libelle, propositions, resultat
@@ -154,12 +155,16 @@ def main():
     analyse.add_argument("--jours", type=int, default=4, help="au-delà, la forme aura changé avant le match")
     analyse.add_argument("--hors-ligne", action="store_true", help="ne télécharge rien")
     options = analyse.parse_args()
-    aujourd_hui = date.today()
+    aujourd_hui, recents = date.today(), None
     if not options.hors_ligne:
-        if not donnees.telecharger(options.data):
+        saisons, calendrier = donnees.telecharger(options.data)
+        recents = espn.lire(aujourd_hui, apres=options.jours)
+        if not saisons or (recents is None and not calendrier):
             raise SystemExit("Les matchs récents n'ont pas pu être téléchargés : rien n'est publié, l'ancienne version reste en place.")
-    matchs = donnees.charger(options.data)
-    prochains = [m for m in donnees.a_venir(options.data, aujourd_hui) if m["jour"] <= aujourd_hui + timedelta(days=options.jours)]
+    matchs, prochains = donnees.charger(options.data), donnees.a_venir(options.data, aujourd_hui)
+    if recents:
+        matchs, prochains = espn.fusionner(matchs, prochains, recents)
+    prochains = [m for m in prochains if aujourd_hui <= m["jour"] <= aujourd_hui + timedelta(days=options.jours)]
     if not matchs:
         raise SystemExit("Aucun historique trouvé : vérifie la connexion ou le dossier de données.")
     fiches = pronostiquer(matchs, prochains) if prochains else []

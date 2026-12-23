@@ -9,11 +9,12 @@ Pronostique 16 championnats sans regarder les cotes, et s'abstient quand un matc
 
 Pour voir l'application sur ce PC : double-clic sur `site/index.html`.
 
-GitHub refait tout deux fois par jour (`.github/workflows/mise-a-jour.yml`). Si le téléchargement échoue, l'ancienne version reste en ligne.
+GitHub refait tout trois fois par jour (`.github/workflows/mise-a-jour.yml`). Si le téléchargement échoue, l'ancienne version reste en ligne.
 
 | Fichier | Rôle |
 |---|---|
 | `donnees.py` | télécharge et lit les matchs (football-data.co.uk) |
+| `espn.py` | calendrier et scores récents (ESPN, sans clé) |
 | `connaissance.py` | niveau, attaque, défense, forme, fatigue, classement, duels |
 | `cerveau.py` | six avis par question ; la confiance baisse s'ils divergent |
 | `strategie.py` | choisit le pronostic sûr le plus parlant ou s'abstient |

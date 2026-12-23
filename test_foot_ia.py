@@ -10,6 +10,7 @@ from unittest.mock import patch
 import numpy as np
 
 import donnees
+import espn
 from cerveau import reponses
 from connaissance import etudier
 from predire import figer, tenir_journal
@@ -43,6 +44,24 @@ class Tests(unittest.TestCase):
         self.assertIsNone(choisir([marque], 10, 10))
         self.assertIsNone(choisir([p(.69, .3)], 10, 10))
         self.assertIsNone(choisir([p(.95, .3)], 10, 2))
+
+    def test_espn(self):
+        def evenement(numero, jour, etat, score, dom="359", ext="364"):
+            stats = lambda n: [{"name": s, "displayValue": str(n)} for s in ("totalShots", "shotsOnTarget", "wonCorners")]
+            return {"id": numero, "date": f"{jour}T20:00Z", "status": {"type": {"name": etat, "state": "post" if score else "pre"}}, "competitions": [{"competitors": [
+                {"homeAway": "home", "score": str(score[0] if score else 0), "team": {"id": dom}, "statistics": stats(9)},
+                {"homeAway": "away", "score": str(score[1] if score else 0), "team": {"id": ext}, "statistics": stats(4)}]}]}
+        clubs = espn.noms()
+        self.assertEqual((clubs["359"], clubs["393"], len(clubs)), ("Arsenal", "Nott'm Forest", 306))
+        fini, prevu = (espn.traduire(evenement(*e), "E0", clubs) for e in (("1", "2026-12-20", "STATUS_FULL_TIME", (2, 1)), ("2", "2026-12-26", "STATUS_SCHEDULED", None, "364", "359")))
+        self.assertEqual((fini["dom"], fini["ext"], fini["buts"], fini["tirs"], fini["heure"]), ("Arsenal", "Liverpool", (2, 1), (9.0, 4.0), "20:00"))
+        self.assertIsNone(prevu["buts"])
+        self.assertIsNone(espn.traduire(evenement("3", "2026-12-26", "STATUS_POSTPONED", None), "E0", clubs))
+        ancien = {**fini, "jour": date(2026, 12, 21)}      # le même match, déjà dans l'historique à un jour près
+        with patch("builtins.print"):
+            self.assertEqual(len(espn.fusionner([ancien], [prevu], [fini, prevu])[0]), 1)
+            matchs, prochains = espn.fusionner([], [], [fini, prevu])
+        self.assertEqual((len(matchs), len(prochains)), (1, 1))
 
     def test_ticket(self):
         self.assertEqual(composer_ticket([.72, .9, .85])[0], (1, 2))

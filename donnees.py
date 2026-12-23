@@ -76,8 +76,8 @@ def a_venir(dossier: Path = DOSSIER, aujourd_hui: date | None = None) -> list[di
     return sorted(matchs, key=lambda m: (m["jour"], m["heure"], m["div"], m["dom"]))
 
 
-def telecharger(dossier: Path = DOSSIER, depuis: int = 2009, aujourd_hui: date | None = None) -> bool:
-    """Récupère l'historique une fois, puis la saison en cours et le calendrier. Faux si ces derniers n'ont pas pu être renouvelés."""
+def telecharger(dossier: Path = DOSSIER, depuis: int = 2009, aujourd_hui: date | None = None) -> tuple[bool, bool]:
+    """Récupère l'historique une fois, puis la saison en cours et le calendrier. Dit lesquels ont pu être renouvelés."""
     renouveles, calendrier = 0, False
     en_cours = saison_de(aujourd_hui or date.today())
     cibles = [(f"{SITE}/fixtures.csv", dossier / "fixtures.csv", True)]
@@ -99,4 +99,4 @@ def telecharger(dossier: Path = DOSSIER, depuis: int = 2009, aujourd_hui: date |
             fichier.write_bytes(contenu)
             calendrier |= fichier.name == "fixtures.csv"
             renouveles += renouveler and fichier.name != "fixtures.csv"
-    return calendrier and renouveles >= len(CHAMPIONNATS) // 2
+    return renouveles >= len(CHAMPIONNATS) // 2, calendrier
