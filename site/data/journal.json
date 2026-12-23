@@ -167,5 +167,233 @@
   "score": null,
   "juste": null,
   "div": "E0"
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Huddersfield",
+  "exterieur": "Blackpool",
+  "marche": "1X",
+  "texte": "Huddersfield ne perd pas",
+  "confiance": 0.886,
+  "niveau": "sûr",
+  "raisons": [
+   "Huddersfield a un niveau nettement supérieur sur la durée",
+   "Huddersfield prend 2,4 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Jupiler League",
+  "div": "B1",
+  "domicile": "Club Brugge",
+  "exterieur": "Charleroi",
+  "marche": "1X",
+  "texte": "Club Brugge ne perd pas",
+  "confiance": 0.873,
+  "niveau": "sûr",
+  "raisons": [
+   "Club Brugge a un niveau nettement supérieur sur la durée",
+   "Club Brugge marque 2,7 buts par match à domicile"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Jupiler League",
+  "div": "B1",
+  "domicile": "Standard",
+  "exterieur": "St. Gilloise",
+  "marche": "X2",
+  "texte": "St. Gilloise ne perd pas",
+  "confiance": 0.865,
+  "niveau": "sûr",
+  "raisons": [
+   "St. Gilloise a un niveau nettement supérieur sur la durée",
+   "St. Gilloise prend 2,6 points par match sur les 5 derniers"
+  ],
+  "risque": "Standard est en forme : 1,8 point par match sur les 5 derniers",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Luton",
+  "exterieur": "Bromley",
+  "marche": "1X",
+  "texte": "Luton ne perd pas",
+  "confiance": 0.864,
+  "niveau": "sûr",
+  "raisons": [
+   "Luton a un niveau nettement supérieur sur la durée",
+   "Bromley ne prend que 0,6 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Leicester",
+  "exterieur": "AFC Wimbledon",
+  "marche": "1X",
+  "texte": "Leicester ne perd pas",
+  "confiance": 0.815,
+  "niveau": "sûr",
+  "raisons": [
+   "Leicester a un niveau supérieur sur la durée",
+   "AFC Wimbledon ne prend que 0,8 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Scottish Premiership",
+  "div": "SC0",
+  "domicile": "Celtic",
+  "exterieur": "Motherwell",
+  "marche": "1",
+  "texte": "Celtic gagne",
+  "confiance": 0.804,
+  "niveau": "sûr",
+  "raisons": [
+   "Celtic a un niveau nettement supérieur sur la durée",
+   "Celtic prend 2,4 points par match sur les 5 derniers"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-27",
+  "championnat": "Primeira Liga",
+  "div": "P1",
+  "domicile": "Santa Clara",
+  "exterieur": "Estrela",
+  "marche": "1X",
+  "texte": "Santa Clara ne perd pas",
+  "confiance": 0.801,
+  "niveau": "sûr",
+  "raisons": [
+   "Santa Clara a un niveau supérieur sur la durée",
+   "Estrela encaisse 1,9 but par match à l’extérieur"
+  ],
+  "risque": "Santa Clara traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "Wolves",
+  "exterieur": "Swansea",
+  "marche": "1X",
+  "texte": "Wolves ne perd pas",
+  "confiance": 0.797,
+  "niveau": "solide",
+  "raisons": [
+   "Swansea encaisse 1,7 but par match à l’extérieur",
+   "Wolves marque 1,7 but par match à domicile"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-27",
+  "championnat": "Jupiler League",
+  "div": "B1",
+  "domicile": "Gent",
+  "exterieur": "Antwerp",
+  "marche": "1X",
+  "texte": "Gent ne perd pas",
+  "confiance": 0.795,
+  "niveau": "solide",
+  "raisons": [
+   "Gent a un niveau supérieur sur la durée",
+   "Antwerp encaisse 1,6 but par match à l’extérieur"
+  ],
+  "risque": "Gent traverse une mauvaise passe : 0,8 point par match sur les 5 derniers",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Scottish Premiership",
+  "div": "SC0",
+  "domicile": "Kilmarnock",
+  "exterieur": "Rangers",
+  "marche": "2",
+  "texte": "Rangers gagne",
+  "confiance": 0.717,
+  "niveau": "solide",
+  "raisons": [
+   "Rangers a un niveau nettement supérieur sur la durée",
+   "Rangers prend 3,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Kilmarnock est en forme : 1,8 point par match sur les 5 derniers",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "Lincoln",
+  "exterieur": "West Brom",
+  "marche": "X2",
+  "texte": "West Brom ne perd pas",
+  "confiance": 0.705,
+  "niveau": "solide",
+  "raisons": [
+   "West Brom a un niveau supérieur sur la durée",
+   "West Brom prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-27",
+  "championnat": "Scottish Premiership",
+  "div": "SC0",
+  "domicile": "Hearts",
+  "exterieur": "Hibernian",
+  "marche": "1",
+  "texte": "Hearts gagne",
+  "confiance": 0.704,
+  "niveau": "solide",
+  "raisons": [
+   "Hearts a un niveau nettement supérieur sur la durée",
+   "Hearts prend 2,4 points par match sur les 5 derniers"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
  }
 ]
