@@ -12,7 +12,7 @@ import donnees
 import espn
 from cerveau import Cerveau, reponses
 from connaissance import NOMS, etudier
-from strategie import choisir, composer_ticket, libelle, propositions, resultat
+from strategie import choisir, composer_tickets, libelle, propositions, resultat
 
 ICI = Path(__file__).parent
 
@@ -112,14 +112,13 @@ def figer(fiches, fichier):
 
 
 def tickets(fiches):
-    """Un ticket de deux matchs par jour, seulement les jours où il est assez sûr."""
+    """Des tickets de deux matchs du même jour, seulement s'ils sont assez sûrs."""
     sortie = []
     for jour in sorted({f["date"] for f in fiches}):
         retenues = [f for f in fiches if f["date"] == jour and f["pronostic"]]
-        ticket = composer_ticket([f["pronostic"]["confiance"] for f in retenues])
-        if ticket:
-            sortie.append({"date": jour, "confiance": round(ticket[1], 3),
-                           "matchs": [{"domicile": retenues[i]["domicile"], "exterieur": retenues[i]["exterieur"]} for i in ticket[0]]})
+        for positions, confiance in composer_tickets([f["pronostic"]["confiance"] for f in retenues]):
+            sortie.append({"date": jour, "confiance": round(confiance, 3),
+                           "matchs": [{"domicile": retenues[i]["domicile"], "exterieur": retenues[i]["exterieur"]} for i in positions]})
     return sorted(sortie, key=lambda t: -t["confiance"])
 
 

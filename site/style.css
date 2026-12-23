@@ -149,7 +149,18 @@ td > .mieux { background: var(--vert); color: #fff; }
 .large[aria-pressed=true] { background: var(--vert); color: #fff; }
 
 /* Ticket : deux moitiés détachables, chacune aux couleurs d'un club (voir habiller dans blasons.js) */
-.billet { --dent: 12px; width: min(100%, 340px); margin: 22px auto 30px; position: relative; will-change: transform; animation: flotte 5s ease-in-out infinite; }
+/* Une piste à faire glisser : le ticket du centre est net, les autres attendent dans le flou */
+.piste { position: relative; --large: min(340px, 78vw); display: flex; align-items: center; gap: 0; margin: 0 -10px; padding: 26px calc(50% + 10px - var(--large) / 2) 34px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; }
+.piste.attrape { scroll-snap-type: none; cursor: grabbing; user-select: none; }
+.billet { --dent: 12px; flex: none; width: var(--large); scroll-snap-align: center; position: relative; filter: blur(9px); opacity: .5; transform: scale(.88); transition: filter .32s ease, opacity .32s ease, transform .45s cubic-bezier(.3, 1.3, .5, 1); cursor: pointer; }
+.billet.net { filter: none; opacity: 1; transform: none; cursor: default; }
+.billet.net .moitie, .billet.net::before { animation: flotte 5s ease-in-out infinite; }
+.billet:not(.net) .reflet::before { animation-play-state: paused; }
+@keyframes flotte { 50% { transform: translateY(-6px); } }
+.points { display: flex; justify-content: center; margin: -14px 0 12px; }
+.points button { width: 30px; height: 30px; display: grid; place-items: center; }
+.points button::before { content: ""; width: 8px; height: 8px; border-radius: 4px; background: var(--doux); opacity: .45; transition: width .3s ease, opacity .3s ease; }
+.points [aria-current=true]::before { width: 22px; background: var(--encre); opacity: 1; }
 /* ombre à part : un filtre sur tout le ticket serait recalculé à chaque image */
 .billet::before { content: ""; position: absolute; z-index: -1; inset: 16px 8px 14px; box-shadow: 0 12px 26px 6px #0006; }
 @keyframes flotte { 50% { transform: translateY(-7px) scale(1.012); } }
@@ -242,6 +253,7 @@ button.case { color: var(--encre); font-weight: 700; }
 @media (hover: hover) { .ligne:hover { background: var(--bandeau); } }
 
 @media (min-width: 900px) {
+  .piste { gap: 22px; margin: 0; padding-inline: calc(50% - var(--large) / 2); }
   /* barre collée à gauche, puis la liste et le détail sur toute la largeur */
   body { --detail: clamp(370px, 34%, 520px); display: grid; grid-template: minmax(0, 1fr) / 88px minmax(0, 960px) var(--detail); justify-content: center; column-gap: 18px; height: 100dvh; padding: 0 18px; overflow: hidden; }
   .menu { position: fixed; left: 16px; top: 50%; bottom: auto; translate: 0 -50%; width: 88px; border-radius: 44px; }
@@ -268,4 +280,4 @@ button.case { color: var(--encre); font-weight: 700; }
 @media (min-width: 900px) and (max-height: 860px) { body { zoom: .88; height: calc(100dvh / .88); } }
 @media (min-width: 900px) and (max-height: 680px) { body { zoom: .8; height: calc(100dvh / .8); } }
 @media (prefers-reduced-transparency: reduce) { .verre { background: var(--plan); -webkit-backdrop-filter: none; backdrop-filter: none !important; } }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .billet, .reflet::before { animation: none; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .billet .moitie, .billet::before, .reflet::before { animation: none !important; } }

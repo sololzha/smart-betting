@@ -9,7 +9,7 @@ import numpy as np
 import donnees
 from cerveau import Cerveau, reponses
 from connaissance import NOMS, etudier
-from strategie import choisir, composer_ticket, propositions, resultat, libelle
+from strategie import choisir, composer_tickets, propositions, resultat, libelle
 
 
 def rejouer(matchs, premiere=2017):
@@ -59,8 +59,8 @@ def pour_le_site(lignes):
     journees = {}
     for ligne in regles:
         journees.setdefault(ligne["match"]["jour"], []).append(ligne)
-    tickets = [all(jour[i]["juste"] for i in ticket[0]) for jour in journees.values()
-               if (ticket := composer_ticket([l["confiance"] for l in jour]))]
+    tickets = [all(jour[i]["juste"] for i in positions) for jour in journees.values()
+               for positions, _ in composer_tickets([l["confiance"] for l in jour])]
     ordre = lambda noms: lambda g: noms.index(g["nom"])
     return {
         "niveaux": sorted(compter(lambda l: l["niveau"]), key=ordre(["sûr", "solide"])),

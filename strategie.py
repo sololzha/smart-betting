@@ -3,6 +3,7 @@
 SUR, SOLIDE = .80, .70      # confiance minimum, désaccord déjà retiré
 APPORT_MINIMUM = .10        # il faut faire nettement mieux que la moyenne du championnat, sinon le pronostic est banal
 EVIDENTS = ("DOM_MARQUE", "EXT_MARQUE", "O1.5", "MT_O0.5")   # souvent vrais, mais ils n'apprennent rien
+TICKET = .65                # confiance minimum d'un ticket de deux matchs ; en dessous, il en tombe trop
 DEBUT_DE_SAISON = 5         # matchs joués avant de faire confiance à la forme d'une équipe
 
 # marché : (libellé, question, réponse attendue oui/non)
@@ -40,13 +41,13 @@ def choisir(propositions_du_match, joues_dom, joues_ext):
     return {**choix, "niveau": "sûr" if choix["confiance"] >= SUR else "solide"}
 
 
-def composer_ticket(confiances):
-    """Les deux pronostics les plus sûrs d'une journée, si l'ensemble reste sûr. Rend (positions, confiance) ou None."""
-    if len(confiances) < 2:
-        return None
-    a, b = sorted(range(len(confiances)), key=lambda i: -confiances[i])[:2]
-    ensemble = confiances[a] * confiances[b]
-    return ((a, b), ensemble) if ensemble >= SOLIDE else None
+def composer_tickets(confiances):
+    """Les pronostics d'une journée réunis deux par deux, du plus sûr au moins sûr. Rend [(positions, confiance)].
+
+    Un match ne sert qu'une fois : s'il est raté, il ne fait tomber qu'un seul ticket."""
+    ordre = sorted(range(len(confiances)), key=lambda i: -confiances[i])
+    paires = [((a, b), confiances[a] * confiances[b]) for a, b in zip(ordre[::2], ordre[1::2])]
+    return [paire for paire in paires if paire[1] >= TICKET]
 
 
 def resultat(marche, reponses_du_match):

@@ -14,7 +14,7 @@ import espn
 from cerveau import reponses
 from connaissance import etudier
 from predire import figer, tenir_journal
-from strategie import choisir, composer_ticket, resultat
+from strategie import choisir, composer_tickets, resultat
 
 
 def match(jour, dom, ext, buts):
@@ -64,9 +64,9 @@ class Tests(unittest.TestCase):
         self.assertEqual((len(matchs), len(prochains)), (1, 1))
 
     def test_ticket(self):
-        self.assertEqual(composer_ticket([.72, .9, .85])[0], (1, 2))
-        self.assertIsNone(composer_ticket([.83, .73]))   # 61 % ensemble : pas assez sûr
-        self.assertIsNone(composer_ticket([.95]))
+        self.assertEqual([p for p, _ in composer_tickets([.81, .9, .85, .82, .7])], [(1, 2), (3, 0)])   # chaque match une seule fois
+        self.assertEqual(composer_tickets([.83, .73]), [])   # 61 % ensemble : pas assez sûr
+        self.assertEqual(composer_tickets([.95]), [])
 
     def test_journal_fige_puis_regle(self):
         jour = date(2026, 1, 3)

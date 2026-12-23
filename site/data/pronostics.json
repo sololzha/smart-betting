@@ -21,6 +21,20 @@
    ]
   },
   {
+   "date": "2026-12-26",
+   "confiance": 0.747,
+   "matchs": [
+    {
+     "domicile": "Standard",
+     "exterieur": "St. Gilloise"
+    },
+    {
+     "domicile": "Luton",
+     "exterieur": "Bromley"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "confiance": 0.729,
    "matchs": [
@@ -31,6 +45,20 @@
     {
      "domicile": "Mantova",
      "exterieur": "Padova"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "confiance": 0.678,
+   "matchs": [
+    {
+     "domicile": "QPR",
+     "exterieur": "Bristol City"
+    },
+    {
+     "domicile": "Leicester",
+     "exterieur": "AFC Wimbledon"
     }
    ]
   }

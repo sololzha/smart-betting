@@ -310,8 +310,8 @@
       el('p', {class: 'note'}, 'L’IA ne connaît ni les blessures, ni les suspensions, ni les compositions.'));
   }
 
-  // Ticket : les deux pronostics les plus sûrs d'une même journée. Style d'après dexter-st (uiverse.io), licence MIT, voir LICENCES.txt.
-  let derniersBillets = null;
+  // Tickets : les pronostics les plus sûrs d'une journée, réunis deux par deux. Style d'après dexter-st (uiverse.io), licence MIT, voir LICENCES.txt.
+  let derniersBillets = null, billetVu = 0;
   function billets(...donneesBillets) {
     if (donneesBillets.length) derniersBillets = donneesBillets;
     if (!derniersBillets) return;
@@ -322,25 +322,69 @@
       $('tickets').replaceChildren(el('p', {class: 'carte vide'}, 'Pas de ticket assez sûr pour les prochains jours. Mieux vaut attendre.'));
       return;
     }
-    $('tickets').replaceChildren(...complets.slice(0, 1).flatMap(t => {
-      const tous = () => t.paris.every(suivi);
-      const bouton = el('button', {type: 'button', class: 'suivre large', clic: () => { const cible = !tous(); for (const m of t.paris) if (Boolean(suivi(m)) !== cible) basculer(m); etat(); }}, caseACocher(), el('span'));
-      const etat = () => { bouton.setAttribute('aria-pressed', String(tous())); bouton.lastChild.textContent = tous() ? 'Paris suivis' : `Suivre ces ${t.paris.length} paris`; };
+    // deux moitiés détachables, une par match, aux couleurs de l'équipe choisie
+    const moitie = (t, m, haut) => {
+      const cote = CHOISIE[m.pronostic.marche], choisie = cote === 'ext' ? m.exterieur : m.domicile, autre = cote === 'ext' ? m.domicile : m.exterieur;
+      return habiller(el('div', {class: `moitie ${haut ? 'haut' : 'bas'}`}, el('i', {class: 'motif', 'aria-hidden': 'true'}), el('i', {class: 'reflet', 'aria-hidden': 'true'}), el('i', {class: 'grain', 'aria-hidden': 'true'}),
+        haut ? el('div', {class: 'entete'}, el('span', {}, 'Ticket'), el('p', {}, majuscule(jourLong.format(enDate(m.jour))))) : null,
+        el('div', {class: 'pari'}, blason(choisie, true), el('div', {}, el('h2', {}, m.pronostic.texte),
+          el('p', {}, `${cote ? `Contre ${autre}` : `${m.domicile} – ${m.exterieur}`}, ${m.instant ? heure.format(m.instant) : 'heure à fixer'}`))),
+        haut ? null : el('div', {class: 'pied'}, el('p', {}, 'Confiance', el('b', {}, pct.format(t.confiance))), el('span', {class: 'code', 'aria-hidden': 'true'}))), choisie);
+    };
+    const fiches = complets.map((t, i) => el('article', {class: 'billet', 'aria-label': `Ticket ${i + 1} sur ${complets.length}`}, ...t.paris.map((m, k) => moitie(t, m, k === 0))));
+    const piste = el('div', {class: 'piste', tabindex: 0, role: 'group', 'aria-label': 'Tickets, à faire glisser'}, ...fiches);
+    const points = complets.map((_, i) => el('button', {type: 'button', 'aria-label': `Voir le ticket ${i + 1}`, clic: () => aller(i)}));
+    const suivre = el('button', {type: 'button', class: 'suivre large'}, caseACocher(), el('span'));
+    const complet = () => complets[billetVu].paris.every(suivi);
+    const etat = () => { suivre.setAttribute('aria-pressed', String(complet())); suivre.lastChild.textContent = complet() ? 'Paris suivis' : `Suivre ces ${complets[billetVu].paris.length} paris`; };
+    suivre.addEventListener('click', () => { const cible = !complet(); for (const m of complets[billetVu].paris) if (Boolean(suivi(m)) !== cible) basculer(m); etat(); });
+    const centre = i => fiches[i].offsetLeft + fiches[i].offsetWidth / 2 - piste.clientWidth / 2;
+    const aller = (i, doux = true) => piste.scrollTo({left: centre(Math.min(Math.max(i, 0), fiches.length - 1)), behavior: doux && !calme.matches ? 'smooth' : 'instant'});
+    // un seul ticket est net : celui qui est au centre
+    const montrerBillet = i => {
+      billetVu = i;
+      fiches.forEach((f, k) => { f.classList.toggle('net', k === i); f.setAttribute('aria-hidden', String(k !== i)); points[k].setAttribute('aria-current', String(k === i)); });
       etat();
-      // deux moitiés détachables, une par match, aux couleurs de l'équipe choisie
-      const moitie = (m, haut) => {
-        const cote = CHOISIE[m.pronostic.marche], choisie = cote === 'ext' ? m.exterieur : m.domicile, autre = cote === 'ext' ? m.domicile : m.exterieur;
-        return habiller(el('div', {class: `moitie ${haut ? 'haut' : 'bas'}`}, el('i', {class: 'motif', 'aria-hidden': 'true'}), el('i', {class: 'reflet', 'aria-hidden': 'true'}), el('i', {class: 'grain', 'aria-hidden': 'true'}),
-          haut ? el('div', {class: 'entete'}, el('span', {}, 'Ticket'), el('p', {}, majuscule(jourLong.format(enDate(m.jour))))) : null,
-          el('div', {class: 'pari'}, blason(choisie, true), el('div', {}, el('h2', {}, m.pronostic.texte),
-            el('p', {}, `${cote ? `Contre ${autre}` : `${m.domicile} – ${m.exterieur}`}, ${m.instant ? heure.format(m.instant) : 'heure à fixer'}`))),
-          haut ? null : el('div', {class: 'pied'}, el('p', {}, 'Confiance', el('b', {}, pct.format(t.confiance))), el('span', {class: 'code', 'aria-hidden': 'true'}))), choisie);
-      };
-      return [el('article', {class: 'billet'}, ...t.paris.map((m, i) => moitie(m, i === 0))),
-        el('div', {class: 'sous-billet'}, bouton,
-          bilan?.total ? el('p', {}, `En test depuis 2017 : ${entier.format(bilan.justes)} tickets gagnants sur ${entier.format(bilan.total)}, soit ${pct.format(bilan.justes / bilan.total)}.`) : null,
-          el('p', {}, 'Un seul match raté et le ticket est perdu.'))];
-    }));
+    };
+    let image = 0;
+    piste.addEventListener('scroll', () => {
+      image ||= requestAnimationFrame(() => {
+        image = 0;
+        const proche = fiches.reduce((mieux, _, i) => Math.abs(centre(i) - piste.scrollLeft) < Math.abs(centre(mieux) - piste.scrollLeft) ? i : mieux, 0);
+        if (piste.clientWidth && proche !== billetVu) { montrerBillet(proche); window.vibrer?.(); }
+      });
+    }, {passive: true});
+    fiches.forEach((f, i) => f.addEventListener('click', () => { if (i !== billetVu) aller(i); }));
+    piste.addEventListener('keydown', e => { const pas = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (pas) { e.preventDefault(); aller(billetVu + pas); } });
+    glisserSouris(piste);
+    $('tickets').replaceChildren(piste, el('div', {class: 'points', hidden: complets.length < 2}, ...points),
+      el('div', {class: 'sous-billet'}, suivre,
+        bilan?.total ? el('p', {}, `En test depuis 2017 : ${entier.format(bilan.justes)} tickets gagnants sur ${entier.format(bilan.total)}, soit ${pct.format(bilan.justes / bilan.total)}.`) : null,
+        el('p', {}, 'Un seul match raté et le ticket est perdu.')));
+    const vise = Math.min(billetVu, complets.length - 1);
+    montrerBillet(vise);
+    aller(vise, false);
+  }
+  // à la souris, on attrape les tickets comme avec le doigt
+  function glisserSouris(piste) {
+    let depart = null;
+    piste.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse' && e.button === 0) depart = {x: e.clientX, defile: piste.scrollLeft, bouge: false}; });
+    piste.addEventListener('pointermove', e => {
+      if (!depart || !e.buttons) { depart = null; return; }
+      const zoom = piste.currentCSSZoom ?? 1, dx = (e.clientX - depart.x) / zoom;
+      if (!depart.bouge && Math.abs(dx) > 6) { depart.bouge = true; piste.setPointerCapture(e.pointerId); piste.classList.add('attrape'); }
+      if (depart.bouge) piste.scrollLeft = depart.defile - dx;
+    });
+    const lacher = () => {
+      if (!depart?.bouge) { depart = null; return; }
+      depart = null;
+      const net = piste.querySelector('.net');
+      piste.scrollTo({left: net.offsetLeft + net.offsetWidth / 2 - piste.clientWidth / 2, behavior: calme.matches ? 'instant' : 'smooth'});
+      setTimeout(() => piste.classList.remove('attrape'), 420);
+      piste.addEventListener('click', e => { e.stopPropagation(); }, {capture: true, once: true});
+    };
+    piste.addEventListener('pointerup', lacher);
+    piste.addEventListener('pointercancel', lacher);
   }
 
   // Profil : pseudo, photo, historique et réglages, tout reste dans ce navigateur.
