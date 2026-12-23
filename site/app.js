@@ -533,6 +533,18 @@
     if (!reponse.ok) throw new Error(nom);
     return reponse.json();
   };
+  // Si une version plus récente est en ligne, on la prend tout de suite (une seule tentative par version).
+  async function verifierVersion() {
+    const version = texte => texte.match(/app\.js\?v=(\w+)/)?.[1], actuelle = version(document.documentElement.outerHTML);
+    if (!actuelle || !location.protocol.startsWith('http')) return;
+    try {
+      const enLigne = version(await (await fetch('./', {cache: 'no-cache'})).text());
+      if (!enLigne || enLigne === actuelle || garde.lire('version-essayee', '') === enLigne) return;
+      if (!garde.ecrire('version-essayee', enLigne)) return;
+      await fetch('./', {cache: 'reload'});
+      location.reload();
+    } catch { /* hors ligne */ }
+  }
   async function charger() {
     try {
       const [pronostics, journal, fiabilite] = await Promise.all([lire('pronostics'), lire('journal'), lire('fiabilite')]);
@@ -554,7 +566,8 @@
       resultats(journal, fiabilite);
       billets(pronostics.tickets ?? [], fiabilite.tickets);
       profil();
-    } catch {
+    } catch (erreur) {
+      console.error(erreur);
       $('etat').textContent = matchs.length ? 'Hors ligne : derniers pronostics connus.' : 'Pronostics injoignables. Vérifie la connexion puis rouvre l’application.';
     }
   }
@@ -573,7 +586,8 @@
     }
   });
   grandEcran.addEventListener('change', () => { fermer(); if (donnees) afficher(); });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) charger(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { charger(); verifierVersion(); } });
+  verifierVersion();
   setInterval(suivreLeDirect, 6e4);
   setInterval(() => { if (!document.hidden) charger(); }, 9e5);
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
