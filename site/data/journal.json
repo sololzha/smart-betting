@@ -1,0 +1,171 @@
+[
+ {
+  "date": "2026-12-27",
+  "championnat": "Serie B",
+  "domicile": "Mantova",
+  "exterieur": "Padova",
+  "marche": "1X",
+  "texte": "Mantova ne perd pas",
+  "confiance": 0.854,
+  "niveau": "sûr",
+  "raisons": [
+   "Mantova a un niveau supérieur sur la durée",
+   "Mantova prend 2,2 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null,
+  "div": "I2"
+ },
+ {
+  "date": "2026-12-27",
+  "championnat": "Premier League",
+  "domicile": "Crystal Palace",
+  "exterieur": "Arsenal",
+  "marche": "X2",
+  "texte": "Arsenal ne perd pas",
+  "confiance": 0.854,
+  "niveau": "sûr",
+  "raisons": [
+   "Arsenal a un niveau nettement supérieur sur la durée",
+   "Crystal Palace encaisse 1,7 but par match à domicile"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null,
+  "div": "E0"
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Championship",
+  "domicile": "QPR",
+  "exterieur": "Bristol City",
+  "marche": "1X",
+  "texte": "QPR ne perd pas",
+  "confiance": 0.832,
+  "niveau": "sûr",
+  "raisons": [
+   "QPR a un niveau supérieur sur la durée",
+   "Bristol City a perdu ses 5 derniers matchs"
+  ],
+  "risque": "QPR traverse une mauvaise passe : 0,8 point par match sur les 5 derniers",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null,
+  "div": "E1"
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Championship",
+  "domicile": "Charlton",
+  "exterieur": "Southampton",
+  "marche": "X2",
+  "texte": "Southampton ne perd pas",
+  "confiance": 0.725,
+  "niveau": "solide",
+  "raisons": [
+   "Southampton a un niveau nettement supérieur sur la durée"
+  ],
+  "risque": "Southampton encaisse 1,8 but par match à l’extérieur",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null,
+  "div": "E1"
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Premier League",
+  "domicile": "Hull",
+  "exterieur": "Liverpool",
+  "marche": "X2",
+  "texte": "Liverpool ne perd pas",
+  "confiance": 0.725,
+  "niveau": "solide",
+  "raisons": [
+   "Liverpool a un niveau supérieur sur la durée"
+  ],
+  "risque": "Hull est en forme : 2,0 points par match sur les 5 derniers",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null,
+  "div": "E0"
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Premier League",
+  "domicile": "Fulham",
+  "exterieur": "Brighton",
+  "marche": "X2",
+  "texte": "Brighton ne perd pas",
+  "confiance": 0.722,
+  "niveau": "solide",
+  "raisons": [
+   "Brighton a un niveau nettement supérieur sur la durée",
+   "Fulham ne prend que 0,4 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null,
+  "div": "E0"
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Championship",
+  "domicile": "Sheffield United",
+  "exterieur": "Middlesbrough",
+  "marche": "X2",
+  "texte": "Middlesbrough ne perd pas",
+  "confiance": 0.712,
+  "niveau": "solide",
+  "raisons": [
+   "Middlesbrough a un niveau supérieur sur la durée",
+   "Middlesbrough prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null,
+  "div": "E1"
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Premier League",
+  "domicile": "Newcastle",
+  "exterieur": "Man City",
+  "marche": "X2",
+  "texte": "Man City ne perd pas",
+  "confiance": 0.707,
+  "niveau": "solide",
+  "raisons": [
+   "Man City a un niveau supérieur sur la durée",
+   "Man City marque 1,7 but par match à l’extérieur"
+  ],
+  "risque": "Newcastle est en forme : 2,4 points par match sur les 5 derniers",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null,
+  "div": "E0"
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "Premier League",
+  "domicile": "Ipswich",
+  "exterieur": "Brentford",
+  "marche": "X2",
+  "texte": "Brentford ne perd pas",
+  "confiance": 0.7,
+  "niveau": "solide",
+  "raisons": [
+   "Brentford a un niveau nettement supérieur sur la durée",
+   "Ipswich ne prend que 0,2 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null,
+  "div": "E0"
+ }
+]

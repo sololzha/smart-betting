@@ -1,0 +1,57 @@
+name: Mettre à jour Foot IA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * *'
+    - cron: '41 15 * * *'
+
+concurrency:
+  group: foot-ia
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m unittest
+      - name: Retrouver les saisons déjà téléchargées
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: matchs-${{ github.run_id }}
+          restore-keys: matchs-
+      - name: Télécharger les matchs et pronostiquer
+        run: python predire.py
+      - name: Garder le journal
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "Pronostics du $(date +%F)"
+          git pull --rebase --autostash
+          git push
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: site
+        uses: actions/deploy-pages@v4

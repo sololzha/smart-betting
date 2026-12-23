@@ -1,0 +1,497 @@
+'use strict';
+{
+  const $ = id => document.getElementById(id);
+  const PARIS = {timeZone: 'Europe/Paris'};
+  const format = options => new Intl.DateTimeFormat('fr-FR', options);
+  const heure = format({...PARIS, hour: '2-digit', minute: '2-digit'});
+  const jourLong = format({timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long'});
+  const dateCourte = format({timeZone: 'UTC', day: 'numeric', month: 'long'});
+  const cleJour = new Intl.DateTimeFormat('en-CA', {...PARIS, year: 'numeric', month: '2-digit', day: '2-digit'});
+  const pct = new Intl.NumberFormat('fr-FR', {style: 'percent', maximumFractionDigits: 0});
+  const nombre = new Intl.NumberFormat('fr-FR', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+  const enDate = texte => new Date(`${texte}T00:00:00Z`);
+  const majuscule = texte => texte[0].toUpperCase() + texte.slice(1);
+  const grandEcran = matchMedia('(min-width: 900px)');
+  const FORME = {V: 'victoire', N: 'nul', D: 'défaite'};
+  const CHOISIE = {1: 'dom', '1X': 'dom', 2: 'ext', X2: 'ext'};
+  const VERBE = {1: 'gagne', 2: 'gagne', '1X': 'ne perd pas', X2: 'ne perd pas'};
+  const vue = {jour: null, ligue: '', choisi: null};
+  let matchs = [], donnees = null, retour = null;
+
+  function el(nom, attributs = {}, ...enfants) {
+    const noeud = document.createElement(nom);
+    for (const [cle, valeur] of Object.entries(attributs)) {
+      if (cle === 'clic') noeud.addEventListener('click', valeur);
+      else if (valeur !== null && valeur !== undefined && valeur !== false) noeud.setAttribute(cle, valeur);
+    }
+    noeud.append(...enfants.filter(enfant => enfant !== null && enfant !== undefined));
+    return noeud;
+  }
+  const cle = m => `${m.jour ?? m.date}|${m.domicile}|${m.exterieur}`;
+  const forme = liste => !liste?.length ? '–' : el('span', {class: 'forme', role: 'img', 'aria-label': liste.map(r => FORME[r]).join(', ')},
+    ...liste.map(r => el('i', {class: r}, r)));
+  const note = p => el('b', {class: p.confiance >= .8 ? 'score fort' : 'score'}, pct.format(p.confiance));
+  // Onglets à pastille glissante, d'après Pradeepsaranbishnoi (uiverse.io), licence MIT, voir LICENCES.txt.
+  // La pastille part de sa place précédente et se cale sur la largeur du texte choisi.
+  const places = new WeakMap();
+  const suivreTaille = new ResizeObserver(entrees => { for (const {target} of entrees) if (target.isConnected) caler(target); else suivreTaille.unobserve(target); });
+  function caler(barre) {
+    const choisi = barre.querySelector('[aria-pressed=true]'), pastille = barre.querySelector('.glisseur');
+    if (!choisi?.offsetWidth) return null;
+    pastille.style.width = `${choisi.offsetWidth}px`;
+    pastille.style.transform = `translateX(${choisi.offsetLeft}px)`;
+    return {width: pastille.style.width, transform: pastille.style.transform, x: choisi.offsetLeft - (barre.parentElement.clientWidth - choisi.offsetWidth) / 2};
+  }
+  function onglets(zone, options, actif, action) {
+    const defilement = zone.scrollLeft, avaitFocus = zone.contains(document.activeElement), depart = places.get(zone);
+    const pastille = el('span', {class: 'glisseur', 'aria-hidden': 'true'});
+    const barre = el('div', {class: 'glisse'}, pastille, ...options.map(([valeur, texte, nombre]) =>
+      el('button', {type: 'button', 'aria-pressed': String(valeur === actif), 'aria-label': nombre ? `${texte}, ${nombre}` : null, clic: () => action(valeur)}, texte, nombre ? el('i', {class: 'bulle'}, String(nombre)) : null)));
+    if (depart) Object.assign(pastille.style, {width: depart.width, transform: depart.transform, transition: 'none'});
+    zone.replaceChildren(barre);
+    zone.scrollLeft = defilement;
+    pastille.getBoundingClientRect();
+    pastille.style.transition = '';
+    const place = caler(barre);
+    if (place) {
+      places.set(zone, place);
+      if (depart && depart.transform !== place.transform) zone.scrollTo({left: place.x, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+    }
+    if (avaitFocus) barre.querySelector('[aria-pressed=true]').focus({preventScroll: true});
+    suivreTaille.observe(barre);
+  }
+
+  // L'ancien contenu sort d'un côté pendant que le nouveau entre de l'autre. sens : 1 vers le suivant, -1 vers le précédent.
+  const calme = matchMedia('(prefers-reduced-motion: reduce)');
+  function defiler(zones, sens, changer) {
+    const presentes = zones.map($).filter(Boolean);
+    if (calme.matches) return changer();
+    const copies = presentes.map(zone => {
+      zone.querySelector(':scope > .sortant')?.remove();
+      const copie = el('div', {class: 'sortant', 'aria-hidden': 'true', inert: ''}, ...[...zone.childNodes].map(n => n.cloneNode(true)));
+      for (const n of copie.querySelectorAll('[id], [data-cle], [data-suivre]')) for (const a of ['id', 'data-cle', 'data-suivre']) n.removeAttribute(a);
+      return copie;
+    });
+    changer();
+    const reglage = {duration: 380, easing: 'cubic-bezier(.25, .8, .25, 1)'};
+    presentes.forEach((zone, i) => {
+      const nouveaux = zone.nodeName === 'P' ? [zone.appendChild(el('span', {}, ...zone.childNodes))] : [...zone.children];
+      for (const n of nouveaux) n.animate([{transform: `translateX(${105 * sens}%)`}, {transform: 'none'}], reglage);
+      zone.classList.add('glissiere');
+      zone.append(copies[i]);
+      copies[i].animate([{transform: 'none'}, {transform: `translateX(${-105 * sens}%)`}], {...reglage, fill: 'forwards'}).finished
+        .then(() => { copies[i].remove(); if (!zone.querySelector(':scope > .sortant')) zone.classList.remove('glissiere'); }, () => {});
+    });
+  }
+  // balayer vers la gauche : suivant ; vers la droite : précédent
+  function balayage(zone, aller) {
+    let depart = null;
+    zone.addEventListener('touchstart', e => { depart = e.touches.length === 1 && !e.target.closest('.ligues') ? e.touches[0] : null; }, {passive: true});
+    zone.addEventListener('touchend', e => {
+      if (!depart) return;
+      const dx = e.changedTouches[0].clientX - depart.clientX, dy = e.changedTouches[0].clientY - depart.clientY;
+      depart = null;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) aller(dx < 0 ? 1 : -1);
+    }, {passive: true});
+  }
+
+  function dessin(chemin) {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), trait = document.createElementNS(svg.namespaceURI, 'path');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+    trait.setAttribute('d', chemin);
+    svg.append(trait);
+    return svg;
+  }
+  // Suivre un pari : la liste reste sur cet appareil.
+  let suivis = garde.lire('suivis', []);
+  const suivi = match => suivis.find(s => cle(s) === cle(match));
+  const commence = match => match.instant ? match.instant <= new Date() : match.date < cleJour.format(new Date());
+  function basculer(match) {
+    if (commence(match)) return;
+    const p = match.pronostic;
+    suivis = suivi(match) ? suivis.filter(s => cle(s) !== cle(match)) : [...suivis, {date: match.jour, championnat: match.championnat, div: match.div,
+      domicile: match.domicile, exterieur: match.exterieur, marche: p.marche, texte: p.texte, confiance: p.confiance, score: null, juste: null}];
+    garde.ecrire('suivis', suivis);
+    for (const bouton of document.querySelectorAll('[data-suivre]')) if (bouton.dataset.suivre === cle(match)) peindre(bouton, match);
+    profil();
+  }
+  // Case dont le contour se déroule en coche. Animation de SelfMadeSystem (uiverse.io), licence MIT, voir LICENCES.txt.
+  function caseACocher() {
+    const svg = dessin('M 0 16 V 56 A 8 8 90 0 0 8 64 H 56 A 8 8 90 0 0 64 56 V 8 A 8 8 90 0 0 56 0 H 8 A 8 8 90 0 0 0 8 V 16 L 32 48 L 64 16 V 8 A 8 8 90 0 0 56 0 H 8 A 8 8 90 0 0 0 8 V 56 A 8 8 90 0 0 8 64 H 56 A 8 8 90 0 0 64 56 V 16');
+    svg.setAttribute('viewBox', '0 0 64 64');
+    svg.firstChild.setAttribute('pathLength', '575.0541381835938');
+    return svg;
+  }
+  function peindre(bouton, match) {
+    const oui = Boolean(suivi(match)), grand = bouton.classList.contains('large');
+    bouton.setAttribute('aria-pressed', String(oui));
+    bouton.disabled = commence(match);
+    if (!grand) bouton.setAttribute('aria-label', `${oui ? 'Ne plus suivre' : 'Suivre'} : ${match.pronostic.texte}`);
+    if (grand) bouton.lastChild.textContent = oui ? 'Pari suivi' : bouton.disabled ? 'Match commencé' : 'Suivre ce pari';
+  }
+  function boutonSuivre(match, grand) {
+    const bouton = el('button', {type: 'button', class: grand ? 'suivre large' : 'suivre', 'data-suivre': cle(match), clic: () => basculer(match)}, caseACocher(), grand ? el('span') : null);
+    peindre(bouton, match);
+    return bouton;
+  }
+
+  function rangee(match) {
+    const p = match.pronostic, choisie = CHOISIE[p?.marche];
+    const bouton = el('button', {type: 'button', class: 'match', 'data-cle': cle(match), clic: evenement => ouvrir(match, evenement.currentTarget)},
+      el('span', {class: 'heure'}, match.instant ? heure.format(match.instant) : '–'),
+      el('span', {class: 'equipes'}, ...[['dom', match.domicile], ['ext', match.exterieur]].map(([cote, nom]) =>
+        el('span', {class: choisie === cote ? 'equipe choisie' : 'equipe'}, blason(nom), el('span', {}, nom)))),
+      p && el('span', {class: 'avis'}, note(p), el('span', {}, VERBE[p.marche] ?? p.texte)));
+    return el('div', {class: 'ligne'}, bouton, p && boutonSuivre(match, false));
+  }
+  const pays = div => el('i', {class: `pays ${div.replace(/\d/, '')}`, 'aria-hidden': 'true'});
+  function parLigue(liste, ligne = rangee) {
+    return [...new Set(liste.map(m => m.championnat))].map(ligue => {
+      const matchsLigue = liste.filter(m => m.championnat === ligue);
+      return el('div', {class: 'carte'}, el('h2', {class: 'ligue'}, pays(matchsLigue[0].div), ligue), ...matchsLigue.map(m => ligne(m)));
+    });
+  }
+
+  function changerJour(pas) {
+    const jours = [...new Set(matchs.map(m => m.jour))].sort(), suivant = jours[jours.indexOf(vue.jour) + pas];
+    if (suivant) defiler(['date', 'liste'], pas, () => { vue.jour = suivant; afficher(); });
+  }
+  function afficher() {
+    const jours = [...new Set(matchs.map(m => m.jour))].sort();
+    if (!jours.includes(vue.jour)) vue.jour = jours[0] ?? null;
+    const rang = jours.indexOf(vue.jour);
+    $('jours').hidden = !jours.length;
+    $('date').textContent = vue.jour ? majuscule(jourLong.format(enDate(vue.jour))) : '';
+    for (const [id, pas] of [['avant', -1], ['apres', 1]]) {
+      $(id).disabled = !jours[rang + pas];
+      $(id).onclick = () => changerJour(pas);
+    }
+
+    const duJour = matchs.filter(m => m.jour === vue.jour);
+    const ligues = [...new Set(duJour.filter(m => m.pronostic).map(m => m.championnat))].sort((a, b) => a.localeCompare(b, 'fr'));
+    if (!ligues.includes(vue.ligue)) vue.ligue = '';
+    const compte = ligue => duJour.filter(m => m.pronostic && (!ligue || m.championnat === ligue)).length;
+    $('ligues').hidden = ligues.length < 2;
+    onglets($('ligues'), ['', ...ligues].map(l => [l, l || 'Tous', compte(l)]), vue.ligue, ligue => { vue.ligue = ligue; afficher(); });
+
+    const visibles = duJour.filter(m => !vue.ligue || m.championnat === vue.ligue);
+    const retenus = visibles.filter(m => m.pronostic).sort((a, b) => b.pronostic.confiance - a.pronostic.confiance);
+    const muets = visibles.filter(m => !m.pronostic).sort((a, b) => (a.instant ?? 0) - (b.instant ?? 0));
+    const blocs = retenus.length ? parLigue(retenus) : [el('p', {class: 'carte vide'}, matchs.length ? 'Aucun match assez clair ce jour-là.' : 'Aucun match dans les prochains jours.')];
+    if (muets.length) blocs.push(el('details', {}, el('summary', {}, `${muets.length} match${muets.length > 1 ? 's' : ''} sans pronostic`), ...parLigue(muets)));
+    $('liste').replaceChildren(...blocs);
+
+    if (grandEcran.matches) {
+      const garde = visibles.find(m => cle(m) === vue.choisi) ?? retenus[0] ?? visibles[0];
+      if (garde) selectionner(garde); else $('detail').replaceChildren();
+    }
+  }
+
+  function selectionner(match) {
+    vue.choisi = cle(match);
+    for (const bouton of document.querySelectorAll('[data-cle]')) {
+      if (bouton.dataset.cle === vue.choisi) bouton.setAttribute('aria-current', 'true'); else bouton.removeAttribute('aria-current');
+    }
+    const p = match.pronostic, {domicile, exterieur} = match.equipes;
+    const valeur = v => v === null || v === undefined ? '–' : nombre.format(v);
+    const duel = (texte, champ, moins) => {
+      const a = domicile[champ], b = exterieur[champ], case_ = (x, y) => el('td', {}, el('span', {class: (moins ? x < y : x > y) ? 'mieux' : null}, valeur(x)));
+      return el('tr', {}, case_(a, b), el('th', {scope: 'row'}, texte), case_(b, a));
+    };
+    const marches = match.marches.filter(m => m.texte !== p?.texte).map(m => el('div', {class: 'taux'}, el('span', {}, m.texte), el('b', {}, pct.format(m.chance))));
+    $('detail').replaceChildren(
+      verre(el('button', {type: 'button', class: 'fermer', 'aria-label': 'Fermer', clic: fermer}, dessin('M7 7l10 10M17 7L7 17'))),
+      el('div', {class: 'barre'}, pays(match.div), match.championnat),
+      el('div', {class: 'affiche'}, el('span', {}, blason(match.domicile), match.domicile), el('b', {}, match.instant ? heure.format(match.instant) : '–'),
+        el('span', {}, blason(match.exterieur), match.exterieur)),
+      p ? el('div', {class: 'carte texte'}, el('div', {class: 'verdict'}, el('h2', {}, p.texte), note(p)), ...p.raisons.map(r => el('p', {}, r)),
+          el('h3', {}, 'Le risque'), el('p', {}, p.risque), boutonSuivre(match, true))
+        : el('div', {class: 'carte texte'}, el('h2', {}, 'Pas de pronostic'), el('p', {}, 'Ce match n’est pas assez clair.')),
+      el('div', {class: 'carte'}, el('h3', {}, 'Face à face'),
+        el('table', {}, el('tbody', {}, el('tr', {}, el('td', {}, forme(domicile.forme)), el('th', {scope: 'row'}, 'Forme'), el('td', {}, forme(exterieur.forme))),
+          duel('Points par match', 'points_match'), duel('Buts marqués', 'marques'), duel('Buts encaissés', 'encaisses', true), duel('Tirs cadrés', 'tirs_cadres')))),
+      ...(marches.length ? [el('div', {class: 'carte'}, el('h3', {}, 'Autres possibilités'), ...marches.slice(0, 4),
+        el('details', {}, el('summary', {}, 'Voir tout'), ...marches.slice(4)))] : []));
+    $('detail').scrollTop = 0;
+  }
+  function ouvrir(match, bouton) {
+    selectionner(match);
+    if (grandEcran.matches) return;
+    retour = bouton;
+    document.documentElement.classList.add('ouvert');
+    $('voile').hidden = false;
+    $('detail').setAttribute('role', 'dialog');
+    $('detail').setAttribute('aria-modal', 'true');
+    $('detail').focus({preventScroll: true});
+  }
+  function fermer() {
+    if (!document.documentElement.classList.contains('ouvert')) return;
+    document.documentElement.classList.remove('ouvert');
+    $('voile').hidden = true;
+    $('detail').removeAttribute('role');
+    $('detail').removeAttribute('aria-modal');
+    retour?.focus({preventScroll: true});
+  }
+
+  const taux = g => el('div', {class: 'taux'}, el('span', {}, g.nom), el('b', {}, pct.format(g.justes / g.total)));
+  const moisLong = format({timeZone: 'UTC', month: 'long', year: 'numeric'});
+  const cal = {jours: new Map(), mois: null, jour: null, lancement: null};
+
+  function rangeeReglee(l) {
+    const choisie = CHOISIE[l.marche], buts = l.score?.split('-') ?? ['', ''];
+    return el('div', {class: 'match regle'},
+      el('span', {class: 'equipes'}, ...[['dom', l.domicile], ['ext', l.exterieur]].map(([cote, nom], i) =>
+        el('span', {class: choisie === cote ? 'equipe choisie' : 'equipe'}, blason(nom), el('span', {}, nom), el('b', {class: 'but'}, buts[i])))),
+      el('span', {class: 'avis'}, el('b', {class: l.juste === null ? 'score' : l.juste ? 'score fort' : 'score rate'}, l.juste === null ? 'À venir' : l.juste ? 'Juste' : 'Raté'),
+        el('span', {}, VERBE[l.marche] ?? l.texte)));
+  }
+  function changerMois(pas) {
+    const mois = [...cal.jours.keys()].map(c => c.slice(0, 7)).sort(), [a, m] = cal.mois.split('-').map(Number);
+    const vise = new Date(Date.UTC(a, m - 1 + pas, 1)).toISOString().slice(0, 7);
+    if (vise >= mois[0] && vise <= mois.at(-1)) defiler(['calendrier'], pas, () => { cal.mois = vise; choisirJour(); });
+  }
+  function calendrier() {
+    const [annee, mois] = cal.mois.split('-').map(Number);
+    const cles = [...cal.jours.keys()].sort(), premier = cles[0].slice(0, 7), dernier = cles.at(-1).slice(0, 7);
+    const compte = liste => { const r = liste.filter(l => l.juste !== null); return [r.filter(l => l.juste).length, r.length]; };
+    const vide = (new Date(Date.UTC(annee, mois - 1, 1)).getUTCDay() + 6) % 7, nombreJours = new Date(Date.UTC(annee, mois, 0)).getUTCDate();
+    const cases = Array.from({length: nombreJours}, (_, i) => {
+      const cleDuJour = `${cal.mois}-${String(i + 1).padStart(2, '0')}`, liste = cal.jours.get(cleDuJour);
+      if (!liste) return el('span', {class: 'case'}, String(i + 1));
+      const [justes, total] = compte(liste), part = justes / total;
+      return el('button', {type: 'button', class: `case ${!total ? 'attente' : part >= .8 ? 'bon' : part >= .5 ? 'moyen' : 'mauvais'}`, 'aria-pressed': String(cleDuJour === cal.jour),
+        'aria-label': `${jourLong.format(enDate(cleDuJour))}, ${total ? `${justes} justes sur ${total}` : `${liste.length} à venir`}`,
+        clic: () => { cal.jour = cleDuJour; calendrier(); $('calendrier').querySelector('[aria-pressed=true]')?.focus({preventScroll: true}); }},
+        String(i + 1), el('small', {}, total ? `${justes}/${total}` : String(liste.length)));
+    });
+    const [justes, total] = compte(cles.filter(c => c.startsWith(cal.mois)).flatMap(c => cal.jours.get(c)));
+    const fleche = (sens, pas, bloque) => {
+      const bouton = $(sens).cloneNode(true);
+      bouton.removeAttribute('id');
+      bouton.setAttribute('aria-label', pas < 0 ? 'Mois précédent' : 'Mois suivant');
+      bouton.disabled = bloque;
+      bouton.addEventListener('click', () => changerMois(pas));
+      return bouton;
+    };
+    const duJour = cal.jours.get(cal.jour) ?? [];
+    $('calendrier').replaceChildren(
+      el('div', {class: 'carte'},
+        el('div', {class: 'jour'}, fleche('avant', -1, cal.mois <= premier), el('p', {'aria-live': 'polite'}, majuscule(moisLong.format(enDate(`${cal.mois}-01`)))), fleche('apres', 1, cal.mois >= dernier)),
+        el('div', {class: 'mois'}, ...['L', 'M', 'M', 'J', 'V', 'S', 'D'].map(j => el('span', {class: 'initiale', 'aria-hidden': 'true'}, j)), ...Array.from({length: vide}, () => el('span')), ...cases),
+        total ? el('p', {class: 'total'}, el('span', {}, `${justes} justes sur ${total}`), el('b', {}, pct.format(justes / total))) : null),
+      ...(duJour.length ? [el('h2', {class: 'titre-jour'}, majuscule(jourLong.format(enDate(cal.jour))), el('small', {}, cal.jour < cal.lancement ? 'Matchs rejoués en test' : 'En direct')), ...parLigue(duJour, rangeeReglee)] : []));
+  }
+  // en changeant de mois, on ouvre le dernier jour déjà joué
+  function choisirJour() {
+    const duMois = [...cal.jours.keys()].filter(c => c.startsWith(cal.mois)).sort();
+    cal.jour = duMois.filter(c => cal.jours.get(c).some(l => l.juste !== null)).at(-1) ?? duMois[0] ?? null;
+    calendrier();
+  }
+  function resultats(journal, fiabilite) {
+    const entier = new Intl.NumberFormat('fr-FR');
+    const somme = champ => fiabilite.saisons.reduce((total, g) => total + g[champ], 0);
+    const annonce = {'sûr': 'Quand l’IA annonce 80 % ou plus', solide: 'Quand elle annonce 70 à 80 %'};
+    const champs = ['date', 'championnat', 'div', 'domicile', 'exterieur', 'score', 'marche', 'texte', 'confiance', 'juste'];
+    cal.lancement = journal.map(l => l.publie_le).sort()[0] ?? '9999';
+    const rejoues = fiabilite.calendrier.map(l => Object.fromEntries(champs.map((c, i) => [c, l[i]]))).filter(l => l.date < cal.lancement);
+    cal.jours = new Map();
+    for (const l of [...rejoues, ...journal]) cal.jours.set(l.date, [...(cal.jours.get(l.date) ?? []), l]);
+    if (cal.jours.size && !cal.mois) {
+      cal.mois = [...cal.jours].filter(([, liste]) => liste.some(l => l.juste !== null)).map(([c]) => c).sort().at(-1)?.slice(0, 7) ?? [...cal.jours.keys()].sort()[0].slice(0, 7);
+      choisirJour();
+    } else if (cal.jours.size) calendrier();
+    const pli = (titre, contenu) => el('details', {class: 'carte'}, el('summary', {}, titre), ...contenu);
+    $('bilan').replaceChildren(
+      el('div', {class: 'carte'}, el('h2', {class: 'ligue'}, 'Toutes les saisons testées, depuis 2017'), el('div', {class: 'bloc'}, el('p', {class: 'grand'}, pct.format(somme('justes') / somme('total'))),
+        el('p', {}, `${entier.format(somme('justes'))} justes sur ${entier.format(somme('total'))}`)), ...fiabilite.niveaux.map(g => taux({...g, nom: annonce[g.nom]}))),
+      pli('Par type de pronostic', fiabilite.types.map(taux)),
+      pli('Par saison', fiabilite.saisons.map(taux)),
+      el('p', {class: 'note'}, 'L’IA ne connaît ni les blessures, ni les suspensions, ni les compositions.'));
+  }
+
+  // Ticket : les deux pronostics les plus sûrs d'une même journée. Style d'après dexter-st (uiverse.io), licence MIT, voir LICENCES.txt.
+  let derniersBillets = null;
+  function billets(...donneesBillets) {
+    if (donneesBillets.length) derniersBillets = donneesBillets;
+    if (!derniersBillets) return;
+    const [liste, bilan] = derniersBillets, entier = new Intl.NumberFormat('fr-FR');
+    const complets = liste.map(t => ({...t, paris: t.matchs.map(p => matchs.find(m => m.domicile === p.domicile && m.exterieur === p.exterieur)).filter(m => m?.pronostic)}))
+      .filter(t => t.paris.length === t.matchs.length && !t.paris.some(commence));
+    if (!complets.length) {
+      $('tickets').replaceChildren(el('p', {class: 'carte vide'}, 'Pas de ticket assez sûr pour les prochains jours. Mieux vaut attendre.'));
+      return;
+    }
+    $('tickets').replaceChildren(...complets.slice(0, 1).flatMap(t => {
+      const tous = () => t.paris.every(suivi);
+      const bouton = el('button', {type: 'button', class: 'suivre large', clic: () => { const cible = !tous(); for (const m of t.paris) if (Boolean(suivi(m)) !== cible) basculer(m); etat(); }}, caseACocher(), el('span'));
+      const etat = () => { bouton.setAttribute('aria-pressed', String(tous())); bouton.lastChild.textContent = tous() ? 'Paris suivis' : `Suivre ces ${t.paris.length} paris`; };
+      etat();
+      // deux moitiés détachables, une par match, aux couleurs de l'équipe choisie
+      const moitie = (m, haut) => {
+        const cote = CHOISIE[m.pronostic.marche], choisie = cote === 'ext' ? m.exterieur : m.domicile, autre = cote === 'ext' ? m.domicile : m.exterieur;
+        return habiller(el('div', {class: `moitie ${haut ? 'haut' : 'bas'}`}, el('i', {class: 'motif', 'aria-hidden': 'true'}), el('i', {class: 'reflet', 'aria-hidden': 'true'}), el('i', {class: 'grain', 'aria-hidden': 'true'}),
+          haut ? el('div', {class: 'entete'}, el('span', {}, 'Ticket'), el('p', {}, majuscule(jourLong.format(enDate(m.jour))))) : null,
+          el('div', {class: 'pari'}, blason(choisie, true), el('div', {}, el('h2', {}, m.pronostic.texte),
+            el('p', {}, `${cote ? `Contre ${autre}` : `${m.domicile} – ${m.exterieur}`}, ${m.instant ? heure.format(m.instant) : 'heure à fixer'}`))),
+          haut ? null : el('div', {class: 'pied'}, el('p', {}, 'Confiance', el('b', {}, pct.format(t.confiance))), el('span', {class: 'code', 'aria-hidden': 'true'}))), choisie);
+      };
+      return [el('article', {class: 'billet'}, ...t.paris.map((m, i) => moitie(m, i === 0))),
+        el('div', {class: 'sous-billet'}, bouton,
+          bilan?.total ? el('p', {}, `En test depuis 2017 : ${entier.format(bilan.justes)} tickets gagnants sur ${entier.format(bilan.total)}, soit ${pct.format(bilan.justes / bilan.total)}.`) : null,
+          el('p', {}, 'Un seul match raté et le ticket est perdu.'))];
+    }));
+  }
+
+  // Profil : pseudo, photo, historique et réglages, tout reste dans ce navigateur.
+  const VIDE = {pseudo: '', photo: ''};
+  let identite = garde.lire('profil', VIDE), edition = null, filtre = 'tous', effacer = false;
+  const zoneFiltres = el('div', {class: 'ligues', role: 'group', 'aria-label': 'Filtrer mes paris'});
+  const avatar = photo => photo ? el('img', {class: 'avatar', src: photo, alt: ''}) : el('span', {class: 'avatar'}, dessin('M12 12.500a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.8-3.800 3.700-5.500 7.500-5.500s6.700 1.700 7.500 5.500'));
+  async function reduire(fichier) {
+    const image = await createImageBitmap(fichier), cote = Math.min(image.width, image.height), toile = el('canvas', {width: 256, height: 256});
+    toile.getContext('2d').drawImage(image, (image.width - cote) / 2, (image.height - cote) / 2, cote, cote, 0, 0, 256, 256);
+    return toile.toDataURL('image/jpeg', .85);
+  }
+  function fiche(message = '') {
+    if (!edition) {
+      $('fiche').replaceChildren(el('div', {class: 'carte identite'}, avatar(identite.photo),
+        el('div', {}, el('h2', {}, identite.pseudo || 'Invité'), el('p', {}, identite.pseudo ? 'Profil gardé sur cet appareil' : 'Crée ton profil avec un pseudo et une photo')),
+        el('button', {type: 'button', class: 'bouton', clic: () => { edition = {...identite}; fiche(); $('pseudo').focus(); }}, identite.pseudo ? 'Modifier' : 'Créer')));
+      return;
+    }
+    const choisir = async evenement => {
+      const [fichier] = evenement.target.files;
+      if (!fichier) return;
+      edition.pseudo = $('pseudo').value;
+      try { edition.photo = await reduire(fichier); fiche(); } catch { fiche('Cette image ne peut pas être lue. Essaie une photo JPG ou PNG.'); }
+    };
+    const enregistrer = evenement => {
+      evenement.preventDefault();
+      const pseudo = $('pseudo').value.trim();
+      if (!pseudo) { edition.pseudo = ''; fiche('Écris un pseudo pour enregistrer.'); $('pseudo').focus(); return; }
+      identite = {pseudo, photo: edition.photo};
+      const garde_ = garde.ecrire('profil', identite);
+      edition = null;
+      fiche();
+      if (!garde_) $('fiche').querySelector('p').textContent = 'Ce navigateur bloque l’enregistrement : le profil disparaîtra à la fermeture';
+    };
+    const champ = el('input', {id: 'pseudo', type: 'text', maxlength: 20, autocomplete: 'nickname', placeholder: 'Ton pseudo', 'aria-label': 'Pseudo'});
+    champ.value = edition.pseudo;
+    const photo = el('input', {type: 'file', accept: 'image/*', class: 'cache', id: 'photo'});
+    photo.addEventListener('change', choisir);
+    const formulaire = el('form', {class: 'carte edition'}, el('div', {class: 'portrait'}, avatar(edition.photo), photo, el('label', {for: 'photo', class: 'bouton'}, edition.photo ? 'Changer la photo' : 'Ajouter une photo')),
+      champ, message ? el('p', {class: 'alerte', role: 'alert'}, message) : null,
+      el('div', {class: 'actions'}, el('button', {type: 'button', class: 'bouton', clic: () => { edition = null; fiche(); }}, identite.pseudo ? 'Annuler' : 'Rester invité'), el('button', {type: 'submit', class: 'bouton plein'}, 'Enregistrer')));
+    formulaire.addEventListener('submit', enregistrer);
+    $('fiche').replaceChildren(formulaire);
+  }
+  // les résultats arrivent du journal ; une fois connus, ils sont gardés avec le pari
+  function regler(journal) {
+    let change = false;
+    for (const s of suivis) {
+      const l = s.juste === null && journal.find(j => j.domicile === s.domicile && j.exterieur === s.exterieur && j.marche === s.marche && Math.abs(enDate(j.date) - enDate(s.date)) <= 864e5);
+      if (l && l.juste !== null) { s.juste = l.juste; s.score = l.score; change = true; }
+    }
+    if (change) garde.ecrire('suivis', suivis);
+  }
+  function profil() {
+    if (!edition) fiche();
+    const regles = suivis.filter(s => s.juste !== null), justes = regles.filter(s => s.juste).length;
+    const FILTRES = {tous: ['Tous', () => true], attente: ['En attente', s => s.juste === null], justes: ['Justes', s => s.juste === true], rates: ['Ratés', s => s.juste === false]};
+    const liste = suivis.filter(FILTRES[filtre][1]).sort((a, b) => b.date.localeCompare(a.date));
+    const chiffre = (valeur, texte) => el('div', {}, el('b', {}, valeur), el('span', {}, texte));
+    $('suivis').replaceChildren(
+      el('div', {class: 'carte'}, el('div', {class: 'chiffres'}, chiffre(regles.length ? pct.format(justes / regles.length) : '–', 'Réussite'), chiffre(String(justes), 'Justes'),
+        chiffre(String(regles.length - justes), 'Ratés'), chiffre(String(suivis.length - regles.length), 'En attente')),
+        suivis.length ? zoneFiltres : null),
+      ...(liste.length ? [...new Set(liste.map(s => s.date))].map(date => el('div', {class: 'carte'}, el('h2', {class: 'ligue'}, majuscule(jourLong.format(enDate(date)))), ...liste.filter(s => s.date === date).map(rangeeReglee)))
+        : [el('p', {class: 'carte vide'}, suivis.length ? 'Aucun pari ici pour le moment.' : 'Coche la case à côté d’un pari pour le suivre. Tu le retrouveras ici avec son résultat.')]));
+    if (suivis.length) onglets(zoneFiltres, Object.entries(FILTRES).map(([nom, [texte, test]]) => [nom, texte, suivis.filter(test).length]), filtre, nom => { filtre = nom; profil(); });
+    const theme = garde.lire('theme', 'auto');
+    $('reglages').replaceChildren(el('div', {class: 'carte'}, el('h2', {class: 'ligue'}, 'Réglages'),
+      el('div', {class: 'reglage'}, el('span', {}, 'Apparence'), el('div', {class: 'segments', role: 'group', 'aria-label': 'Apparence'}, ...[['auto', 'Auto'], ['light', 'Clair'], ['dark', 'Sombre']].map(([valeur, texte]) =>
+        el('button', {type: 'button', 'aria-pressed': String(valeur === theme), clic: () => { garde.ecrire('theme', valeur); appliquerTheme(valeur); redessiner(); }}, texte)))),
+      el('div', {class: 'reglage'}, el('span', {}, effacer ? 'Tout effacer pour de bon ?' : 'Profil et historique'), el('div', {class: 'actions'},
+        effacer ? el('button', {type: 'button', class: 'bouton', clic: () => { effacer = false; profil(); }}, 'Non') : null,
+        el('button', {type: 'button', class: 'bouton danger', clic: () => {
+          if (effacer) { suivis = []; identite = VIDE; edition = null; garde.ecrire('suivis', suivis); garde.ecrire('profil', identite); filtre = 'tous'; }
+          effacer = !effacer;
+          redessiner();
+        }}, effacer ? 'Oui, effacer' : 'Effacer')))));
+  }
+  function redessiner() {
+    if (donnees) afficher();
+    if (cal.jours.size) calendrier();
+    billets();
+    profil();
+  }
+
+  const VUES = ['matchs', 'ticket', 'resultats', 'profil'];
+  function montrer(nom) {
+    fermer();
+    for (const section of VUES) $(section).hidden = section !== nom;
+    for (const bouton of document.querySelectorAll('[data-vue]')) {
+      if (bouton.dataset.vue === nom) bouton.setAttribute('aria-current', 'page'); else bouton.removeAttribute('aria-current');
+    }
+    document.body.classList.toggle('seul', nom !== 'matchs');
+    if (nom === 'ticket') billets();
+    document.querySelector('.onglets').style.setProperty('--rang', VUES.indexOf(nom));
+    scrollTo(0, 0);
+  }
+
+  // ouvert par double-clic, le navigateur interdit fetch : les mêmes données arrivent par un script
+  const copieLocale = () => new Promise((fini, echec) => {
+    const script = el('script', {src: 'data/local.js'});
+    script.onload = () => fini(window.DONNEES);
+    script.onerror = echec;
+    document.head.append(script);
+  });
+  const lire = async nom => {
+    if (location.protocol === 'file:') return (window.DONNEES ?? await copieLocale())[nom];
+    const reponse = await fetch(`data/${nom}.json`, {cache: 'no-cache'});
+    if (!reponse.ok) throw new Error(nom);
+    return reponse.json();
+  };
+  async function charger() {
+    try {
+      const [pronostics, journal, fiabilite] = await Promise.all([lire('pronostics'), lire('journal'), lire('fiabilite')]);
+      donnees = pronostics;
+      matchs = pronostics.matchs.map(m => {
+        const instant = m.coup_d_envoi ? new Date(m.coup_d_envoi) : null;
+        return {...m, instant, jour: instant ? cleJour.format(instant) : m.date};
+      }).filter(m => m.jour >= cleJour.format(new Date()));
+      $('etat').textContent = `Mis à jour le ${dateCourte.format(enDate(donnees.mis_a_jour))}`;
+      const age = Math.floor((enDate(cleJour.format(new Date())) - enDate(donnees.mis_a_jour)) / 864e5);
+      $('retard').hidden = age < 2;
+      $('retard').textContent = `Pronostics pas à jour depuis ${age} jours. Ne t’y fie pas pour l’instant.`;
+      regler(journal);
+      afficher();
+      resultats(journal, fiabilite);
+      billets(pronostics.tickets ?? [], fiabilite.tickets);
+      profil();
+    } catch {
+      $('etat').textContent = matchs.length ? 'Hors ligne : derniers pronostics connus.' : 'Pronostics injoignables. Vérifie la connexion puis rouvre l’application.';
+    }
+  }
+
+  for (const bouton of document.querySelectorAll('[data-vue]')) bouton.addEventListener('click', () => montrer(bouton.dataset.vue));
+  $('voile').addEventListener('click', fermer);
+  balayage($('matchs'), changerJour);
+  balayage($('calendrier'), pas => { if (cal.jours.size) changerMois(pas); });
+  addEventListener('keydown', evenement => {
+    if (evenement.key === 'Escape') fermer();
+    if (evenement.key === 'Tab' && document.documentElement.classList.contains('ouvert')) { evenement.preventDefault(); $('detail').querySelector('.fermer').focus(); }
+    if (['ArrowDown', 'ArrowUp'].includes(evenement.key) && document.activeElement?.dataset.cle) {
+      const tous = [...document.querySelectorAll('[data-cle]')].filter(b => b.offsetParent);
+      const suivant = tous[tous.indexOf(document.activeElement) + (evenement.key === 'ArrowDown' ? 1 : -1)];
+      if (suivant) { evenement.preventDefault(); suivant.focus(); if (grandEcran.matches) suivant.click(); }
+    }
+  });
+  grandEcran.addEventListener('change', () => { fermer(); if (donnees) afficher(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) charger(); });
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { appliquerTheme(garde.lire('theme', 'auto')); redessiner(); });
+  profil();
+  charger();
+}

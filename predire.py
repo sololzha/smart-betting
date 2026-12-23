@@ -1,0 +1,182 @@
+"""Pronostique les prochains matchs, écrit pronostics.json et tient le journal des résultats."""
+import argparse
+import json
+import re
+from datetime import date, datetime, time, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import numpy as np
+
+import donnees
+from cerveau import Cerveau, reponses
+from connaissance import NOMS, etudier
+from strategie import choisir, composer_ticket, libelle, propositions, resultat
+
+ICI = Path(__file__).parent
+
+
+def analyser(marche, x, match):
+    """Les faits du terrain qui portent le pronostic, puis ce qui peut le faire échouer."""
+    v = dict(zip(NOMS, x))
+    ecrire = lambda phrases: [re.sub(r"(\d)\.(\d)", r"\1,\2", texte) for vrai, texte in phrases if vrai]
+    if marche not in ("1", "2", "1X", "X2"):
+        total = (v["attaque_dom"] + v["defense_dom"] + v["attaque_ext"] + v["defense_ext"]) / 2
+        plus25 = (v["plus25_10_dom"] + v["plus25_10_ext"]) / 2
+        faits = [(total, 2.7, f"Leurs matchs récents donnent {total:.1f} buts en moyenne"),
+                 (plus25, .5, f"{plus25:.0%} de leurs 10 derniers matchs ont dépassé 2,5 buts".replace("%", " %"))]
+        beaucoup = marche in ("O2.5", "BTTS")
+        pour = ecrire(((valeur >= seuil) == beaucoup, texte) for valeur, seuil, texte in faits)
+        contre = ecrire(((valeur >= seuil) != beaucoup, texte) for valeur, seuil, texte in faits)
+        return pour or ["L’ensemble des indicateurs va dans ce sens, sans facteur dominant"], (
+            contre or ["Un but très tôt peut changer tout le match"])[0]
+
+    a, b = ("dom", "ext") if marche in ("1", "1X") else ("ext", "dom")
+    A, B = match[a], match[b]
+    points = lambda e: f"{v[f'points5_{e}']:.1f} point{'s' if v[f'points5_{e}'] >= 1.95 else ''} par match sur les 5 derniers"
+    buts = lambda cle: f"{v[cle]:.1f} but{'s' if v[cle] >= 1.95 else ''} par match"
+    lieu = {"dom": "à domicile", "ext": "à l’extérieur"}
+    ecart = v["elo_ecart"] * (1 if a == "dom" else -1)
+    pour = ecrire([
+        (ecart > 50, f"{A} a un niveau {'nettement ' if ecart > 120 else ''}supérieur sur la durée"),
+        (v[f"points5_{a}"] >= 2, f"{A} prend {points(a)}"),
+        (v[f"points5_{b}"] <= .8, f"{B} ne prend que {points(b)}" if v[f"points5_{b}"] else f"{B} a perdu ses 5 derniers matchs"),
+        (v[f"defense_lieu_{b}"] >= 1.6, f"{B} encaisse {buts(f'defense_lieu_{b}')} {lieu[b]}"),
+        (v[f"attaque_lieu_{a}"] >= 1.6, f"{A} marque {buts(f'attaque_lieu_{a}')} {lieu[a]}"),
+        (v[f"repos_{a}"] - v[f"repos_{b}"] >= 3, f"{A} a eu plus de repos"),
+    ])
+    contre = ecrire([
+        (v[f"points5_{b}"] >= 1.8, f"{B} est en forme : {points(b)}"),
+        (v[f"points5_{a}"] <= 1, f"{A} traverse une mauvaise passe : {points(a)}"),
+        (v[f"defense_lieu_{a}"] >= 1.5, f"{A} encaisse {buts(f'defense_lieu_{a}')} {lieu[a]}"),
+        (v[f"repos_{b}"] - v[f"repos_{a}"] >= 3, f"{B} a eu plus de repos"),
+        (marche in ("1", "2"), "Un match nul suffit à faire échouer ce pronostic"),
+    ])
+    return pour[:2] or ["L’ensemble des indicateurs va dans ce sens, sans facteur dominant"], (
+        contre or ["Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"])[0]
+
+
+def coup_d_envoi(match):
+    """Le calendrier donne l'heure de Londres ; on publie l'instant exact."""
+    try:
+        heure = time.fromisoformat(match["heure"])
+    except ValueError:
+        return None
+    return datetime.combine(match["jour"], heure, ZoneInfo("Europe/London")).astimezone(timezone.utc).isoformat()
+
+
+def portrait(nom, memoire, lieu):
+    equipe = memoire.equipes[nom]
+    chiffre = lambda cle: round(equipe.moyennes[cle], 1) if cle in equipe.moyennes else None
+    return {"forme": ["V" if p == 3 else "N" if p else "D" for _, _, p in list(equipe.recents)[-5:]],
+            "marques": chiffre(f"marques_{lieu}"), "encaisses": chiffre(f"encaisses_{lieu}"),
+            "tirs_cadres": chiffre("cadres"), "points_match": round(equipe.points / equipe.joues, 1) if equipe.joues else None}
+
+
+def pronostiquer(matchs, prochains):
+    X, memoire = etudier(matchs)
+    cibles = reponses(matchs)
+    saisons = np.array([m["saison"] for m in matchs])
+    divisions = np.array([m["div"] for m in matchs])
+    utiles, recents = saisons > saisons.min(), saisons >= saisons.max() - 3
+    cerveau = Cerveau().apprendre(X[utiles], {n: y[utiles] for n, y in cibles.items()})
+    vecteurs = np.array([memoire.decrire(m) for m in prochains], float)
+    estimations, sortie = cerveau.estimer(vecteurs), []
+    joues = NOMS.index("joues_dom"), NOMS.index("joues_ext")
+    for i, match in enumerate(prochains):
+        ligue = recents & (divisions == match["div"])
+        fiche = {"championnat": donnees.CHAMPIONNATS[match["div"]], "div": match["div"], "date": match["jour"].isoformat(),
+                 "coup_d_envoi": coup_d_envoi(match), "domicile": match["dom"], "exterieur": match["ext"], "equipes": {"domicile": portrait(match["dom"], memoire, "dom"), "exterieur": portrait(match["ext"], memoire, "ext")},
+                 "pronostic": None, "marches": []}
+        sortie.append(fiche)
+        if not ligue.any():
+            continue
+        liste = propositions(estimations, i, {n: float(np.nanmean(y[ligue])) for n, y in cibles.items()})
+        fiche["marches"] = [{"texte": libelle(p["marche"], match), "chance": round(p["chance"], 3)} for p in liste]
+        choix = choisir(liste, *vecteurs[i, joues])
+        if choix:
+            pour, risque = analyser(choix["marche"], vecteurs[i], match)
+            fiche["pronostic"] = {"marche": choix["marche"], "texte": libelle(choix["marche"], match), "confiance": round(choix["confiance"], 3),
+                                  "niveau": choix["niveau"], "raisons": pour, "risque": risque}
+    return sorted(sortie, key=lambda f: -(f["pronostic"] or {"confiance": 0})["confiance"])
+
+
+def figer(fiches, fichier):
+    """Un pronostic déjà publié ne change plus : l'application montre celui du journal."""
+    publies = {(l["date"], l["domicile"], l["exterieur"]): l for l in json.loads(fichier.read_text(encoding="utf-8"))}
+    for fiche in fiches:
+        ligne = publies.get((fiche["date"], fiche["domicile"], fiche["exterieur"]))
+        if ligne:
+            fiche["pronostic"] = {cle: ligne[cle] for cle in ("marche", "texte", "confiance", "niveau", "raisons", "risque")}
+
+
+def tickets(fiches):
+    """Un ticket de deux matchs par jour, seulement les jours où il est assez sûr."""
+    sortie = []
+    for jour in sorted({f["date"] for f in fiches}):
+        retenues = [f for f in fiches if f["date"] == jour and f["pronostic"]]
+        ticket = composer_ticket([f["pronostic"]["confiance"] for f in retenues])
+        if ticket:
+            sortie.append({"date": jour, "confiance": round(ticket[1], 3),
+                           "matchs": [{"domicile": retenues[i]["domicile"], "exterieur": retenues[i]["exterieur"]} for i in ticket[0]]})
+    return sorted(sortie, key=lambda t: -t["confiance"])
+
+
+def tenir_journal(fichier, fiches, matchs, aujourd_hui):
+    """Un pronostic est figé la première fois qu'il est publié, puis réglé avec le score réel."""
+    journal = json.loads(fichier.read_text(encoding="utf-8")) if fichier.exists() else []
+    connus = {(l["date"], l["domicile"], l["exterieur"]) for l in journal}
+    for fiche in fiches:
+        if fiche["pronostic"] and (fiche["date"], fiche["domicile"], fiche["exterieur"]) not in connus:
+            journal.append({**{k: fiche.get(k) for k in ("date", "championnat", "div", "domicile", "exterieur")}, **fiche["pronostic"],
+                            "publie_le": aujourd_hui.isoformat(), "score": None, "juste": None})
+    joues = {(m["jour"].isoformat(), m["dom"], m["ext"]): m for m in matchs[-20000:]}
+    for ligne in journal:
+        match = joues.get((ligne["date"], ligne["domicile"], ligne["exterieur"]))
+        if ligne["juste"] is None and match:
+            ligne["score"] = "{}-{}".format(*match["buts"])
+            ligne["juste"] = resultat(ligne["marche"], {n: y[0] for n, y in reponses([match]).items()})
+    fichier.write_text(json.dumps(journal, ensure_ascii=False, indent=1), encoding="utf-8")
+    return [l["juste"] for l in journal if l["juste"] is not None]
+
+
+def copie_locale(dossier):
+    """Les mêmes données en script, pour ouvrir le site par double-clic."""
+    contenu = {nom: json.loads((dossier / f"{nom}.json").read_text(encoding="utf-8"))
+               for nom in ("pronostics", "journal", "fiabilite") if (dossier / f"{nom}.json").exists()}
+    (dossier / "local.js").write_text("window.DONNEES = " + json.dumps(contenu, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
+
+
+def main():
+    analyse = argparse.ArgumentParser(description="Pronostique les prochains matchs de foot.")
+    analyse.add_argument("--data", type=Path, default=donnees.DOSSIER)
+    analyse.add_argument("--sortie", type=Path, default=ICI / "site" / "data")
+    analyse.add_argument("--jours", type=int, default=4, help="au-delà, la forme aura changé avant le match")
+    analyse.add_argument("--hors-ligne", action="store_true", help="ne télécharge rien")
+    options = analyse.parse_args()
+    aujourd_hui = date.today()
+    if not options.hors_ligne:
+        if not donnees.telecharger(options.data):
+            raise SystemExit("Les matchs récents n'ont pas pu être téléchargés : rien n'est publié, l'ancienne version reste en place.")
+    matchs = donnees.charger(options.data)
+    prochains = [m for m in donnees.a_venir(options.data, aujourd_hui) if m["jour"] <= aujourd_hui + timedelta(days=options.jours)]
+    if not matchs:
+        raise SystemExit("Aucun historique trouvé : vérifie la connexion ou le dossier de données.")
+    fiches = pronostiquer(matchs, prochains) if prochains else []
+    options.sortie.mkdir(parents=True, exist_ok=True)
+    bilan = tenir_journal(options.sortie / "journal.json", fiches, matchs, aujourd_hui)
+    figer(fiches, options.sortie / "journal.json")
+    (options.sortie / "pronostics.json").write_text(json.dumps(
+        {"mis_a_jour": aujourd_hui.isoformat(), "dernier_match_connu": matchs[-1]["jour"].isoformat(),
+         "bilan": {"regles": len(bilan), "justes": sum(bilan)}, "tickets": tickets(fiches), "matchs": fiches}, ensure_ascii=False, indent=1), encoding="utf-8")
+    copie_locale(options.sortie)
+    print(f"{len(fiches)} matchs étudiés, {sum(f['pronostic'] is not None for f in fiches)} pronostics retenus.\n")
+    for f in fiches:
+        if f["pronostic"]:
+            p = f["pronostic"]
+            print(f"[{p['niveau']}] {p['confiance']:.0%}  {p['texte']}  |  {f['domicile']} - {f['exterieur']} ({f['championnat']}, {f['date']})")
+            print("        " + ". ".join(p["raisons"]))
+
+
+if __name__ == "__main__":
+    main()
