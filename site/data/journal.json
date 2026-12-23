@@ -395,5 +395,43 @@
   "publie_le": "2026-12-23",
   "score": null,
   "juste": null
+ },
+ {
+  "date": "2026-12-27",
+  "championnat": "Jupiler League",
+  "div": "B1",
+  "domicile": "Genk",
+  "exterieur": "Lommel SK",
+  "marche": "1X",
+  "texte": "Genk ne perd pas",
+  "confiance": 0.802,
+  "niveau": "sûr",
+  "raisons": [
+   "Genk a un niveau supérieur sur la durée",
+   "Lommel SK ne prend que 0,6 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-26",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Oxford",
+  "exterieur": "Plymouth",
+  "marche": "1X",
+  "texte": "Oxford ne perd pas",
+  "confiance": 0.774,
+  "niveau": "solide",
+  "raisons": [
+   "Oxford a un niveau supérieur sur la durée",
+   "Oxford prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-23",
+  "score": null,
+  "juste": null
  }
 ]

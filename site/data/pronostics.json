@@ -25,12 +25,12 @@
    "confiance": 0.729,
    "matchs": [
     {
-     "domicile": "Mantova",
-     "exterieur": "Padova"
-    },
-    {
      "domicile": "Crystal Palace",
      "exterieur": "Arsenal"
+    },
+    {
+     "domicile": "Mantova",
+     "exterieur": "Padova"
     }
    ]
   }
@@ -85,55 +85,55 @@
    "marches": [
     {
      "texte": "Huddersfield ne perd pas",
-     "chance": 0.894
+     "chance": 0.888
     },
     {
      "texte": "Huddersfield marque",
-     "chance": 0.893
+     "chance": 0.884
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.787
+     "chance": 0.783
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.714
-    },
-    {
-     "texte": "Huddersfield gagne",
-     "chance": 0.686
+     "chance": 0.713
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.682
+     "chance": 0.692
+    },
+    {
+     "texte": "Huddersfield gagne",
+     "chance": 0.678
     },
     {
      "texte": "Blackpool marque",
-     "chance": 0.565
+     "chance": 0.545
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.563
+     "chance": 0.549
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.517
+     "chance": 0.501
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.483
+     "chance": 0.499
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.437
+     "chance": 0.451
     },
     {
      "texte": "Blackpool ne perd pas",
-     "chance": 0.314
+     "chance": 0.322
     },
     {
      "texte": "Blackpool gagne",
-     "chance": 0.106
+     "chance": 0.112
     }
    ]
   },
@@ -186,156 +186,156 @@
    "marches": [
     {
      "texte": "Club Brugge marque",
-     "chance": 0.927
+     "chance": 0.93
     },
     {
      "texte": "Club Brugge ne perd pas",
-     "chance": 0.888
+     "chance": 0.89
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.871
+     "chance": 0.865
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.821
+     "chance": 0.82
     },
     {
      "texte": "Club Brugge gagne",
-     "chance": 0.723
+     "chance": 0.733
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.685
+     "chance": 0.704
     },
     {
      "texte": "Charleroi marque",
-     "chance": 0.653
+     "chance": 0.656
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.577
+     "chance": 0.587
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.522
+     "chance": 0.517
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.423
+     "chance": 0.413
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.315
+     "chance": 0.296
     },
     {
      "texte": "Charleroi ne perd pas",
-     "chance": 0.277
+     "chance": 0.267
     },
     {
      "texte": "Charleroi gagne",
-     "chance": 0.112
+     "chance": 0.11
     }
    ]
   },
   {
-   "championnat": "Jupiler League",
-   "div": "B1",
-   "date": "2026-12-26",
-   "coup_d_envoi": "2026-12-26T19:45:00+00:00",
-   "domicile": "Standard",
-   "exterieur": "St. Gilloise",
+   "championnat": "Scottish Premiership",
+   "div": "SC0",
+   "date": "2026-12-27",
+   "coup_d_envoi": "2026-12-27T12:00:00+00:00",
+   "domicile": "Hearts",
+   "exterieur": "Hibernian",
    "equipes": {
     "domicile": {
      "forme": [
       "V",
       "V",
       "V",
-      "D",
+      "V",
       "D"
      ],
-     "marques": 1.1,
+     "marques": 2.5,
      "encaisses": 1.0,
-     "tirs_cadres": 4.2,
-     "points_match": 1.4
+     "tirs_cadres": 6.2,
+     "points_match": 1.9
     },
     "exterieur": {
      "forme": [
       "V",
+      "D",
       "V",
-      "V",
-      "V",
+      "D",
       "N"
      ],
-     "marques": 1.9,
-     "encaisses": 0.8,
-     "tirs_cadres": 6.3,
-     "points_match": 2.6
+     "marques": 1.4,
+     "encaisses": 1.3,
+     "tirs_cadres": 3.6,
+     "points_match": 1.0
     }
    },
    "pronostic": {
-    "marche": "X2",
-    "texte": "St. Gilloise ne perd pas",
-    "confiance": 0.865,
-    "niveau": "sûr",
+    "marche": "1",
+    "texte": "Hearts gagne",
+    "confiance": 0.704,
+    "niveau": "solide",
     "raisons": [
-     "St. Gilloise a un niveau nettement supérieur sur la durée",
-     "St. Gilloise prend 2,6 points par match sur les 5 derniers"
+     "Hearts a un niveau nettement supérieur sur la durée",
+     "Hearts prend 2,4 points par match sur les 5 derniers"
     ],
-    "risque": "Standard est en forme : 1,8 point par match sur les 5 derniers"
+    "risque": "Un match nul suffit à faire échouer ce pronostic"
    },
    "marches": [
     {
-     "texte": "St. Gilloise marque",
-     "chance": 0.89
+     "texte": "Hearts marque",
+     "chance": 0.918
     },
     {
-     "texte": "St. Gilloise ne perd pas",
-     "chance": 0.869
+     "texte": "Hearts ne perd pas",
+     "chance": 0.883
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.799
+     "chance": 0.86
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.731
+     "chance": 0.801
     },
     {
-     "texte": "St. Gilloise gagne",
-     "chance": 0.698
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.645
-    },
-    {
-     "texte": "Standard marque",
-     "chance": 0.575
+     "texte": "Hearts gagne",
+     "chance": 0.716
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.577
+     "chance": 0.668
+    },
+    {
+     "texte": "Hibernian marque",
+     "chance": 0.589
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.555
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.545
+     "chance": 0.529
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.455
+     "chance": 0.471
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.423
+     "chance": 0.332
     },
     {
-     "texte": "Standard ne perd pas",
-     "chance": 0.302
+     "texte": "Hibernian ne perd pas",
+     "chance": 0.284
     },
     {
-     "texte": "Standard gagne",
-     "chance": 0.131
+     "texte": "Hibernian gagne",
+     "chance": 0.117
     }
    ]
   },
@@ -388,7 +388,7 @@
    "marches": [
     {
      "texte": "Luton marque",
-     "chance": 0.892
+     "chance": 0.887
     },
     {
      "texte": "Luton ne perd pas",
@@ -396,11 +396,11 @@
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.805
+     "chance": 0.807
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.73
+     "chance": 0.731
     },
     {
      "texte": "Luton gagne",
@@ -408,27 +408,27 @@
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.668
-    },
-    {
-     "texte": "Bromley marque",
-     "chance": 0.557
+     "chance": 0.674
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.564
+     "chance": 0.57
+    },
+    {
+     "texte": "Bromley marque",
+     "chance": 0.546
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.532
+     "chance": 0.521
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.468
+     "chance": 0.479
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.436
+     "chance": 0.43
     },
     {
      "texte": "Bromley ne perd pas",
@@ -437,6 +437,208 @@
     {
      "texte": "Bromley gagne",
      "chance": 0.119
+    }
+   ]
+  },
+  {
+   "championnat": "Jupiler League",
+   "div": "B1",
+   "date": "2026-12-26",
+   "coup_d_envoi": "2026-12-26T19:45:00+00:00",
+   "domicile": "Standard",
+   "exterieur": "St. Gilloise",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "D"
+     ],
+     "marques": 1.1,
+     "encaisses": 1.0,
+     "tirs_cadres": 4.2,
+     "points_match": 1.4
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "N"
+     ],
+     "marques": 1.9,
+     "encaisses": 0.8,
+     "tirs_cadres": 6.3,
+     "points_match": 2.6
+    }
+   },
+   "pronostic": {
+    "marche": "X2",
+    "texte": "St. Gilloise ne perd pas",
+    "confiance": 0.865,
+    "niveau": "sûr",
+    "raisons": [
+     "St. Gilloise a un niveau nettement supérieur sur la durée",
+     "St. Gilloise prend 2,6 points par match sur les 5 derniers"
+    ],
+    "risque": "Standard est en forme : 1,8 point par match sur les 5 derniers"
+   },
+   "marches": [
+    {
+     "texte": "St. Gilloise marque",
+     "chance": 0.887
+    },
+    {
+     "texte": "St. Gilloise ne perd pas",
+     "chance": 0.87
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.8
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.733
+    },
+    {
+     "texte": "St. Gilloise gagne",
+     "chance": 0.689
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.618
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.596
+    },
+    {
+     "texte": "Standard marque",
+     "chance": 0.572
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.553
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.447
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.404
+    },
+    {
+     "texte": "Standard ne perd pas",
+     "chance": 0.311
+    },
+    {
+     "texte": "Standard gagne",
+     "chance": 0.13
+    }
+   ]
+  },
+  {
+   "championnat": "Premier League",
+   "div": "E0",
+   "date": "2026-12-27",
+   "coup_d_envoi": "2026-12-27T19:00:00+00:00",
+   "domicile": "Crystal Palace",
+   "exterieur": "Arsenal",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "D",
+      "N",
+      "V",
+      "N"
+     ],
+     "marques": 1.3,
+     "encaisses": 1.7,
+     "tirs_cadres": 3.8,
+     "points_match": 0.8
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "N",
+      "N",
+      "V",
+      "V"
+     ],
+     "marques": 1.4,
+     "encaisses": 0.9,
+     "tirs_cadres": 5.2,
+     "points_match": 2.3
+    }
+   },
+   "pronostic": {
+    "marche": "X2",
+    "texte": "Arsenal ne perd pas",
+    "confiance": 0.854,
+    "niveau": "sûr",
+    "raisons": [
+     "Arsenal a un niveau nettement supérieur sur la durée",
+     "Crystal Palace encaisse 1,7 but par match à domicile"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+   },
+   "marches": [
+    {
+     "texte": "Arsenal marque",
+     "chance": 0.886
+    },
+    {
+     "texte": "Arsenal ne perd pas",
+     "chance": 0.869
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.767
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.713
+    },
+    {
+     "texte": "Arsenal gagne",
+     "chance": 0.709
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.668
+    },
+    {
+     "texte": "Crystal Palace marque",
+     "chance": 0.534
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.555
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.55
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.45
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.445
+    },
+    {
+     "texte": "Crystal Palace ne perd pas",
+     "chance": 0.291
+    },
+    {
+     "texte": "Crystal Palace gagne",
+     "chance": 0.131
     }
    ]
   },
@@ -489,11 +691,11 @@
    "marches": [
     {
      "texte": "Mantova marque",
-     "chance": 0.876
+     "chance": 0.873
     },
     {
      "texte": "Mantova ne perd pas",
-     "chance": 0.869
+     "chance": 0.865
     },
     {
      "texte": "Plus de 1,5 but",
@@ -501,245 +703,43 @@
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.706
+     "chance": 0.707
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.7
+     "chance": 0.698
     },
     {
      "texte": "Mantova gagne",
-     "chance": 0.654
+     "chance": 0.649
     },
     {
      "texte": "Padova marque",
-     "chance": 0.569
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.534
+     "chance": 0.556
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.534
+     "chance": 0.543
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.52
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.466
+     "chance": 0.48
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.466
+     "chance": 0.457
     },
     {
      "texte": "Padova ne perd pas",
-     "chance": 0.346
+     "chance": 0.351
     },
     {
      "texte": "Padova gagne",
-     "chance": 0.131
-    }
-   ]
-  },
-  {
-   "championnat": "Championship",
-   "div": "E1",
-   "date": "2026-12-26",
-   "coup_d_envoi": "2026-12-26T15:00:00+00:00",
-   "domicile": "QPR",
-   "exterieur": "Bristol City",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "N",
-      "D",
-      "D",
-      "V",
-      "D"
-     ],
-     "marques": 1.8,
-     "encaisses": 1.3,
-     "tirs_cadres": 4.0,
-     "points_match": 1.5
-    },
-    "exterieur": {
-     "forme": [
-      "D",
-      "D",
-      "D",
-      "D",
-      "D"
-     ],
-     "marques": 0.9,
-     "encaisses": 1.6,
-     "tirs_cadres": 3.9,
-     "points_match": 0.9
-    }
-   },
-   "pronostic": {
-    "marche": "1X",
-    "texte": "QPR ne perd pas",
-    "confiance": 0.832,
-    "niveau": "sûr",
-    "raisons": [
-     "QPR a un niveau supérieur sur la durée",
-     "Bristol City a perdu ses 5 derniers matchs"
-    ],
-    "risque": "QPR traverse une mauvaise passe : 0,8 point par match sur les 5 derniers"
-   },
-   "marches": [
-    {
-     "texte": "QPR marque",
-     "chance": 0.856
-    },
-    {
-     "texte": "QPR ne perd pas",
-     "chance": 0.841
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.775
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.717
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.705
-    },
-    {
-     "texte": "Bristol City marque",
-     "chance": 0.606
-    },
-    {
-     "texte": "QPR gagne",
-     "chance": 0.609
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.542
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.529
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.471
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.458
-    },
-    {
-     "texte": "Bristol City ne perd pas",
-     "chance": 0.391
-    },
-    {
-     "texte": "Bristol City gagne",
-     "chance": 0.159
-    }
-   ]
-  },
-  {
-   "championnat": "League One",
-   "div": "E2",
-   "date": "2026-12-26",
-   "coup_d_envoi": "2026-12-26T15:00:00+00:00",
-   "domicile": "Leicester",
-   "exterieur": "AFC Wimbledon",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "N",
-      "V",
-      "D",
-      "V",
-      "D"
-     ],
-     "marques": 1.5,
-     "encaisses": 1.4,
-     "tirs_cadres": 5.2,
-     "points_match": 1.5
-    },
-    "exterieur": {
-     "forme": [
-      "D",
-      "V",
-      "N",
-      "D",
-      "D"
-     ],
-     "marques": 0.9,
-     "encaisses": 2.1,
-     "tirs_cadres": 3.2,
-     "points_match": 1.1
-    }
-   },
-   "pronostic": {
-    "marche": "1X",
-    "texte": "Leicester ne perd pas",
-    "confiance": 0.815,
-    "niveau": "sûr",
-    "raisons": [
-     "Leicester a un niveau supérieur sur la durée",
-     "AFC Wimbledon ne prend que 0,8 point par match sur les 5 derniers"
-    ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
-   },
-   "marches": [
-    {
-     "texte": "Leicester marque",
-     "chance": 0.853
-    },
-    {
-     "texte": "Leicester ne perd pas",
-     "chance": 0.833
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.78
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.715
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.703
-    },
-    {
-     "texte": "Leicester gagne",
-     "chance": 0.6
-    },
-    {
-     "texte": "AFC Wimbledon marque",
-     "chance": 0.6
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.542
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.525
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.475
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.458
-    },
-    {
-     "texte": "AFC Wimbledon ne perd pas",
-     "chance": 0.4
-    },
-    {
-     "texte": "AFC Wimbledon gagne",
-     "chance": 0.167
+     "chance": 0.135
     }
    ]
   },
@@ -796,15 +796,15 @@
     },
     {
      "texte": "Celtic ne perd pas",
-     "chance": 0.94
+     "chance": 0.941
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.884
+     "chance": 0.88
     },
     {
      "texte": "Celtic gagne",
-     "chance": 0.815
+     "chance": 0.83
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
@@ -812,35 +812,237 @@
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.709
-    },
-    {
-     "texte": "Motherwell marque",
-     "chance": 0.542
+     "chance": 0.719
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.552
+     "chance": 0.545
+    },
+    {
+     "texte": "Motherwell marque",
+     "chance": 0.523
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.51
+     "chance": 0.515
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.448
+     "chance": 0.455
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.291
+     "chance": 0.281
     },
     {
      "texte": "Motherwell ne perd pas",
-     "chance": 0.185
+     "chance": 0.17
     },
     {
      "texte": "Motherwell gagne",
-     "chance": 0.06
+     "chance": 0.059
+    }
+   ]
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2026-12-26",
+   "coup_d_envoi": "2026-12-26T15:00:00+00:00",
+   "domicile": "QPR",
+   "exterieur": "Bristol City",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "V",
+      "D"
+     ],
+     "marques": 1.8,
+     "encaisses": 1.3,
+     "tirs_cadres": 4.0,
+     "points_match": 1.5
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+     ],
+     "marques": 0.9,
+     "encaisses": 1.6,
+     "tirs_cadres": 3.9,
+     "points_match": 0.9
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "QPR ne perd pas",
+    "confiance": 0.832,
+    "niveau": "sûr",
+    "raisons": [
+     "QPR a un niveau supérieur sur la durée",
+     "Bristol City a perdu ses 5 derniers matchs"
+    ],
+    "risque": "QPR traverse une mauvaise passe : 0,8 point par match sur les 5 derniers"
+   },
+   "marches": [
+    {
+     "texte": "QPR marque",
+     "chance": 0.865
+    },
+    {
+     "texte": "QPR ne perd pas",
+     "chance": 0.836
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.78
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.717
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.713
+    },
+    {
+     "texte": "Bristol City marque",
+     "chance": 0.602
+    },
+    {
+     "texte": "QPR gagne",
+     "chance": 0.618
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.537
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.527
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.473
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.463
+    },
+    {
+     "texte": "Bristol City ne perd pas",
+     "chance": 0.382
+    },
+    {
+     "texte": "Bristol City gagne",
+     "chance": 0.164
+    }
+   ]
+  },
+  {
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2026-12-26",
+   "coup_d_envoi": "2026-12-26T15:00:00+00:00",
+   "domicile": "Leicester",
+   "exterieur": "AFC Wimbledon",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "V",
+      "D",
+      "V",
+      "D"
+     ],
+     "marques": 1.5,
+     "encaisses": 1.4,
+     "tirs_cadres": 5.2,
+     "points_match": 1.5
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "D",
+      "D"
+     ],
+     "marques": 0.9,
+     "encaisses": 2.1,
+     "tirs_cadres": 3.2,
+     "points_match": 1.1
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Leicester ne perd pas",
+    "confiance": 0.815,
+    "niveau": "sûr",
+    "raisons": [
+     "Leicester a un niveau supérieur sur la durée",
+     "AFC Wimbledon ne prend que 0,8 point par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+   },
+   "marches": [
+    {
+     "texte": "Leicester marque",
+     "chance": 0.852
+    },
+    {
+     "texte": "Leicester ne perd pas",
+     "chance": 0.83
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.784
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.714
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.696
+    },
+    {
+     "texte": "Leicester gagne",
+     "chance": 0.597
+    },
+    {
+     "texte": "AFC Wimbledon marque",
+     "chance": 0.602
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.55
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.52
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.48
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.45
+    },
+    {
+     "texte": "AFC Wimbledon ne perd pas",
+     "chance": 0.403
+    },
+    {
+     "texte": "AFC Wimbledon gagne",
+     "chance": 0.17
     }
    ]
   },
@@ -893,7 +1095,7 @@
    "marches": [
     {
      "texte": "Santa Clara marque",
-     "chance": 0.83
+     "chance": 0.826
     },
     {
      "texte": "Santa Clara ne perd pas",
@@ -901,47 +1103,148 @@
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.742
+     "chance": 0.746
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.726
+     "chance": 0.738
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.69
+     "chance": 0.691
     },
     {
      "texte": "Estrela marque",
-     "chance": 0.592
+     "chance": 0.599
     },
     {
      "texte": "Santa Clara gagne",
-     "chance": 0.55
+     "chance": 0.552
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.537
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.501
+     "chance": 0.525
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.499
+     "chance": 0.504
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.496
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.463
+     "chance": 0.475
     },
     {
      "texte": "Estrela ne perd pas",
-     "chance": 0.45
+     "chance": 0.448
     },
     {
      "texte": "Estrela gagne",
      "chance": 0.183
+    }
+   ]
+  },
+  {
+   "championnat": "Jupiler League",
+   "div": "B1",
+   "date": "2026-12-27",
+   "coup_d_envoi": "2026-12-27T15:00:00+00:00",
+   "domicile": "Genk",
+   "exterieur": "Lommel SK",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "D",
+      "V"
+     ],
+     "marques": 1.7,
+     "encaisses": 0.9,
+     "tirs_cadres": 5.0,
+     "points_match": 1.5
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "N",
+      "N"
+     ],
+     "marques": 1.2,
+     "encaisses": 1.3,
+     "tirs_cadres": 3.5,
+     "points_match": 1.2
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Genk ne perd pas",
+    "confiance": 0.802,
+    "niveau": "sûr",
+    "raisons": [
+     "Genk a un niveau supérieur sur la durée",
+     "Lommel SK ne prend que 0,6 point par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+   },
+   "marches": [
+    {
+     "texte": "Genk marque",
+     "chance": 0.852
+    },
+    {
+     "texte": "Genk ne perd pas",
+     "chance": 0.821
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.814
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.738
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.659
+    },
+    {
+     "texte": "Lommel SK marque",
+     "chance": 0.628
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.59
+    },
+    {
+     "texte": "Genk gagne",
+     "chance": 0.598
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.529
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.471
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.41
+    },
+    {
+     "texte": "Lommel SK ne perd pas",
+     "chance": 0.402
+    },
+    {
+     "texte": "Lommel SK gagne",
+     "chance": 0.179
     }
    ]
   },
@@ -994,55 +1297,55 @@
    "marches": [
     {
      "texte": "Wolves marque",
-     "chance": 0.853
+     "chance": 0.854
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.82
+     "chance": 0.825
     },
     {
      "texte": "Wolves ne perd pas",
-     "chance": 0.808
+     "chance": 0.807
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.747
+     "chance": 0.745
     },
     {
      "texte": "Swansea marque",
-     "chance": 0.672
+     "chance": 0.667
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.644
+     "chance": 0.641
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.586
+     "chance": 0.593
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.574
+     "chance": 0.567
     },
     {
      "texte": "Wolves gagne",
-     "chance": 0.539
+     "chance": 0.551
     },
     {
      "texte": "Swansea ne perd pas",
-     "chance": 0.461
+     "chance": 0.449
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.426
+     "chance": 0.433
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.414
+     "chance": 0.407
     },
     {
      "texte": "Swansea gagne",
-     "chance": 0.192
+     "chance": 0.193
     }
    ]
   },
@@ -1095,7 +1398,7 @@
    "marches": [
     {
      "texte": "Gent marque",
-     "chance": 0.839
+     "chance": 0.843
     },
     {
      "texte": "Gent ne perd pas",
@@ -1103,47 +1406,248 @@
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.79
+     "chance": 0.795
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.734
+     "chance": 0.732
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.678
+     "chance": 0.68
     },
     {
      "texte": "Antwerp marque",
-     "chance": 0.661
+     "chance": 0.652
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.553
+     "chance": 0.546
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.547
+     "chance": 0.555
     },
     {
      "texte": "Gent gagne",
-     "chance": 0.534
-    },
-    {
-     "texte": "Antwerp ne perd pas",
-     "chance": 0.466
+     "chance": 0.544
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.447
+     "chance": 0.454
+    },
+    {
+     "texte": "Antwerp ne perd pas",
+     "chance": 0.456
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.453
+     "chance": 0.445
     },
     {
      "texte": "Antwerp gagne",
      "chance": 0.197
+    }
+   ]
+  },
+  {
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2026-12-26",
+   "coup_d_envoi": "2026-12-26T15:00:00+00:00",
+   "domicile": "Oxford",
+   "exterieur": "Plymouth",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "D",
+      "V"
+     ],
+     "marques": 1.7,
+     "encaisses": 1.0,
+     "tirs_cadres": 5.1,
+     "points_match": 2.0
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "N",
+      "N",
+      "D",
+      "N"
+     ],
+     "marques": 1.5,
+     "encaisses": 1.5,
+     "tirs_cadres": 4.6,
+     "points_match": 1.3
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Oxford ne perd pas",
+    "confiance": 0.774,
+    "niveau": "solide",
+    "raisons": [
+     "Oxford a un niveau supérieur sur la durée",
+     "Oxford prend 2,0 points par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+   },
+   "marches": [
+    {
+     "texte": "Oxford marque",
+     "chance": 0.844
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.8
+    },
+    {
+     "texte": "Oxford ne perd pas",
+     "chance": 0.791
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.733
+    },
+    {
+     "texte": "Plymouth marque",
+     "chance": 0.685
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.675
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.559
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.551
+    },
+    {
+     "texte": "Oxford gagne",
+     "chance": 0.535
+    },
+    {
+     "texte": "Plymouth ne perd pas",
+     "chance": 0.465
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.449
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.441
+    },
+    {
+     "texte": "Plymouth gagne",
+     "chance": 0.209
+    }
+   ]
+  },
+  {
+   "championnat": "Premier League",
+   "div": "E0",
+   "date": "2026-12-26",
+   "coup_d_envoi": "2026-12-26T17:30:00+00:00",
+   "domicile": "Hull",
+   "exterieur": "Liverpool",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "D"
+     ],
+     "marques": 1.5,
+     "encaisses": 1.1,
+     "tirs_cadres": 3.9,
+     "points_match": 1.5
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "V",
+      "D",
+      "N",
+      "V"
+     ],
+     "marques": 1.6,
+     "encaisses": 1.5,
+     "tirs_cadres": 5.3,
+     "points_match": 1.8
+    }
+   },
+   "pronostic": {
+    "marche": "X2",
+    "texte": "Liverpool ne perd pas",
+    "confiance": 0.725,
+    "niveau": "solide",
+    "raisons": [
+     "Liverpool a un niveau supérieur sur la durée"
+    ],
+    "risque": "Hull est en forme : 2,0 points par match sur les 5 derniers"
+   },
+   "marches": [
+    {
+     "texte": "Liverpool marque",
+     "chance": 0.824
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.789
+    },
+    {
+     "texte": "Liverpool ne perd pas",
+     "chance": 0.76
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.717
+    },
+    {
+     "texte": "Hull marque",
+     "chance": 0.699
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.676
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.568
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.56
+    },
+    {
+     "texte": "Liverpool gagne",
+     "chance": 0.504
+    },
+    {
+     "texte": "Hull ne perd pas",
+     "chance": 0.496
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.44
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.432
+    },
+    {
+     "texte": "Hull gagne",
+     "chance": 0.24
     }
    ]
   },
@@ -1196,155 +1700,55 @@
    "marches": [
     {
      "texte": "Brighton marque",
-     "chance": 0.782
+     "chance": 0.792
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.749
     },
     {
      "texte": "Brighton ne perd pas",
-     "chance": 0.747
+     "chance": 0.744
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.735
+     "chance": 0.727
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.719
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.729
+     "chance": 0.721
     },
     {
      "texte": "Fulham marque",
-     "chance": 0.652
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.519
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.513
+     "chance": 0.674
     },
     {
      "texte": "Fulham ne perd pas",
-     "chance": 0.514
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.487
-    },
-    {
-     "texte": "Brighton gagne",
-     "chance": 0.486
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.481
-    },
-    {
-     "texte": "Fulham gagne",
-     "chance": 0.253
-    }
-   ]
-  },
-  {
-   "championnat": "Premier League",
-   "div": "E0",
-   "date": "2026-12-26",
-   "coup_d_envoi": "2026-12-26T17:30:00+00:00",
-   "domicile": "Hull",
-   "exterieur": "Liverpool",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "N",
-      "V",
-      "V",
-      "D"
-     ],
-     "marques": 1.5,
-     "encaisses": 1.1,
-     "tirs_cadres": 3.9,
-     "points_match": 1.5
-    },
-    "exterieur": {
-     "forme": [
-      "N",
-      "V",
-      "D",
-      "N",
-      "V"
-     ],
-     "marques": 1.6,
-     "encaisses": 1.5,
-     "tirs_cadres": 5.3,
-     "points_match": 1.8
-    }
-   },
-   "pronostic": {
-    "marche": "X2",
-    "texte": "Liverpool ne perd pas",
-    "confiance": 0.725,
-    "niveau": "solide",
-    "raisons": [
-     "Liverpool a un niveau supérieur sur la durée"
-    ],
-    "risque": "Hull est en forme : 2,0 points par match sur les 5 derniers"
-   },
-   "marches": [
-    {
-     "texte": "Liverpool marque",
-     "chance": 0.814
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.784
-    },
-    {
-     "texte": "Liverpool ne perd pas",
-     "chance": 0.747
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.716
-    },
-    {
-     "texte": "Hull marque",
-     "chance": 0.699
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.666
+     "chance": 0.532
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.563
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.545
-    },
-    {
-     "texte": "Hull ne perd pas",
-     "chance": 0.504
-    },
-    {
-     "texte": "Liverpool gagne",
-     "chance": 0.496
+     "chance": 0.524
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.455
+     "chance": 0.518
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.482
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.437
+     "chance": 0.476
     },
     {
-     "texte": "Hull gagne",
-     "chance": 0.253
+     "texte": "Brighton gagne",
+     "chance": 0.468
+    },
+    {
+     "texte": "Fulham gagne",
+     "chance": 0.256
     }
    ]
   },
@@ -1397,155 +1801,55 @@
    "marches": [
     {
      "texte": "Middlesbrough marque",
-     "chance": 0.804
+     "chance": 0.795
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.775
+     "chance": 0.78
     },
     {
      "texte": "Middlesbrough ne perd pas",
-     "chance": 0.739
+     "chance": 0.748
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.724
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.691
+     "chance": 0.725
     },
     {
      "texte": "Sheffield United marque",
-     "chance": 0.692
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.563
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.532
-    },
-    {
-     "texte": "Sheffield United ne perd pas",
-     "chance": 0.526
-    },
-    {
-     "texte": "Middlesbrough gagne",
-     "chance": 0.474
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.468
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.437
-    },
-    {
-     "texte": "Sheffield United gagne",
-     "chance": 0.261
-    }
-   ]
-  },
-  {
-   "championnat": "Championship",
-   "div": "E1",
-   "date": "2026-12-26",
-   "coup_d_envoi": "2026-12-26T15:00:00+00:00",
-   "domicile": "Charlton",
-   "exterieur": "Southampton",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "D",
-      "V",
-      "D",
-      "N",
-      "N"
-     ],
-     "marques": 1.3,
-     "encaisses": 1.0,
-     "tirs_cadres": 3.5,
-     "points_match": 1.1
-    },
-    "exterieur": {
-     "forme": [
-      "V",
-      "D",
-      "N",
-      "D",
-      "V"
-     ],
-     "marques": 1.4,
-     "encaisses": 1.8,
-     "tirs_cadres": 5.0,
-     "points_match": 1.8
-    }
-   },
-   "pronostic": {
-    "marche": "X2",
-    "texte": "Southampton ne perd pas",
-    "confiance": 0.725,
-    "niveau": "solide",
-    "raisons": [
-     "Southampton a un niveau nettement supérieur sur la durée"
-    ],
-    "risque": "Southampton encaisse 1,8 but par match à l’extérieur"
-   },
-   "marches": [
-    {
-     "texte": "Southampton marque",
-     "chance": 0.822
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.764
-    },
-    {
-     "texte": "Southampton ne perd pas",
-     "chance": 0.746
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.708
+     "chance": 0.705
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.704
-    },
-    {
-     "texte": "Charlton marque",
-     "chance": 0.67
+     "chance": 0.681
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.576
+     "chance": 0.572
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.524
+     "chance": 0.535
     },
     {
-     "texte": "Charlton ne perd pas",
-     "chance": 0.517
-    },
-    {
-     "texte": "Southampton gagne",
-     "chance": 0.483
+     "texte": "Sheffield United ne perd pas",
+     "chance": 0.535
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.476
+     "chance": 0.465
+    },
+    {
+     "texte": "Middlesbrough gagne",
+     "chance": 0.465
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.424
+     "chance": 0.428
     },
     {
-     "texte": "Charlton gagne",
-     "chance": 0.254
+     "texte": "Sheffield United gagne",
+     "chance": 0.252
     }
    ]
   },
@@ -1598,55 +1902,155 @@
    "marches": [
     {
      "texte": "Man City marque",
-     "chance": 0.827
+     "chance": 0.834
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.809
+     "chance": 0.811
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.746
+     "chance": 0.749
     },
     {
      "texte": "Man City ne perd pas",
-     "chance": 0.728
+     "chance": 0.733
     },
     {
      "texte": "Newcastle marque",
-     "chance": 0.718
+     "chance": 0.719
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.663
+     "chance": 0.669
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.573
+     "chance": 0.586
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.572
+     "chance": 0.564
     },
     {
      "texte": "Newcastle ne perd pas",
-     "chance": 0.517
+     "chance": 0.51
     },
     {
      "texte": "Man City gagne",
-     "chance": 0.483
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.427
+     "chance": 0.49
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.428
+     "chance": 0.436
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.414
     },
     {
      "texte": "Newcastle gagne",
-     "chance": 0.272
+     "chance": 0.267
+    }
+   ]
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2026-12-26",
+   "coup_d_envoi": "2026-12-26T15:00:00+00:00",
+   "domicile": "Charlton",
+   "exterieur": "Southampton",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "V",
+      "D",
+      "N",
+      "N"
+     ],
+     "marques": 1.3,
+     "encaisses": 1.0,
+     "tirs_cadres": 3.5,
+     "points_match": 1.1
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "D",
+      "N",
+      "D",
+      "V"
+     ],
+     "marques": 1.4,
+     "encaisses": 1.8,
+     "tirs_cadres": 5.0,
+     "points_match": 1.8
+    }
+   },
+   "pronostic": {
+    "marche": "X2",
+    "texte": "Southampton ne perd pas",
+    "confiance": 0.725,
+    "niveau": "solide",
+    "raisons": [
+     "Southampton a un niveau nettement supérieur sur la durée"
+    ],
+    "risque": "Southampton encaisse 1,8 but par match à l’extérieur"
+   },
+   "marches": [
+    {
+     "texte": "Southampton marque",
+     "chance": 0.82
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.779
+    },
+    {
+     "texte": "Southampton ne perd pas",
+     "chance": 0.747
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.707
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.69
+    },
+    {
+     "texte": "Charlton marque",
+     "chance": 0.683
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.586
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.527
+    },
+    {
+     "texte": "Charlton ne perd pas",
+     "chance": 0.515
+    },
+    {
+     "texte": "Southampton gagne",
+     "chance": 0.485
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.473
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.414
+    },
+    {
+     "texte": "Charlton gagne",
+     "chance": 0.253
     }
    ]
   },
@@ -1703,152 +2107,51 @@
     },
     {
      "texte": "Rangers ne perd pas",
-     "chance": 0.88
+     "chance": 0.882
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.833
+     "chance": 0.844
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.783
+     "chance": 0.782
     },
     {
      "texte": "Rangers gagne",
-     "chance": 0.735
+     "chance": 0.732
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.622
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.59
+     "chance": 0.639
     },
     {
      "texte": "Kilmarnock marque",
-     "chance": 0.589
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.576
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.41
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.378
-    },
-    {
-     "texte": "Kilmarnock ne perd pas",
-     "chance": 0.265
-    },
-    {
-     "texte": "Kilmarnock gagne",
-     "chance": 0.12
-    }
-   ]
-  },
-  {
-   "championnat": "Premier League",
-   "div": "E0",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T19:00:00+00:00",
-   "domicile": "Crystal Palace",
-   "exterieur": "Arsenal",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "D",
-      "D",
-      "N",
-      "V",
-      "N"
-     ],
-     "marques": 1.3,
-     "encaisses": 1.7,
-     "tirs_cadres": 3.8,
-     "points_match": 0.8
-    },
-    "exterieur": {
-     "forme": [
-      "N",
-      "N",
-      "N",
-      "V",
-      "V"
-     ],
-     "marques": 1.4,
-     "encaisses": 0.9,
-     "tirs_cadres": 5.2,
-     "points_match": 2.3
-    }
-   },
-   "pronostic": {
-    "marche": "X2",
-    "texte": "Arsenal ne perd pas",
-    "confiance": 0.854,
-    "niveau": "sûr",
-    "raisons": [
-     "Arsenal a un niveau nettement supérieur sur la durée",
-     "Crystal Palace encaisse 1,7 but par match à domicile"
-    ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
-   },
-   "marches": [
-    {
-     "texte": "Arsenal marque",
-     "chance": 0.888
-    },
-    {
-     "texte": "Arsenal ne perd pas",
-     "chance": 0.876
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.767
-    },
-    {
-     "texte": "Arsenal gagne",
-     "chance": 0.719
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.711
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.673
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.552
+     "chance": 0.595
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.548
+     "chance": 0.585
     },
     {
-     "texte": "Crystal Palace marque",
-     "chance": 0.536
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.448
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.55
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.452
+     "chance": 0.415
     },
     {
-     "texte": "Crystal Palace ne perd pas",
-     "chance": 0.281
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.361
     },
     {
-     "texte": "Crystal Palace gagne",
-     "chance": 0.124
+     "texte": "Kilmarnock ne perd pas",
+     "chance": 0.268
+    },
+    {
+     "texte": "Kilmarnock gagne",
+     "chance": 0.118
     }
    ]
   },
@@ -1901,156 +2204,55 @@
    "marches": [
     {
      "texte": "West Brom marque",
-     "chance": 0.773
+     "chance": 0.789
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.762
+     "chance": 0.766
     },
     {
      "texte": "West Brom ne perd pas",
-     "chance": 0.717
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.706
+     "chance": 0.716
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.696
+     "chance": 0.698
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.712
     },
     {
      "texte": "Lincoln marque",
-     "chance": 0.689
+     "chance": 0.688
     },
     {
      "texte": "Lincoln ne perd pas",
-     "chance": 0.551
+     "chance": 0.548
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.534
+     "chance": 0.529
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.51
+     "chance": 0.501
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.49
+     "chance": 0.499
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.466
+     "chance": 0.471
     },
     {
      "texte": "West Brom gagne",
-     "chance": 0.449
+     "chance": 0.452
     },
     {
      "texte": "Lincoln gagne",
-     "chance": 0.283
-    }
-   ]
-  },
-  {
-   "championnat": "Scottish Premiership",
-   "div": "SC0",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T12:00:00+00:00",
-   "domicile": "Hearts",
-   "exterieur": "Hibernian",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "D"
-     ],
-     "marques": 2.5,
-     "encaisses": 1.0,
-     "tirs_cadres": 6.2,
-     "points_match": 1.9
-    },
-    "exterieur": {
-     "forme": [
-      "V",
-      "D",
-      "V",
-      "D",
-      "N"
-     ],
-     "marques": 1.4,
-     "encaisses": 1.3,
-     "tirs_cadres": 3.6,
-     "points_match": 1.0
-    }
-   },
-   "pronostic": {
-    "marche": "1",
-    "texte": "Hearts gagne",
-    "confiance": 0.704,
-    "niveau": "solide",
-    "raisons": [
-     "Hearts a un niveau nettement supérieur sur la durée",
-     "Hearts prend 2,4 points par match sur les 5 derniers"
-    ],
-    "risque": "Un match nul suffit à faire échouer ce pronostic"
-   },
-   "marches": [
-    {
-     "texte": "Hearts marque",
-     "chance": 0.912
-    },
-    {
-     "texte": "Hearts ne perd pas",
-     "chance": 0.882
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.852
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.801
-    },
-    {
-     "texte": "Hearts gagne",
-     "chance": 0.724
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.654
-    },
-    {
-     "texte": "Hibernian marque",
-     "chance": 0.587
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.55
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.543
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.457
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.346
-    },
-    {
-     "texte": "Hibernian ne perd pas",
-     "chance": 0.276
-    },
-    {
-     "texte": "Hibernian gagne",
-     "chance": 0.118
+     "chance": 0.284
     }
    ]
   },
@@ -2093,55 +2295,55 @@
    "marches": [
     {
      "texte": "Aston Villa marque",
-     "chance": 0.818
+     "chance": 0.807
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.784
+     "chance": 0.78
     },
     {
      "texte": "Aston Villa ne perd pas",
-     "chance": 0.752
+     "chance": 0.753
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.721
+     "chance": 0.72
     },
     {
      "texte": "Leeds marque",
-     "chance": 0.692
+     "chance": 0.689
     },
     {
      "texte": "Moins de 3,5 buts",
      "chance": 0.679
     },
     {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.541
+     "texte": "Les deux équipes marquent",
+     "chance": 0.536
     },
     {
      "texte": "Leeds ne perd pas",
-     "chance": 0.53
+     "chance": 0.527
     },
     {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.546
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.528
     },
     {
      "texte": "Aston Villa gagne",
-     "chance": 0.47
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.459
+     "chance": 0.473
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.454
+     "chance": 0.464
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.472
     },
     {
      "texte": "Leeds gagne",
-     "chance": 0.248
+     "chance": 0.247
     }
    ]
   },
@@ -2184,15 +2386,15 @@
    "marches": [
     {
      "texte": "Bolton marque",
-     "chance": 0.853
+     "chance": 0.85
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.814
+     "chance": 0.812
     },
     {
      "texte": "Bolton ne perd pas",
-     "chance": 0.792
+     "chance": 0.795
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
@@ -2200,39 +2402,39 @@
     },
     {
      "texte": "Burnley marque",
-     "chance": 0.696
+     "chance": 0.684
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.644
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.587
+     "chance": 0.649
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.6
+     "chance": 0.583
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.572
     },
     {
      "texte": "Bolton gagne",
-     "chance": 0.538
+     "chance": 0.53
     },
     {
      "texte": "Burnley ne perd pas",
-     "chance": 0.462
+     "chance": 0.47
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.413
+     "chance": 0.428
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.4
+     "chance": 0.417
     },
     {
      "texte": "Burnley gagne",
-     "chance": 0.208
+     "chance": 0.205
     }
    ]
   },
@@ -2275,55 +2477,55 @@
    "marches": [
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.773
+     "chance": 0.78
     },
     {
      "texte": "Cercle Brugge marque",
-     "chance": 0.769
+     "chance": 0.768
     },
     {
      "texte": "Kortrijk marque",
-     "chance": 0.731
+     "chance": 0.746
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.719
+     "chance": 0.72
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.693
+     "chance": 0.69
     },
     {
      "texte": "Cercle Brugge ne perd pas",
-     "chance": 0.667
+     "chance": 0.666
     },
     {
      "texte": "Kortrijk ne perd pas",
-     "chance": 0.616
+     "chance": 0.617
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.565
+     "chance": 0.566
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.531
+     "chance": 0.534
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.469
+     "chance": 0.466
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.435
+     "chance": 0.434
     },
     {
      "texte": "Cercle Brugge gagne",
-     "chance": 0.384
+     "chance": 0.383
     },
     {
      "texte": "Kortrijk gagne",
-     "chance": 0.333
+     "chance": 0.334
     }
    ]
   },
@@ -2366,55 +2568,55 @@
    "marches": [
     {
      "texte": "Everton marque",
-     "chance": 0.81
+     "chance": 0.812
     },
     {
      "texte": "Everton ne perd pas",
-     "chance": 0.773
+     "chance": 0.761
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.754
+     "chance": 0.761
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.71
+     "chance": 0.719
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.705
+     "chance": 0.704
     },
     {
      "texte": "Sunderland marque",
-     "chance": 0.664
+     "chance": 0.673
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.532
-    },
-    {
-     "texte": "Sunderland ne perd pas",
-     "chance": 0.519
+     "chance": 0.539
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.505
+     "chance": 0.515
     },
     {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.495
+     "texte": "Sunderland ne perd pas",
+     "chance": 0.511
     },
     {
      "texte": "Everton gagne",
-     "chance": 0.481
+     "chance": 0.489
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.485
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.468
+     "chance": 0.461
     },
     {
      "texte": "Sunderland gagne",
-     "chance": 0.227
+     "chance": 0.239
     }
    ]
   },
@@ -2467,55 +2669,55 @@
    "marches": [
     {
      "texte": "Brentford marque",
-     "chance": 0.779
+     "chance": 0.78
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.753
+     "chance": 0.756
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.709
+     "chance": 0.706
     },
     {
      "texte": "Brentford ne perd pas",
-     "chance": 0.713
+     "chance": 0.711
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.702
+     "chance": 0.704
     },
     {
      "texte": "Ipswich marque",
-     "chance": 0.685
+     "chance": 0.705
     },
     {
      "texte": "Ipswich ne perd pas",
-     "chance": 0.562
+     "chance": 0.568
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.54
+     "chance": 0.548
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.516
+     "chance": 0.511
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.484
+     "chance": 0.489
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.46
+     "chance": 0.452
     },
     {
      "texte": "Brentford gagne",
-     "chance": 0.438
+     "chance": 0.432
     },
     {
      "texte": "Ipswich gagne",
-     "chance": 0.287
+     "chance": 0.289
     }
    ]
   },
@@ -2557,56 +2759,56 @@
    "pronostic": null,
    "marches": [
     {
-     "texte": "Tottenham marque",
-     "chance": 0.781
+     "texte": "Plus de 1,5 but",
+     "chance": 0.787
     },
     {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.771
+     "texte": "Tottenham marque",
+     "chance": 0.777
     },
     {
      "texte": "Bournemouth marque",
-     "chance": 0.743
+     "chance": 0.737
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.731
+     "chance": 0.733
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.718
+     "chance": 0.717
     },
     {
      "texte": "Tottenham ne perd pas",
-     "chance": 0.665
+     "chance": 0.652
     },
     {
      "texte": "Bournemouth ne perd pas",
-     "chance": 0.608
+     "chance": 0.618
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.55
+     "chance": 0.555
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.533
+     "chance": 0.531
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.467
+     "chance": 0.469
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.45
+     "chance": 0.445
     },
     {
      "texte": "Tottenham gagne",
-     "chance": 0.392
+     "chance": 0.382
     },
     {
      "texte": "Bournemouth gagne",
-     "chance": 0.335
+     "chance": 0.348
     }
    ]
   },
@@ -2648,20 +2850,20 @@
    "pronostic": null,
    "marches": [
     {
-     "texte": "Birmingham marque",
-     "chance": 0.764
-    },
-    {
      "texte": "Plus de 1,5 but",
-     "chance": 0.744
+     "chance": 0.752
     },
     {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.724
+     "texte": "Birmingham marque",
+     "chance": 0.757
     },
     {
      "texte": "Blackburn marque",
-     "chance": 0.723
+     "chance": 0.726
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.722
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
@@ -2669,35 +2871,35 @@
     },
     {
      "texte": "Birmingham ne perd pas",
-     "chance": 0.673
+     "chance": 0.668
     },
     {
      "texte": "Blackburn ne perd pas",
-     "chance": 0.601
+     "chance": 0.609
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.545
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.5
+     "chance": 0.548
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.5
+     "chance": 0.502
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.498
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.455
+     "chance": 0.452
     },
     {
      "texte": "Birmingham gagne",
-     "chance": 0.399
+     "chance": 0.391
     },
     {
      "texte": "Blackburn gagne",
-     "chance": 0.327
+     "chance": 0.332
     }
    ]
   },
@@ -2739,12 +2941,12 @@
    "pronostic": null,
    "marches": [
     {
-     "texte": "Cardiff marque",
-     "chance": 0.866
+     "texte": "Plus de 1,5 but",
+     "chance": 0.862
     },
     {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.852
+     "texte": "Cardiff marque",
+     "chance": 0.867
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
@@ -2752,43 +2954,43 @@
     },
     {
      "texte": "Cardiff ne perd pas",
-     "chance": 0.768
+     "chance": 0.759
     },
     {
      "texte": "Millwall marque",
-     "chance": 0.735
+     "chance": 0.732
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.662
+     "chance": 0.663
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.609
+     "chance": 0.604
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.567
+     "chance": 0.566
     },
     {
      "texte": "Cardiff gagne",
-     "chance": 0.534
+     "chance": 0.529
     },
     {
      "texte": "Millwall ne perd pas",
-     "chance": 0.466
+     "chance": 0.471
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.391
+     "chance": 0.396
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.338
+     "chance": 0.337
     },
     {
      "texte": "Millwall gagne",
-     "chance": 0.232
+     "chance": 0.241
     }
    ]
   },
@@ -2831,55 +3033,55 @@
    "marches": [
     {
      "texte": "Portsmouth marque",
-     "chance": 0.804
+     "chance": 0.809
     },
     {
      "texte": "Portsmouth ne perd pas",
-     "chance": 0.79
+     "chance": 0.788
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.761
+     "chance": 0.76
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.725
+     "chance": 0.736
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.683
+     "chance": 0.684
     },
     {
      "texte": "Watford marque",
-     "chance": 0.619
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.534
-    },
-    {
-     "texte": "Portsmouth gagne",
-     "chance": 0.512
+     "chance": 0.622
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.512
+     "chance": 0.524
     },
     {
-     "texte": "Watford ne perd pas",
-     "chance": 0.488
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.523
+    },
+    {
+     "texte": "Portsmouth gagne",
+     "chance": 0.515
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.488
+     "chance": 0.476
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.466
+     "chance": 0.477
+    },
+    {
+     "texte": "Watford ne perd pas",
+     "chance": 0.485
     },
     {
      "texte": "Watford gagne",
-     "chance": 0.21
+     "chance": 0.212
     }
    ]
   },
@@ -2922,55 +3124,55 @@
    "marches": [
     {
      "texte": "Preston marque",
-     "chance": 0.754
+     "chance": 0.759
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.736
+     "chance": 0.754
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.729
+     "chance": 0.728
     },
     {
      "texte": "Derby marque",
-     "chance": 0.72
+     "chance": 0.728
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.684
+     "chance": 0.686
     },
     {
      "texte": "Preston ne perd pas",
-     "chance": 0.655
+     "chance": 0.651
     },
     {
      "texte": "Derby ne perd pas",
-     "chance": 0.636
+     "chance": 0.629
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.551
+     "chance": 0.561
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.532
+     "chance": 0.522
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.468
+     "chance": 0.478
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.449
+     "chance": 0.439
     },
     {
      "texte": "Preston gagne",
-     "chance": 0.364
+     "chance": 0.371
     },
     {
      "texte": "Derby gagne",
-     "chance": 0.345
+     "chance": 0.349
     }
    ]
   },
@@ -3013,55 +3215,55 @@
    "marches": [
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.769
+     "chance": 0.775
     },
     {
      "texte": "Stoke marque",
-     "chance": 0.74
+     "chance": 0.742
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.721
+     "chance": 0.726
     },
     {
      "texte": "Stoke ne perd pas",
-     "chance": 0.712
+     "chance": 0.709
     },
     {
      "texte": "Wrexham marque",
-     "chance": 0.677
+     "chance": 0.672
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.649
+     "chance": 0.648
     },
     {
      "texte": "Wrexham ne perd pas",
-     "chance": 0.601
+     "chance": 0.602
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.554
+     "chance": 0.558
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.509
+     "chance": 0.515
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.491
+     "chance": 0.485
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.446
+     "chance": 0.442
     },
     {
      "texte": "Stoke gagne",
-     "chance": 0.399
+     "chance": 0.398
     },
     {
      "texte": "Wrexham gagne",
-     "chance": 0.288
+     "chance": 0.291
     }
    ]
   },
@@ -3104,55 +3306,55 @@
    "marches": [
     {
      "texte": "West Ham marque",
-     "chance": 0.855
+     "chance": 0.85
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.828
+     "chance": 0.833
     },
     {
      "texte": "West Ham ne perd pas",
-     "chance": 0.772
+     "chance": 0.768
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.764
+     "chance": 0.765
     },
     {
      "texte": "Norwich marque",
-     "chance": 0.715
+     "chance": 0.706
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.618
+     "chance": 0.624
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.601
+     "chance": 0.606
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.584
+     "chance": 0.594
     },
     {
      "texte": "West Ham gagne",
-     "chance": 0.505
+     "chance": 0.508
     },
     {
      "texte": "Norwich ne perd pas",
-     "chance": 0.495
+     "chance": 0.492
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.416
+     "chance": 0.406
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.399
+     "chance": 0.394
     },
     {
      "texte": "Norwich gagne",
-     "chance": 0.228
+     "chance": 0.232
     }
    ]
   },
@@ -3195,55 +3397,55 @@
    "marches": [
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.755
+     "chance": 0.757
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.737
-    },
-    {
-     "texte": "Bradford marque",
-     "chance": 0.716
+     "chance": 0.74
     },
     {
      "texte": "Stockport marque",
-     "chance": 0.72
+     "chance": 0.732
+    },
+    {
+     "texte": "Bradford marque",
+     "chance": 0.707
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.676
+     "chance": 0.674
     },
     {
      "texte": "Stockport ne perd pas",
-     "chance": 0.682
+     "chance": 0.686
     },
     {
      "texte": "Bradford ne perd pas",
-     "chance": 0.642
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.539
+     "chance": 0.64
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.527
+     "chance": 0.532
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.531
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.473
+     "chance": 0.468
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.461
+     "chance": 0.469
     },
     {
      "texte": "Stockport gagne",
-     "chance": 0.358
+     "chance": 0.36
     },
     {
      "texte": "Bradford gagne",
-     "chance": 0.318
+     "chance": 0.314
     }
    ]
   },
@@ -3286,55 +3488,55 @@
    "marches": [
     {
      "texte": "Burton marque",
-     "chance": 0.773
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.746
+     "chance": 0.774
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.73
+     "chance": 0.741
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.738
     },
     {
      "texte": "Burton ne perd pas",
-     "chance": 0.715
-    },
-    {
-     "texte": "Sheffield Weds marque",
-     "chance": 0.692
+     "chance": 0.72
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.69
+    },
+    {
+     "texte": "Sheffield Weds marque",
      "chance": 0.689
     },
     {
      "texte": "Sheffield Weds ne perd pas",
-     "chance": 0.575
+     "chance": 0.578
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.543
+     "chance": 0.534
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.536
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.464
+     "chance": 0.53
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.457
+     "chance": 0.466
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.47
     },
     {
      "texte": "Burton gagne",
-     "chance": 0.425
+     "chance": 0.422
     },
     {
      "texte": "Sheffield Weds gagne",
-     "chance": 0.285
+     "chance": 0.28
     }
    ]
   },
@@ -3377,7 +3579,7 @@
    "marches": [
     {
      "texte": "Doncaster marque",
-     "chance": 0.773
+     "chance": 0.764
     },
     {
      "texte": "Moins de 3,5 buts",
@@ -3385,15 +3587,15 @@
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.723
+     "chance": 0.734
     },
     {
      "texte": "Doncaster ne perd pas",
-     "chance": 0.717
+     "chance": 0.72
     },
     {
      "texte": "Wigan marque",
-     "chance": 0.69
+     "chance": 0.687
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
@@ -3401,31 +3603,31 @@
     },
     {
      "texte": "Wigan ne perd pas",
-     "chance": 0.591
+     "chance": 0.586
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.546
+     "chance": 0.536
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.539
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.461
+     "chance": 0.541
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.454
+     "chance": 0.464
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.459
     },
     {
      "texte": "Doncaster gagne",
-     "chance": 0.409
+     "chance": 0.414
     },
     {
      "texte": "Wigan gagne",
-     "chance": 0.283
+     "chance": 0.28
     }
    ]
   },
@@ -3468,55 +3670,55 @@
    "marches": [
     {
      "texte": "Mansfield marque",
-     "chance": 0.833
+     "chance": 0.838
     },
     {
      "texte": "Mansfield ne perd pas",
-     "chance": 0.78
+     "chance": 0.773
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.768
+     "chance": 0.774
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.736
+     "chance": 0.735
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.696
+     "chance": 0.698
     },
     {
      "texte": "Barnsley marque",
-     "chance": 0.655
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.545
+     "chance": 0.664
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.529
+     "chance": 0.542
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.54
     },
     {
      "texte": "Mansfield gagne",
-     "chance": 0.522
+     "chance": 0.513
     },
     {
      "texte": "Barnsley ne perd pas",
-     "chance": 0.478
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.471
+     "chance": 0.487
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.455
+     "chance": 0.46
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.458
     },
     {
      "texte": "Barnsley gagne",
-     "chance": 0.22
+     "chance": 0.227
     }
    ]
   },
@@ -3559,55 +3761,55 @@
    "marches": [
     {
      "texte": "Milton Keynes Dons marque",
-     "chance": 0.813
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.77
+     "chance": 0.823
     },
     {
      "texte": "Milton Keynes Dons ne perd pas",
-     "chance": 0.761
+     "chance": 0.763
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.776
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.721
+     "chance": 0.72
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.706
+     "chance": 0.71
     },
     {
      "texte": "Leyton Orient marque",
-     "chance": 0.673
+     "chance": 0.675
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.548
+     "chance": 0.549
     },
     {
      "texte": "Leyton Orient ne perd pas",
-     "chance": 0.52
+     "chance": 0.511
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.514
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.486
+     "chance": 0.516
     },
     {
      "texte": "Milton Keynes Dons gagne",
-     "chance": 0.48
+     "chance": 0.489
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.484
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.452
+     "chance": 0.451
     },
     {
      "texte": "Leyton Orient gagne",
-     "chance": 0.239
+     "chance": 0.237
     }
    ]
   },
@@ -3650,7 +3852,7 @@
    "marches": [
     {
      "texte": "Notts County marque",
-     "chance": 0.773
+     "chance": 0.769
     },
     {
      "texte": "Moins de 3,5 buts",
@@ -3658,138 +3860,47 @@
     },
     {
      "texte": "Notts County ne perd pas",
-     "chance": 0.733
+     "chance": 0.737
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.721
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.655
-    },
-    {
-     "texte": "Cambridge marque",
-     "chance": 0.639
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.553
-    },
-    {
-     "texte": "Cambridge ne perd pas",
-     "chance": 0.554
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.509
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.491
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.447
-    },
-    {
-     "texte": "Notts County gagne",
-     "chance": 0.446
-    },
-    {
-     "texte": "Cambridge gagne",
-     "chance": 0.267
-    }
-   ]
-  },
-  {
-   "championnat": "League One",
-   "div": "E2",
-   "date": "2026-12-26",
-   "coup_d_envoi": "2026-12-26T15:00:00+00:00",
-   "domicile": "Oxford",
-   "exterieur": "Plymouth",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "N",
-      "V",
-      "D",
-      "V"
-     ],
-     "marques": 1.7,
-     "encaisses": 1.0,
-     "tirs_cadres": 5.1,
-     "points_match": 2.0
-    },
-    "exterieur": {
-     "forme": [
-      "D",
-      "N",
-      "N",
-      "D",
-      "N"
-     ],
-     "marques": 1.5,
-     "encaisses": 1.5,
-     "tirs_cadres": 4.6,
-     "points_match": 1.3
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Oxford marque",
-     "chance": 0.839
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.785
-    },
-    {
-     "texte": "Oxford ne perd pas",
-     "chance": 0.783
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.732
     },
     {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.681
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.656
     },
     {
-     "texte": "Plymouth marque",
-     "chance": 0.673
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.565
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.544
-    },
-    {
-     "texte": "Oxford gagne",
-     "chance": 0.534
+     "texte": "Cambridge marque",
+     "chance": 0.649
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.456
+     "chance": 0.549
     },
     {
-     "texte": "Plymouth ne perd pas",
-     "chance": 0.466
+     "texte": "Cambridge ne perd pas",
+     "chance": 0.556
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.505
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.435
+     "chance": 0.495
     },
     {
-     "texte": "Plymouth gagne",
-     "chance": 0.217
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.451
+    },
+    {
+     "texte": "Notts County gagne",
+     "chance": 0.444
+    },
+    {
+     "texte": "Cambridge gagne",
+     "chance": 0.263
     }
    ]
   },
@@ -3831,56 +3942,56 @@
    "pronostic": null,
    "marches": [
     {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.765
+     "texte": "Wycombe marque",
+     "chance": 0.768
     },
     {
-     "texte": "Wycombe marque",
+     "texte": "Plus de 1,5 but",
      "chance": 0.769
     },
     {
      "texte": "Peterboro marque",
-     "chance": 0.745
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.72
+     "chance": 0.748
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.711
+     "chance": 0.712
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.712
     },
     {
      "texte": "Wycombe ne perd pas",
-     "chance": 0.66
+     "chance": 0.656
     },
     {
      "texte": "Peterboro ne perd pas",
-     "chance": 0.624
+     "chance": 0.622
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.569
+     "chance": 0.567
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.503
+     "chance": 0.508
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.497
+     "chance": 0.492
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.431
+     "chance": 0.433
     },
     {
      "texte": "Wycombe gagne",
-     "chance": 0.376
+     "chance": 0.378
     },
     {
      "texte": "Peterboro gagne",
-     "chance": 0.34
+     "chance": 0.344
     }
    ]
   },
@@ -3923,19 +4034,19 @@
    "marches": [
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.749
+     "chance": 0.751
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.734
+     "chance": 0.748
     },
     {
      "texte": "Reading marque",
-     "chance": 0.726
+     "chance": 0.737
     },
     {
      "texte": "Stevenage marque",
-     "chance": 0.716
+     "chance": 0.717
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
@@ -3943,35 +4054,35 @@
     },
     {
      "texte": "Reading ne perd pas",
-     "chance": 0.676
+     "chance": 0.677
     },
     {
      "texte": "Stevenage ne perd pas",
-     "chance": 0.634
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.523
+     "chance": 0.639
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.534
+     "chance": 0.554
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.509
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.477
+     "chance": 0.491
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.466
+     "chance": 0.446
     },
     {
      "texte": "Reading gagne",
-     "chance": 0.366
+     "chance": 0.361
     },
     {
      "texte": "Stevenage gagne",
-     "chance": 0.324
+     "chance": 0.323
     }
    ]
   },
@@ -4014,55 +4125,55 @@
    "marches": [
     {
      "texte": "Dundee marque",
-     "chance": 0.777
+     "chance": 0.79
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.766
+     "chance": 0.77
     },
     {
      "texte": "St Mirren marque",
-     "chance": 0.714
-    },
-    {
-     "texte": "Dundee ne perd pas",
-     "chance": 0.705
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.705
+     "chance": 0.718
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.704
+     "chance": 0.716
+    },
+    {
+     "texte": "Dundee ne perd pas",
+     "chance": 0.712
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.707
     },
     {
      "texte": "St Mirren ne perd pas",
-     "chance": 0.584
+     "chance": 0.576
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.554
+     "chance": 0.555
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.513
+     "chance": 0.515
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.487
+     "chance": 0.485
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.446
+     "chance": 0.445
     },
     {
      "texte": "Dundee gagne",
-     "chance": 0.416
+     "chance": 0.424
     },
     {
      "texte": "St Mirren gagne",
-     "chance": 0.295
+     "chance": 0.288
     }
    ]
   },
@@ -4105,55 +4216,55 @@
    "marches": [
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.805
+     "chance": 0.819
     },
     {
      "texte": "Falkirk marque",
-     "chance": 0.804
+     "chance": 0.81
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.749
+     "chance": 0.747
     },
     {
      "texte": "Dundee United marque",
-     "chance": 0.743
+     "chance": 0.751
     },
     {
      "texte": "Falkirk ne perd pas",
-     "chance": 0.712
+     "chance": 0.709
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.663
+     "chance": 0.662
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.588
+     "chance": 0.59
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.578
+     "chance": 0.59
     },
     {
      "texte": "Dundee United ne perd pas",
-     "chance": 0.568
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.422
+     "chance": 0.557
     },
     {
      "texte": "Falkirk gagne",
-     "chance": 0.432
+     "chance": 0.443
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.412
+     "chance": 0.41
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.41
     },
     {
      "texte": "Dundee United gagne",
-     "chance": 0.288
+     "chance": 0.291
     }
    ]
   },
@@ -4196,55 +4307,55 @@
    "marches": [
     {
      "texte": "St Johnstone marque",
-     "chance": 0.799
+     "chance": 0.804
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.773
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.72
+     "chance": 0.777
     },
     {
      "texte": "Aberdeen marque",
      "chance": 0.73
     },
     {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.721
+    },
+    {
      "texte": "St Johnstone ne perd pas",
-     "chance": 0.702
+     "chance": 0.708
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.681
-    },
-    {
-     "texte": "Aberdeen ne perd pas",
-     "chance": 0.581
+     "chance": 0.678
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.58
+     "chance": 0.573
+    },
+    {
+     "texte": "Aberdeen ne perd pas",
+     "chance": 0.574
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.533
+     "chance": 0.543
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.467
-    },
-    {
-     "texte": "St Johnstone gagne",
-     "chance": 0.419
+     "chance": 0.457
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.42
+     "chance": 0.427
+    },
+    {
+     "texte": "St Johnstone gagne",
+     "chance": 0.426
     },
     {
      "texte": "Aberdeen gagne",
-     "chance": 0.298
+     "chance": 0.292
     }
    ]
   },
@@ -4287,27 +4398,27 @@
    "marches": [
     {
      "texte": "Avellino marque",
-     "chance": 0.828
+     "chance": 0.835
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.776
+     "chance": 0.785
     },
     {
      "texte": "Avellino ne perd pas",
-     "chance": 0.765
+     "chance": 0.772
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.714
+     "chance": 0.713
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.683
+     "chance": 0.684
     },
     {
      "texte": "Juve Stabia marque",
-     "chance": 0.681
+     "chance": 0.68
     },
     {
      "texte": "Les deux équipes marquent",
@@ -4315,7 +4426,7 @@
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.532
+     "chance": 0.535
     },
     {
      "texte": "Avellino gagne",
@@ -4327,7 +4438,7 @@
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.468
+     "chance": 0.465
     },
     {
      "texte": "Une équipe ne marque pas",
@@ -4335,7 +4446,7 @@
     },
     {
      "texte": "Juve Stabia gagne",
-     "chance": 0.235
+     "chance": 0.228
     }
    ]
   },
@@ -4378,55 +4489,55 @@
    "marches": [
     {
      "texte": "Oud-Heverlee Leuven marque",
-     "chance": 0.794
+     "chance": 0.81
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.79
-    },
-    {
-     "texte": "Westerlo marque",
-     "chance": 0.749
+     "chance": 0.804
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.741
     },
     {
+     "texte": "Westerlo marque",
+     "chance": 0.738
+    },
+    {
      "texte": "Oud-Heverlee Leuven ne perd pas",
-     "chance": 0.697
+     "chance": 0.712
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.662
+     "chance": 0.642
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.586
+     "chance": 0.589
     },
     {
      "texte": "Westerlo ne perd pas",
-     "chance": 0.585
+     "chance": 0.578
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.544
+     "chance": 0.557
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.456
+     "chance": 0.443
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.414
+     "chance": 0.411
     },
     {
      "texte": "Oud-Heverlee Leuven gagne",
-     "chance": 0.415
+     "chance": 0.422
     },
     {
      "texte": "Westerlo gagne",
-     "chance": 0.303
+     "chance": 0.288
     }
    ]
   },
@@ -4436,88 +4547,88 @@
    "date": "2026-12-26",
    "coup_d_envoi": "2026-12-26T19:45:00+00:00",
    "domicile": "RAAL La Louviere",
-   "exterieur": "Waasland-Beveren",
+   "exterieur": "Beveren",
    "equipes": {
     "domicile": {
      "forme": [
       "D",
+      "D",
       "V",
-      "N",
       "N",
       "N"
      ],
      "marques": 1.2,
      "encaisses": 1.5,
-     "tirs_cadres": 4.0,
+     "tirs_cadres": 3.9,
      "points_match": 0.8
     },
     "exterieur": {
      "forme": [
+      "D",
       "V",
-      "D",
-      "D",
+      "N",
       "V",
       "N"
      ],
-     "marques": 1.2,
-     "encaisses": 1.7,
-     "tirs_cadres": 4.6,
-     "points_match": 1.0
+     "marques": 0.9,
+     "encaisses": 2.2,
+     "tirs_cadres": 4.7,
+     "points_match": 1.2
     }
    },
    "pronostic": null,
    "marches": [
     {
-     "texte": "RAAL La Louviere marque",
-     "chance": 0.774
+     "texte": "Plus de 1,5 but",
+     "chance": 0.765
     },
     {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.758
+     "texte": "RAAL La Louviere marque",
+     "chance": 0.755
+    },
+    {
+     "texte": "Beveren marque",
+     "chance": 0.725
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.707
-    },
-    {
-     "texte": "RAAL La Louviere ne perd pas",
-     "chance": 0.722
+     "chance": 0.705
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.698
+     "chance": 0.696
     },
     {
-     "texte": "Waasland-Beveren marque",
-     "chance": 0.698
+     "texte": "RAAL La Louviere ne perd pas",
+     "chance": 0.672
     },
     {
-     "texte": "Waasland-Beveren ne perd pas",
-     "chance": 0.559
+     "texte": "Beveren ne perd pas",
+     "chance": 0.625
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.542
+     "chance": 0.547
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.516
+     "chance": 0.517
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.484
+     "chance": 0.483
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.458
+     "chance": 0.453
     },
     {
      "texte": "RAAL La Louviere gagne",
-     "chance": 0.441
+     "chance": 0.375
     },
     {
-     "texte": "Waasland-Beveren gagne",
-     "chance": 0.278
+     "texte": "Beveren gagne",
+     "chance": 0.328
     }
    ]
   },
@@ -4560,7 +4671,7 @@
    "marches": [
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.788
+     "chance": 0.792
     },
     {
      "texte": "Modena marque",
@@ -4568,47 +4679,47 @@
     },
     {
      "texte": "Palermo marque",
-     "chance": 0.732
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.713
+     "chance": 0.73
     },
     {
      "texte": "Modena ne perd pas",
-     "chance": 0.699
+     "chance": 0.705
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.71
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.692
+     "chance": 0.683
     },
     {
      "texte": "Palermo ne perd pas",
-     "chance": 0.635
+     "chance": 0.626
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.563
+     "chance": 0.573
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.526
+     "chance": 0.537
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.474
+     "chance": 0.463
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.437
+     "chance": 0.427
     },
     {
      "texte": "Modena gagne",
-     "chance": 0.365
+     "chance": 0.374
     },
     {
      "texte": "Palermo gagne",
-     "chance": 0.301
+     "chance": 0.295
     }
    ]
   },
@@ -4651,15 +4762,15 @@
    "marches": [
     {
      "texte": "Anderlecht marque",
-     "chance": 0.856
+     "chance": 0.858
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.835
+     "chance": 0.841
     },
     {
      "texte": "Anderlecht ne perd pas",
-     "chance": 0.786
+     "chance": 0.778
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
@@ -4667,39 +4778,39 @@
     },
     {
      "texte": "St Truiden marque",
-     "chance": 0.709
+     "chance": 0.722
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.622
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.611
+     "chance": 0.624
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.592
+     "chance": 0.605
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.605
     },
     {
      "texte": "Anderlecht gagne",
-     "chance": 0.528
+     "chance": 0.513
     },
     {
      "texte": "St Truiden ne perd pas",
-     "chance": 0.472
+     "chance": 0.487
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.408
+     "chance": 0.395
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.378
+     "chance": 0.376
     },
     {
      "texte": "St Truiden gagne",
-     "chance": 0.214
+     "chance": 0.222
     }
    ]
   },
@@ -4742,55 +4853,55 @@
    "marches": [
     {
      "texte": "Chelsea marque",
-     "chance": 0.787
+     "chance": 0.802
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.784
+     "chance": 0.789
     },
     {
      "texte": "Coventry marque",
-     "chance": 0.741
+     "chance": 0.751
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.726
+     "chance": 0.724
     },
     {
      "texte": "Chelsea ne perd pas",
-     "chance": 0.675
+     "chance": 0.678
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.656
+     "chance": 0.649
     },
     {
      "texte": "Coventry ne perd pas",
-     "chance": 0.595
+     "chance": 0.592
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.572
+     "chance": 0.583
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.564
+     "chance": 0.563
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.436
+     "chance": 0.437
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.428
+     "chance": 0.417
     },
     {
      "texte": "Chelsea gagne",
-     "chance": 0.405
+     "chance": 0.408
     },
     {
      "texte": "Coventry gagne",
-     "chance": 0.325
+     "chance": 0.322
     }
    ]
   },
@@ -4833,55 +4944,55 @@
    "marches": [
     {
      "texte": "Arezzo marque",
-     "chance": 0.835
+     "chance": 0.828
     },
     {
      "texte": "Arezzo ne perd pas",
-     "chance": 0.806
+     "chance": 0.79
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.76
+     "chance": 0.751
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.716
+     "chance": 0.723
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.687
+     "chance": 0.684
     },
     {
      "texte": "Vicenza marque",
-     "chance": 0.63
+     "chance": 0.638
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.536
+     "chance": 0.539
     },
     {
      "texte": "Arezzo gagne",
-     "chance": 0.53
+     "chance": 0.536
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.507
+     "chance": 0.51
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.493
+     "chance": 0.49
     },
     {
      "texte": "Vicenza ne perd pas",
-     "chance": 0.47
-    },
-    {
-     "texte": "Une équipe ne marque pas",
      "chance": 0.464
     },
     {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.461
+    },
+    {
      "texte": "Vicenza gagne",
-     "chance": 0.194
+     "chance": 0.21
     }
    ]
   },
@@ -4928,51 +5039,51 @@
     },
     {
      "texte": "Catanzaro ne perd pas",
-     "chance": 0.821
+     "chance": 0.816
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.79
+     "chance": 0.791
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.724
+     "chance": 0.722
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.671
+     "chance": 0.672
     },
     {
      "texte": "Empoli marque",
-     "chance": 0.635
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.564
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.56
+     "chance": 0.639
     },
     {
      "texte": "Catanzaro gagne",
-     "chance": 0.579
+     "chance": 0.593
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.561
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.565
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.44
+     "chance": 0.439
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.436
+     "chance": 0.435
     },
     {
      "texte": "Empoli ne perd pas",
-     "chance": 0.421
+     "chance": 0.407
     },
     {
      "texte": "Empoli gagne",
-     "chance": 0.179
+     "chance": 0.184
     }
    ]
   },
@@ -5015,55 +5126,55 @@
    "marches": [
     {
      "texte": "Cremonese marque",
-     "chance": 0.779
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.738
+     "chance": 0.778
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.735
+     "chance": 0.736
     },
     {
-     "texte": "Ascoli marque",
-     "chance": 0.705
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.731
     },
     {
      "texte": "Cremonese ne perd pas",
-     "chance": 0.718
+     "chance": 0.738
+    },
+    {
+     "texte": "Ascoli marque",
+     "chance": 0.696
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.689
+     "chance": 0.69
     },
     {
      "texte": "Ascoli ne perd pas",
-     "chance": 0.58
+     "chance": 0.574
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.552
+     "chance": 0.548
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.522
+     "chance": 0.518
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.478
+     "chance": 0.482
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.448
+     "chance": 0.452
     },
     {
      "texte": "Cremonese gagne",
-     "chance": 0.42
+     "chance": 0.426
     },
     {
      "texte": "Ascoli gagne",
-     "chance": 0.282
+     "chance": 0.262
     }
    ]
   },
@@ -5106,27 +5217,27 @@
    "marches": [
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.791
+     "chance": 0.788
     },
     {
      "texte": "Sudtirol marque",
-     "chance": 0.72
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.685
+     "chance": 0.718
     },
     {
      "texte": "Sudtirol ne perd pas",
-     "chance": 0.684
-    },
-    {
-     "texte": "Carrarese marque",
      "chance": 0.693
     },
     {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.694
+    },
+    {
+     "texte": "Carrarese marque",
+     "chance": 0.688
+    },
+    {
      "texte": "Carrarese ne perd pas",
-     "chance": 0.649
+     "chance": 0.653
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
@@ -5134,27 +5245,27 @@
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.591
+     "chance": 0.581
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.515
+     "chance": 0.518
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.485
+     "chance": 0.482
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.409
+     "chance": 0.419
     },
     {
      "texte": "Sudtirol gagne",
-     "chance": 0.351
+     "chance": 0.347
     },
     {
      "texte": "Carrarese gagne",
-     "chance": 0.316
+     "chance": 0.307
     }
    ]
   },
@@ -5197,19 +5308,15 @@
    "marches": [
     {
      "texte": "Benevento marque",
-     "chance": 0.755
+     "chance": 0.749
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.757
+     "chance": 0.744
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.716
-    },
-    {
-     "texte": "Benevento ne perd pas",
-     "chance": 0.69
+     "chance": 0.713
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
@@ -5217,122 +5324,39 @@
     },
     {
      "texte": "Virtus Entella marque",
-     "chance": 0.68
+     "chance": 0.684
+    },
+    {
+     "texte": "Benevento ne perd pas",
+     "chance": 0.69
     },
     {
      "texte": "Virtus Entella ne perd pas",
-     "chance": 0.593
+     "chance": 0.599
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.536
+     "chance": 0.542
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.53
+     "chance": 0.526
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.47
+     "chance": 0.474
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.464
+     "chance": 0.458
     },
     {
      "texte": "Benevento gagne",
-     "chance": 0.407
+     "chance": 0.401
     },
     {
      "texte": "Virtus Entella gagne",
      "chance": 0.31
-    }
-   ]
-  },
-  {
-   "championnat": "Jupiler League",
-   "div": "B1",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T15:00:00+00:00",
-   "domicile": "Genk",
-   "exterieur": "Lommel",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "D",
-      "V",
-      "N",
-      "D",
-      "V"
-     ],
-     "marques": 1.7,
-     "encaisses": 0.9,
-     "tirs_cadres": 5.0,
-     "points_match": 1.5
-    },
-    "exterieur": {
-     "forme": [
-      "N"
-     ],
-     "marques": null,
-     "encaisses": null,
-     "tirs_cadres": 7.0,
-     "points_match": 1.0
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Genk marque",
-     "chance": 0.828
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.841
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.778
-    },
-    {
-     "texte": "Genk ne perd pas",
-     "chance": 0.726
-    },
-    {
-     "texte": "Lommel marque",
-     "chance": 0.745
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.608
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.641
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.584
-    },
-    {
-     "texte": "Lommel ne perd pas",
-     "chance": 0.531
-    },
-    {
-     "texte": "Genk gagne",
-     "chance": 0.469
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.392
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.359
-    },
-    {
-     "texte": "Lommel gagne",
-     "chance": 0.274
     }
    ]
   },
@@ -5375,55 +5399,55 @@
    "marches": [
     {
      "texte": "Cesena marque",
-     "chance": 0.777
+     "chance": 0.787
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.762
+     "chance": 0.773
     },
     {
      "texte": "Pisa marque",
-     "chance": 0.744
+     "chance": 0.741
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.725
+     "chance": 0.709
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.71
+     "chance": 0.712
     },
     {
      "texte": "Cesena ne perd pas",
-     "chance": 0.676
+     "chance": 0.672
     },
     {
      "texte": "Pisa ne perd pas",
-     "chance": 0.611
+     "chance": 0.609
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.573
+     "chance": 0.576
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.512
+     "chance": 0.518
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.488
+     "chance": 0.482
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.427
+     "chance": 0.424
     },
     {
      "texte": "Cesena gagne",
-     "chance": 0.389
+     "chance": 0.391
     },
     {
      "texte": "Pisa gagne",
-     "chance": 0.324
+     "chance": 0.328
     }
    ]
   },
@@ -5466,27 +5490,27 @@
    "marches": [
     {
      "texte": "Man United marque",
-     "chance": 0.828
+     "chance": 0.827
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.825
+     "chance": 0.819
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.765
     },
     {
-     "texte": "Man United ne perd pas",
-     "chance": 0.738
+     "texte": "Nott'm Forest marque",
+     "chance": 0.727
     },
     {
-     "texte": "Nott'm Forest marque",
-     "chance": 0.735
+     "texte": "Man United ne perd pas",
+     "chance": 0.716
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.614
+     "chance": 0.623
     },
     {
      "texte": "Plus de 2,5 buts",
@@ -5494,19 +5518,19 @@
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.581
+     "chance": 0.569
     },
     {
      "texte": "Nott'm Forest ne perd pas",
-     "chance": 0.532
+     "chance": 0.541
     },
     {
      "texte": "Man United gagne",
-     "chance": 0.468
+     "chance": 0.459
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.419
+     "chance": 0.431
     },
     {
      "texte": "Moins de 2,5 buts",
@@ -5514,7 +5538,7 @@
     },
     {
      "texte": "Nott'm Forest gagne",
-     "chance": 0.262
+     "chance": 0.284
     }
    ]
   },
@@ -5531,12 +5555,12 @@
       "D",
       "D",
       "D",
-      "N",
+      "D",
       "N"
      ],
      "marques": 1.3,
      "encaisses": 2.0,
-     "tirs_cadres": 3.2,
+     "tirs_cadres": 3.3,
      "points_match": 0.9
     },
     "exterieur": {
@@ -5557,55 +5581,55 @@
    "marches": [
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.775
+     "chance": 0.791
     },
     {
      "texte": "Waregem marque",
-     "chance": 0.767
+     "chance": 0.762
     },
     {
      "texte": "Mechelen marque",
-     "chance": 0.741
+     "chance": 0.747
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.726
+     "chance": 0.731
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.674
-    },
-    {
-     "texte": "Waregem ne perd pas",
-     "chance": 0.639
+     "chance": 0.665
     },
     {
      "texte": "Mechelen ne perd pas",
-     "chance": 0.638
+     "chance": 0.651
+    },
+    {
+     "texte": "Waregem ne perd pas",
+     "chance": 0.632
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.554
+     "chance": 0.568
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.54
+     "chance": 0.55
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.46
+     "chance": 0.45
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.446
+     "chance": 0.432
     },
     {
      "texte": "Mechelen gagne",
-     "chance": 0.361
+     "chance": 0.368
     },
     {
      "texte": "Waregem gagne",
-     "chance": 0.362
+     "chance": 0.349
     }
    ]
   },
@@ -5648,55 +5672,55 @@
    "marches": [
     {
      "texte": "Sampdoria marque",
-     "chance": 0.766
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.755
+     "chance": 0.763
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.729
+     "chance": 0.74
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.742
     },
     {
      "texte": "Sampdoria ne perd pas",
-     "chance": 0.701
+     "chance": 0.706
     },
     {
      "texte": "Verona marque",
-     "chance": 0.699
+     "chance": 0.697
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.696
+     "chance": 0.697
     },
     {
      "texte": "Verona ne perd pas",
-     "chance": 0.603
+     "chance": 0.602
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.538
+     "chance": 0.535
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.52
+     "chance": 0.517
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.48
+     "chance": 0.483
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.462
+     "chance": 0.465
     },
     {
      "texte": "Sampdoria gagne",
-     "chance": 0.397
+     "chance": 0.398
     },
     {
      "texte": "Verona gagne",
-     "chance": 0.299
+     "chance": 0.294
     }
    ]
   }
