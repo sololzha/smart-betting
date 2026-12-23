@@ -20,6 +20,5 @@ GitHub refait tout chaque heure (`.github/workflows/actualiser.yml`). Si le tél
 | `strategie.py` | choisit le pronostic sûr le plus parlant ou s'abstient |
 | `predire.py` | prochains matchs, raisons et journal |
 | `evaluer.py` | taux de réussite sur des saisons jamais vues |
-| `site/packs.js` | points, OTB Pack et vitrine ; `sachet.js` et `metal.js` dessinent la 3D, `objets.js` liste les objets |
 
 Non pris en compte : blessures, suspensions, compositions, météo, coupes.
