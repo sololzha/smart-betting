@@ -75,6 +75,9 @@ def fusionner(matchs: list[dict], prochains: list[dict], recents: list[dict]) ->
     clubs = {m[c] for m in matchs if m["saison"] >= matchs[-1]["saison"] - 12 for c in ("dom", "ext")} if matchs else set()
     for club in sorted({m[c] for m in recents for c in ("dom", "ext")} - clubs):
         print(f"Club absent de l'historique : {club}")
+    actuels = {m[c] for m in matchs if m["saison"] == matchs[-1]["saison"] for c in ("dom", "ext")} if matchs else set()
+    if orphelins := sorted(actuels - set(noms().values())):
+        print(f"Clubs de cette saison sans numéro ESPN : {orphelins}")
     cales = {(m["dom"], m["ext"]): m for m in [*prochains, *(m for m in recents if m["buts"] is None)]}
     for m in recents:
         if m["buts"] is not None:

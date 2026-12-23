@@ -1,4 +1,4 @@
 numpy
 joblib
-scikit-learn>=1.4
+scikit-learn>=1.4,<1.14
 tzdata

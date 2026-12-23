@@ -35,6 +35,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m unittest
+        env: {PYTHONWARNINGS: ignore}
       - name: Retrouver les saisons déjà téléchargées
         uses: actions/cache@v4
         with:
@@ -43,6 +44,7 @@ jobs:
           restore-keys: matchs-
       - name: Télécharger les matchs et pronostiquer
         run: python predire.py
+        env: {PYTHONWARNINGS: 'ignore::FutureWarning'}
       - name: Garder le journal
         run: |
           git config user.name "github-actions[bot]"
