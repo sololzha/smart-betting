@@ -6,7 +6,8 @@ self.addEventListener('activate', evenement => evenement.waitUntil(
 self.addEventListener('fetch', evenement => {
   const {request} = evenement;
   if (request.method !== 'GET' || new URL(request.url).origin !== location.origin) return;
-  evenement.respondWith(fetch(request).then(reponse => {
+  // GitHub laisse ses fichiers dix minutes en mémoire : on demande toujours s'il y a plus récent
+  evenement.respondWith(fetch(request.url, {cache: 'no-cache'}).then(reponse => {
     if (reponse.ok) { const double = reponse.clone(); evenement.waitUntil(caches.open(COPIE).then(copie => copie.put(request, double))); }
     return reponse;
   }).catch(async () => (await caches.match(request)) ?? Response.error()));
