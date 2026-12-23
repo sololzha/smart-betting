@@ -152,25 +152,22 @@ td > .mieux { background: var(--vert); color: #fff; }
 .large[aria-pressed=true] { background: var(--vert); color: #fff; }
 
 /* Ticket : deux moitiés détachables, chacune aux couleurs d'un club (voir habiller dans blasons.js) */
-/* Une piste à faire glisser : le ticket du centre est net, les autres attendent dans le flou */
-.piste { position: relative; --large: min(340px, 78vw); display: flex; align-items: center; gap: 0; margin: 0 -10px; padding: 26px calc(50% + 10px - var(--large) / 2) 34px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; }
-.piste.attrape { scroll-snap-type: none; cursor: grabbing; user-select: none; }
-.billet { --dent: 12px; flex: none; width: var(--large); scroll-snap-align: center; position: relative; filter: blur(9px); opacity: .5; transform: scale(.88); transition: filter .32s ease, opacity .32s ease, transform .45s cubic-bezier(.3, 1.3, .5, 1); cursor: pointer; }
-.billet.net { filter: none; opacity: 1; transform: none; cursor: default; }
-.billet.net .moitie, .billet.net::before { animation: flotte 5s ease-in-out infinite; }
-.billet:not(.net) .reflet::before { animation-play-state: paused; }
-@keyframes flotte { 50% { transform: translateY(-6px); } }
-.points { display: flex; justify-content: center; margin: -14px 0 12px; }
+/* Scène : les tickets tournent en 3D (voir orbite.js), --k adapte leur taille à l'écran */
+.scene { position: relative; --k: 1; margin: 0 -10px; overflow-x: clip; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; border-radius: 20px; }
+.scene.attrape { cursor: grabbing; }
+.billet { --dent: 12.500px; position: absolute; left: 50%; top: 24px; width: calc(300px * var(--k)); height: calc(460px * var(--k)); margin-left: calc(-150px * var(--k)); will-change: transform; }
+.devant, .dos { position: absolute; left: 0; top: 0; width: 300px; height: 460px; zoom: var(--k); }
+.dos { overflow: hidden; transform: scaleX(-1); visibility: hidden; mask: radial-gradient(circle at 50% 0, #0000 7px, #000 8px) 0 0 / 25px 100%, radial-gradient(circle at 50% 100%, #0000 7px, #000 8px) 0 0 / 25px 100%, radial-gradient(circle 10px at 0 246px, #0000 98%, #000), radial-gradient(circle 10px at 100% 246px, #0000 98%, #000); mask-composite: intersect; }
+.dos svg { display: block; width: 300px; height: 460px; }
+.dos::after { content: ""; position: absolute; inset: 0; background: url(dos.webp) 0 0 / 100% 100%; }
+.points { display: flex; justify-content: center; margin: 0 0 8px; }
 .points button { width: 30px; height: 30px; display: grid; place-items: center; }
 .points button::before { content: ""; width: 8px; height: 8px; border-radius: 4px; background: var(--doux); opacity: .45; transition: width .3s ease, opacity .3s ease; }
 .points [aria-current=true]::before { width: 22px; background: var(--encre); opacity: 1; }
-/* ombre à part : un filtre sur tout le ticket serait recalculé à chaque image */
-.billet::before { content: ""; position: absolute; z-index: -1; inset: 16px 8px 14px; box-shadow: 0 12px 26px 6px #0006; }
-@keyframes flotte { 50% { transform: translateY(-7px) scale(1.012); } }
-.moitie { position: relative; isolation: isolate; overflow: hidden; padding: 24px; background: var(--fond-club); color: var(--texte-club); }
+.moitie { position: relative; isolation: isolate; overflow: hidden; height: 214px; padding: 24px 20px; background: var(--fond-club); color: var(--texte-club); }
 .moitie > i { position: absolute; z-index: -1; inset: 0; }
-.haut { padding-top: 34px; mask: radial-gradient(circle at 50% 0, #0000 7px, #000 8px) calc(var(--dent) / 2) 0 / calc(var(--dent) * 2) 100% repeat-x, radial-gradient(circle 10px at 0 100%, #0000 98%, #000) , radial-gradient(circle 10px at 100% 100%, #0000 98%, #000); mask-composite: intersect; }
-.bas { padding-bottom: 34px; mask: radial-gradient(circle at 50% 100%, #0000 7px, #000 8px) calc(var(--dent) / 2) 0 / calc(var(--dent) * 2) 100% repeat-x, radial-gradient(circle 10px at 0 0, #0000 98%, #000), radial-gradient(circle 10px at 100% 0, #0000 98%, #000); mask-composite: intersect; }
+.haut { height: 246px; padding-top: 32px; mask: radial-gradient(circle at 50% 0, #0000 7px, #000 8px) 0 0 / calc(var(--dent) * 2) 100% repeat-x, radial-gradient(circle 10px at 0 100%, #0000 98%, #000) , radial-gradient(circle 10px at 100% 100%, #0000 98%, #000); mask-composite: intersect; }
+.bas { mask: radial-gradient(circle at 50% 100%, #0000 7px, #000 8px) 0 0 / calc(var(--dent) * 2) 100% repeat-x, radial-gradient(circle 10px at 0 0, #0000 98%, #000), radial-gradient(circle 10px at 100% 0, #0000 98%, #000); mask-composite: intersect; }
 .bas::before { content: ""; position: absolute; inset: 0 18px auto; border-top: 2px dashed; opacity: .45; }
 /* la seconde couleur du club, en grandes lignes de terrain ou selon son maillot */
 .motif { opacity: .13; }
@@ -179,21 +176,26 @@ td > .mieux { background: var(--vert); color: #fff; }
 .rayures .motif { background: repeating-linear-gradient(90deg, #0000 0 34px, var(--second-club) 34px 68px); }
 .cerceaux .motif { background: repeating-linear-gradient(#0000 0 34px, var(--second-club) 34px 68px); }
 .rayures .motif::before, .cerceaux .motif::before { content: none; }
-/* reflet irisé qui traverse le papier */
-.reflet { mix-blend-mode: overlay; }
-.reflet::before { content: ""; position: absolute; inset: -40% -60%; background: linear-gradient(112deg, #0000 34%, #7df7ff80 41%, #ffffffd9 48%, #ffe58a80 55%, #ff9ad580 61%, #0000 69%); will-change: transform; animation: reflet 6s ease-in-out infinite alternate; }
-@keyframes reflet { from { transform: translateX(-34%); } to { transform: translateX(34%); } }
+/* reflets holographiques : orbite.js les déplace selon l'inclinaison */
+.holo, .eclat { overflow: hidden; }
+.holo { mix-blend-mode: color-dodge; opacity: .5; }
+.holo u, .eclat u { position: absolute; inset: -30% -260px; will-change: transform; }
+.holo u { background: repeating-linear-gradient(-58deg, #0000 0 2px, #0008 2px 5px), repeating-linear-gradient(112deg, #ff3d7f 0, #ffb347 34px, #f7ff6b 62px, #4dffa6 98px, #43d3ff 134px, #8f6bff 170px, #ff3d7f 210px); }
+.clair .holo { mix-blend-mode: multiply; opacity: .75; }
+.clair .holo u { background: repeating-linear-gradient(-58deg, #0000 0 2px, #fff8 2px 5px), repeating-linear-gradient(112deg, #ffc4d8 0, #ffe3b8 34px, #fbffc4 62px, #bfffe0 98px, #bdefff 134px, #d8ccff 170px, #ffc4d8 210px); }
+.eclat { mix-blend-mode: soft-light; }
+.eclat u { background: linear-gradient(112deg, #fff0 38%, #fff 49%, #fff 52%, #fff0 63%); }
 .grain { mix-blend-mode: multiply; opacity: .38; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.100'%3E%3CfeDistantLight azimuth='45' elevation='58'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E"); }
-.entete { margin-bottom: 26px; }
-.entete span { display: block; font: 400 66px/1.05 Anton, Impact, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--accent-club); }
-.entete p { margin-top: 6px; font-size: 16px; font-weight: 600; }
-.pari { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 14px; align-items: center; }
+.entete { margin-bottom: 20px; }
+.entete span { display: block; font: 400 62px/1.05 Anton, Impact, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--accent-club); }
+.entete p { margin-top: 4px; font-size: 15px; font-weight: 600; }
+.pari { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 12px; align-items: center; }
 .pari .blason { width: 48px; height: 48px; filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff); }
-.pari h2 { font-size: 20px; line-height: 1.2; font-weight: 700; }
-.pari p { margin-top: 2px; font-size: 15px; font-weight: 600; }
-.pied { display: flex; align-items: end; justify-content: space-between; margin-top: 30px; }
+.pari h2 { font-size: 19px; text-wrap: balance; line-height: 1.2; font-weight: 700; }
+.pari p { margin-top: 2px; font-size: 14px; font-weight: 600; }
+.pied { position: absolute; left: 20px; right: 20px; bottom: 22px; display: flex; align-items: end; justify-content: space-between; }
 .pied p { font-size: 15px; font-weight: 600; }
-.pied b { display: block; font: 400 52px/1.1 Anton, Impact, sans-serif; color: var(--accent-club); }
+.pied b { display: block; font: 400 50px/1.1 Anton, Impact, sans-serif; color: var(--accent-club); }
 .code { width: 112px; height: 44px; margin-bottom: 6px; background: linear-gradient(90deg, currentColor 2px, #0000 2px 5px, currentColor 5px 6px, #0000 6px 9px, currentColor 9px 13px, #0000 13px 15px, currentColor 15px 16px, #0000 16px 20px, currentColor 20px 23px, #0000 23px 25px, currentColor 25px 26px, #0000 26px 28px) 0 0 / 28px 100%; }
 .sous-billet { position: relative; z-index: 1; width: min(100%, 340px); margin: 0 auto; text-align: center; color: var(--doux); font-size: 14px; }
 .sous-billet .large { margin: 0 0 16px; font-size: 16px; }
@@ -256,7 +258,7 @@ button.case { color: var(--encre); font-weight: 700; }
 @media (hover: hover) { .ligne:hover { background: var(--bandeau); } }
 
 @media (min-width: 900px) {
-  .piste { gap: 22px; margin: 0; padding-inline: calc(50% - var(--large) / 2); }
+  .scene { margin: 0; }
   /* barre collée à gauche, puis la liste et le détail sur toute la largeur */
   body { --detail: clamp(370px, 34%, 520px); display: grid; grid-template: minmax(0, 1fr) / 88px minmax(0, 960px) var(--detail); justify-content: center; column-gap: 18px; height: 100dvh; padding: 0 18px; overflow: hidden; }
   .menu { position: fixed; left: 16px; top: 50%; bottom: auto; translate: 0 -50%; width: 88px; border-radius: 44px; }
@@ -283,4 +285,4 @@ button.case { color: var(--encre); font-weight: 700; }
 @media (min-width: 900px) and (max-height: 860px) { body { zoom: .88; height: calc(100dvh / .88); } }
 @media (min-width: 900px) and (max-height: 680px) { body { zoom: .8; height: calc(100dvh / .8); } }
 @media (prefers-reduced-transparency: reduce) { .verre { background: var(--plan); -webkit-backdrop-filter: none; backdrop-filter: none !important; } }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .billet .moitie, .billet::before, .reflet::before { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

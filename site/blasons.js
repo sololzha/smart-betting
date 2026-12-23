@@ -103,8 +103,14 @@
     element.style.setProperty('--texte-club', texte);
     element.style.setProperty('--second-club', seconde === fond ? texte : seconde);
     element.style.setProperty('--accent-club', contraste(fond, seconde) >= 3 ? seconde : texte);
+    element.classList.toggle('clair', lumiere(fond) > .7);
     if (motif) element.classList.add(motif === 'v' ? 'rayures' : 'cerceaux');
     return element;
+  };
+  // la couleur vive d'un club, pour éclairer le dos des tickets
+  window.teinte = element => {
+    const vive = c => { const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)); return Math.max(...v) - Math.min(...v) > 50; };
+    return ['--fond-club', '--second-club'].map(n => element.style.getPropertyValue(n)).find(vive) ?? '#8d95a3';
   };
   const adresse = (numero, dossier) => `https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/${dossier}/${numero}.png&w=160&h=160`;
   window.blason = (club, surClair = false) => {
