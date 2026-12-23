@@ -41,8 +41,8 @@ window.LOGOS = {
   'Sparta Rotterdam': 151, 'Telstar': 3735, 'Willem II': 156,
   // Belgique
   'Anderlecht': 441, 'Antwerp': 17544, 'Cercle Brugge': 3610, 'Club Brugge': 570, 'Gent': 3611, 'Kortrijk': 5786, 'Mechelen': 7879, 'Westerlo': 606,
-  'Lommel': 22269, 'Oud-Heverlee Leuven': 5579, 'RAAL La Louviere': 131235, 'Genk': 938, 'Charleroi': 3616, 'St Truiden': 936, 'Standard': 559,
-  'St. Gilloise': 5807, 'Waasland-Beveren': 13450, 'Waregem': 4691,
+  'Lommel SK': 22269, 'Oud-Heverlee Leuven': 5579, 'RAAL La Louviere': 131235, 'Genk': 938, 'Charleroi': 3616, 'St Truiden': 936, 'Standard': 559,
+  'St. Gilloise': 5807, 'Beveren': 13450, 'Waregem': 4691,
   // Portugal
   'Academico Viseu': 21607, 'Alverca': 21613, 'Arouca': 15784, 'Benfica': 1929, 'Sp Braga': 2994, 'Nacional': 3472, 'Casa Pia': 21581,
   'Estoril': 12216, 'Estrela': 21610, 'Famalicao': 12698, 'Porto': 437, 'Gil Vicente': 3699, 'Maritimo': 552, 'Moreirense': 3696, 'Rio Ave': 3822,
