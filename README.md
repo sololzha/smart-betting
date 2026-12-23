@@ -9,7 +9,7 @@ Pronostique 16 championnats sans regarder les cotes, et s'abstient quand un matc
 
 Pour voir l'application sur ce PC : double-clic sur `site/index.html`.
 
-GitHub refait tout chaque heure (`.github/workflows/mise-a-jour.yml`). Si le téléchargement échoue, l'ancienne version reste en ligne.
+GitHub refait tout chaque heure (`.github/workflows/actualiser.yml`). Si le téléchargement échoue, l'ancienne version reste en ligne.
 
 | Fichier | Rôle |
 |---|---|
