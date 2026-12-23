@@ -422,6 +422,7 @@
       if (l && l.juste !== null) { s.juste = l.juste; s.score = l.score; change = true; }
     }
     if (change) garde.ecrire('suivis', suivis);
+    packs.crediter();
   }
   function profil() {
     if (!edition) fiche();
@@ -474,7 +475,7 @@
     profil();
   }
 
-  const VUES = ['matchs', 'ticket', 'resultats', 'profil'];
+  const VUES = ['matchs', 'ticket', 'packs', 'resultats', 'profil'];
   function montrer(nom) {
     fermer();
     for (const section of VUES) $(section).hidden = section !== nom;
@@ -483,6 +484,7 @@
     }
     document.body.classList.toggle('seul', nom !== 'matchs');
     if (nom === 'ticket') billets();
+    if (nom === 'packs') packs.montrer();
     document.querySelector('.onglets').style.setProperty('--rang', VUES.indexOf(nom));
     scrollTo(0, 0);
   }
