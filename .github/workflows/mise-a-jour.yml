@@ -5,15 +5,35 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '17 5-23 * * *'     # chaque heure, de 6 h 17 à 0 h 17 en hiver à Paris
+    # GitHub retarde ou saute souvent des créneaux : on en demande quatre par heure, « verifier » n'en garde qu'un
+    - cron: '7,22,37,52 5-23 * * *'
 
 concurrency:
   group: foot-ia
   cancel-in-progress: false
 
 jobs:
-  publier:
+  verifier:
     if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    outputs:
+      travailler: ${{ steps.age.outputs.travailler }}
+    steps:
+      - id: age
+        env:
+          EVENEMENT: ${{ github.event_name }}
+          ADRESSE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data/heure.json
+        run: |
+          instant=$(curl -fsS -m 20 "$ADRESSE?$(date +%s)" | sed -nE 's/.*"instant": "([^"]+)".*/\1/p' || true)
+          age=$(( ( $(date +%s) - $(date -d "${instant:-1970-01-01}" +%s) ) / 60 ))
+          echo "Dernière analyse il y a $age minutes"
+          if [ "$EVENEMENT" = schedule ] && [ "$age" -lt 50 ]; then echo travailler=non; else echo travailler=oui; fi >> "$GITHUB_OUTPUT"
+
+  publier:
+    needs: verifier
+    if: needs.verifier.outputs.travailler == 'oui'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
