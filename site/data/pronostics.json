@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-23",
+ "mis_a_jour": "2026-12-24",
  "dernier_match_connu": "2026-12-22",
  "bilan": {
   "regles": 0,
@@ -768,6 +768,107 @@
     {
      "texte": "Padova gagne",
      "chance": 0.135
+    }
+   ]
+  },
+  {
+   "championnat": "Primeira Liga",
+   "div": "P1",
+   "date": "2026-12-28",
+   "coup_d_envoi": "2026-12-28T20:45:00+00:00",
+   "domicile": "Porto",
+   "exterieur": "Nacional",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "V",
+      "N",
+      "V",
+      "V"
+     ],
+     "marques": 2.2,
+     "encaisses": 0.5,
+     "tirs_cadres": 6.2,
+     "points_match": 2.9
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "N"
+     ],
+     "marques": 0.8,
+     "encaisses": 1.4,
+     "tirs_cadres": 3.5,
+     "points_match": 1.1
+    }
+   },
+   "pronostic": {
+    "marche": "1",
+    "texte": "Porto gagne",
+    "confiance": 0.82,
+    "niveau": "sûr",
+    "raisons": [
+     "Porto a un niveau nettement supérieur sur la durée",
+     "Porto prend 2,6 points par match sur les 5 derniers"
+    ],
+    "risque": "Nacional est en forme : 2,0 points par match sur les 5 derniers"
+   },
+   "marches": [
+    {
+     "texte": "Porto ne perd pas",
+     "chance": 0.955
+    },
+    {
+     "texte": "Porto marque",
+     "chance": 0.942
+    },
+    {
+     "texte": "Porto gagne",
+     "chance": 0.84
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.824
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.759
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.632
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.601
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.549
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.451
+    },
+    {
+     "texte": "Nacional marque",
+     "chance": 0.426
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.399
+    },
+    {
+     "texte": "Nacional ne perd pas",
+     "chance": 0.16
+    },
+    {
+     "texte": "Nacional gagne",
+     "chance": 0.045
     }
    ]
   },
@@ -1576,6 +1677,107 @@
     {
      "texte": "Plymouth gagne",
      "chance": 0.209
+    }
+   ]
+  },
+  {
+   "championnat": "Primeira Liga",
+   "div": "P1",
+   "date": "2026-12-28",
+   "coup_d_envoi": "2026-12-28T18:00:00+00:00",
+   "domicile": "Maritimo",
+   "exterieur": "Sp Braga",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "N"
+     ],
+     "marques": 1.1,
+     "encaisses": 1.6,
+     "tirs_cadres": 3.8,
+     "points_match": 0.6
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "D",
+      "V"
+     ],
+     "marques": 1.4,
+     "encaisses": 1.2,
+     "tirs_cadres": 4.5,
+     "points_match": 1.6
+    }
+   },
+   "pronostic": {
+    "marche": "X2",
+    "texte": "Sp Braga ne perd pas",
+    "confiance": 0.763,
+    "niveau": "solide",
+    "raisons": [
+     "Sp Braga a un niveau nettement supérieur sur la durée",
+     "Sp Braga prend 2,0 points par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+   },
+   "marches": [
+    {
+     "texte": "Sp Braga marque",
+     "chance": 0.825
+    },
+    {
+     "texte": "Sp Braga ne perd pas",
+     "chance": 0.784
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.758
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.721
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.705
+    },
+    {
+     "texte": "Maritimo marque",
+     "chance": 0.634
+    },
+    {
+     "texte": "Sp Braga gagne",
+     "chance": 0.546
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.532
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.535
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.468
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.465
+    },
+    {
+     "texte": "Maritimo ne perd pas",
+     "chance": 0.454
+    },
+    {
+     "texte": "Maritimo gagne",
+     "chance": 0.216
     }
    ]
   },
@@ -5749,6 +5951,97 @@
     {
      "texte": "Verona gagne",
      "chance": 0.294
+    }
+   ]
+  },
+  {
+   "championnat": "Primeira Liga",
+   "div": "P1",
+   "date": "2026-12-28",
+   "coup_d_envoi": "2026-12-28T18:45:00+00:00",
+   "domicile": "Gil Vicente",
+   "exterieur": "Arouca",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "D",
+      "V"
+     ],
+     "marques": 1.3,
+     "encaisses": 1.2,
+     "tirs_cadres": 3.8,
+     "points_match": 1.6
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "N",
+      "N"
+     ],
+     "marques": 1.1,
+     "encaisses": 1.4,
+     "tirs_cadres": 3.7,
+     "points_match": 1.5
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.775
+    },
+    {
+     "texte": "Gil Vicente marque",
+     "chance": 0.761
+    },
+    {
+     "texte": "Gil Vicente ne perd pas",
+     "chance": 0.756
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.712
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.67
+    },
+    {
+     "texte": "Arouca marque",
+     "chance": 0.653
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.563
+    },
+    {
+     "texte": "Arouca ne perd pas",
+     "chance": 0.555
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.502
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.498
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.437
+    },
+    {
+     "texte": "Gil Vicente gagne",
+     "chance": 0.445
+    },
+    {
+     "texte": "Arouca gagne",
+     "chance": 0.244
     }
    ]
   }

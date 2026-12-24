@@ -433,5 +433,43 @@
   "publie_le": "2026-12-23",
   "score": null,
   "juste": null
+ },
+ {
+  "date": "2026-12-28",
+  "championnat": "Primeira Liga",
+  "div": "P1",
+  "domicile": "Porto",
+  "exterieur": "Nacional",
+  "marche": "1",
+  "texte": "Porto gagne",
+  "confiance": 0.82,
+  "niveau": "sûr",
+  "raisons": [
+   "Porto a un niveau nettement supérieur sur la durée",
+   "Porto prend 2,6 points par match sur les 5 derniers"
+  ],
+  "risque": "Nacional est en forme : 2,0 points par match sur les 5 derniers",
+  "publie_le": "2026-12-24",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-28",
+  "championnat": "Primeira Liga",
+  "div": "P1",
+  "domicile": "Maritimo",
+  "exterieur": "Sp Braga",
+  "marche": "X2",
+  "texte": "Sp Braga ne perd pas",
+  "confiance": 0.763,
+  "niveau": "solide",
+  "raisons": [
+   "Sp Braga a un niveau nettement supérieur sur la durée",
+   "Sp Braga prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-24",
+  "score": null,
+  "juste": null
  }
 ]
