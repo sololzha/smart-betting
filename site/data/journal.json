@@ -471,5 +471,194 @@
   "publie_le": "2026-12-24",
   "score": null,
   "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "West Brom",
+  "exterieur": "Preston",
+  "marche": "1X",
+  "texte": "West Brom ne perd pas",
+  "confiance": 0.876,
+  "niveau": "sûr",
+  "raisons": [
+   "West Brom a un niveau nettement supérieur sur la durée",
+   "West Brom prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "Middlesbrough",
+  "exterieur": "Bolton",
+  "marche": "1X",
+  "texte": "Middlesbrough ne perd pas",
+  "confiance": 0.857,
+  "niveau": "sûr",
+  "raisons": [
+   "Middlesbrough a un niveau supérieur sur la durée",
+   "Middlesbrough prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Bolton est en forme : 2,4 points par match sur les 5 derniers",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "Norwich",
+  "exterieur": "Charlton",
+  "marche": "1X",
+  "texte": "Norwich ne perd pas",
+  "confiance": 0.833,
+  "niveau": "sûr",
+  "raisons": [
+   "Norwich a un niveau supérieur sur la durée",
+   "Charlton encaisse 1,7 but par match à l’extérieur"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Reading",
+  "exterieur": "Peterboro",
+  "marche": "1X",
+  "texte": "Reading ne perd pas",
+  "confiance": 0.821,
+  "niveau": "sûr",
+  "raisons": [
+   "Reading a un niveau nettement supérieur sur la durée",
+   "Peterboro ne prend que 0,6 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Everton",
+  "exterieur": "Man City",
+  "marche": "X2",
+  "texte": "Man City ne perd pas",
+  "confiance": 0.807,
+  "niveau": "sûr",
+  "raisons": [
+   "Man City a un niveau nettement supérieur sur la durée",
+   "Everton ne prend que 0,4 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Bromley",
+  "exterieur": "Oxford",
+  "marche": "X2",
+  "texte": "Oxford ne perd pas",
+  "confiance": 0.769,
+  "niveau": "solide",
+  "raisons": [
+   "Oxford a un niveau nettement supérieur sur la durée",
+   "Oxford prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "Watford",
+  "exterieur": "Wolves",
+  "marche": "X2",
+  "texte": "Wolves ne perd pas",
+  "confiance": 0.745,
+  "niveau": "solide",
+  "raisons": [
+   "Wolves a un niveau nettement supérieur sur la durée"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "AFC Wimbledon",
+  "exterieur": "Luton",
+  "marche": "X2",
+  "texte": "Luton ne perd pas",
+  "confiance": 0.745,
+  "niveau": "solide",
+  "raisons": [
+   "Luton a un niveau nettement supérieur sur la durée",
+   "AFC Wimbledon ne prend que 0,8 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Hull",
+  "exterieur": "Leeds",
+  "marche": "X2",
+  "texte": "Leeds ne perd pas",
+  "confiance": 0.716,
+  "niveau": "solide",
+  "raisons": [
+   "Leeds a un niveau supérieur sur la durée",
+   "Leeds prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Hull est en forme : 2,0 points par match sur les 5 derniers",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "Primeira Liga",
+  "div": "P1",
+  "domicile": "Casa Pia",
+  "exterieur": "Famalicao",
+  "marche": "X2",
+  "texte": "Famalicao ne perd pas",
+  "confiance": 0.709,
+  "niveau": "solide",
+  "raisons": [
+   "Famalicao a un niveau nettement supérieur sur la durée",
+   "Casa Pia ne prend que 0,8 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-25",
+  "score": null,
+  "juste": null
  }
 ]
