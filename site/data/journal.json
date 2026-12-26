@@ -52,8 +52,8 @@
   ],
   "risque": "QPR traverse une mauvaise passe : 0,8 point par match sur les 5 derniers",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null,
+  "score": "1-1",
+  "juste": true,
   "div": "E1"
  },
  {
@@ -70,8 +70,8 @@
   ],
   "risque": "Southampton encaisse 1,8 but par match à l’extérieur",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null,
+  "score": "2-1",
+  "juste": false,
   "div": "E1"
  },
  {
@@ -107,8 +107,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null,
+  "score": "0-4",
+  "juste": true,
   "div": "E0"
  },
  {
@@ -126,8 +126,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null,
+  "score": "1-0",
+  "juste": false,
   "div": "E1"
  },
  {
@@ -164,8 +164,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null,
+  "score": "0-0",
+  "juste": true,
   "div": "E0"
  },
  {
@@ -184,8 +184,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "1-1",
+  "juste": true
  },
  {
   "date": "2026-12-26",
@@ -203,8 +203,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "2-2",
+  "juste": true
  },
  {
   "date": "2026-12-26",
@@ -241,8 +241,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "5-0",
+  "juste": true
  },
  {
   "date": "2026-12-26",
@@ -260,8 +260,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "4-1",
+  "juste": true
  },
  {
   "date": "2026-12-26",
@@ -279,8 +279,8 @@
   ],
   "risque": "Un match nul suffit à faire échouer ce pronostic",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "1-1",
+  "juste": false
  },
  {
   "date": "2026-12-27",
@@ -317,8 +317,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "2-2",
+  "juste": true
  },
  {
   "date": "2026-12-27",
@@ -374,8 +374,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "0-0",
+  "juste": true
  },
  {
   "date": "2026-12-27",
@@ -431,8 +431,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "0-2",
+  "juste": false
  },
  {
   "date": "2026-12-28",
@@ -771,6 +771,44 @@
    "Crystal Palace encaisse 1,7 but par match à domicile"
   ],
   "risque": "Bournemouth traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
+  "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "Primeira Liga",
+  "div": "P1",
+  "domicile": "Benfica",
+  "exterieur": "Sp Lisbon",
+  "marche": "1X",
+  "texte": "Benfica ne perd pas",
+  "confiance": 0.772,
+  "niveau": "solide",
+  "raisons": [
+   "Benfica prend 3,0 points par match sur les 5 derniers",
+   "Benfica marque 2,6 buts par match à domicile"
+  ],
+  "risque": "Sp Lisbon est en forme : 2,4 points par match sur les 5 derniers",
+  "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Tottenham",
+  "exterieur": "Brighton",
+  "marche": "X2",
+  "texte": "Brighton ne perd pas",
+  "confiance": 0.702,
+  "niveau": "solide",
+  "raisons": [
+   "Brighton a un niveau nettement supérieur sur la durée",
+   "Brighton prend 2,2 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-26",
   "score": null,
   "juste": null
