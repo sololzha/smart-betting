@@ -88,8 +88,8 @@
   ],
   "risque": "Hull est en forme : 2,0 points par match sur les 5 derniers",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null,
+  "score": "1-1",
+  "juste": true,
   "div": "E0"
  },
  {
@@ -145,8 +145,8 @@
   ],
   "risque": "Newcastle est en forme : 2,4 points par match sur les 5 derniers",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null,
+  "score": "1-2",
+  "juste": true,
   "div": "E0"
  },
  {
@@ -222,8 +222,8 @@
   ],
   "risque": "Standard est en forme : 1,8 point par match sur les 5 derniers",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "0-3",
+  "juste": true
  },
  {
   "date": "2026-12-26",
@@ -355,8 +355,8 @@
   ],
   "risque": "Kilmarnock est en forme : 1,8 point par match sur les 5 derniers",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "1-4",
+  "juste": true
  },
  {
   "date": "2026-12-26",
@@ -809,6 +809,25 @@
    "Brighton prend 2,2 points par match sur les 5 derniers"
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-30",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Ipswich",
+  "exterieur": "Chelsea",
+  "marche": "X2",
+  "texte": "Chelsea ne perd pas",
+  "confiance": 0.702,
+  "niveau": "solide",
+  "raisons": [
+   "Chelsea a un niveau supérieur sur la durée",
+   "Ipswich ne prend que 0,2 point par match sur les 5 derniers"
+  ],
+  "risque": "Chelsea encaisse 1,8 but par match à l’extérieur",
   "publie_le": "2026-12-26",
   "score": null,
   "juste": null
