@@ -660,5 +660,119 @@
   "publie_le": "2026-12-25",
   "score": null,
   "juste": null
+ },
+ {
+  "date": "2026-12-30",
+  "championnat": "Scottish Premiership",
+  "div": "SC0",
+  "domicile": "Rangers",
+  "exterieur": "Dundee",
+  "marche": "1",
+  "texte": "Rangers gagne",
+  "confiance": 0.845,
+  "niveau": "sûr",
+  "raisons": [
+   "Rangers a un niveau nettement supérieur sur la durée",
+   "Rangers prend 3,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-30",
+  "championnat": "Scottish Premiership",
+  "div": "SC0",
+  "domicile": "Dundee United",
+  "exterieur": "Celtic",
+  "marche": "X2",
+  "texte": "Celtic ne perd pas",
+  "confiance": 0.832,
+  "niveau": "sûr",
+  "raisons": [
+   "Celtic a un niveau nettement supérieur sur la durée",
+   "Celtic prend 2,4 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-30",
+  "championnat": "Scottish Premiership",
+  "div": "SC0",
+  "domicile": "St Johnstone",
+  "exterieur": "Hearts",
+  "marche": "X2",
+  "texte": "Hearts ne perd pas",
+  "confiance": 0.825,
+  "niveau": "sûr",
+  "raisons": [
+   "Hearts a un niveau nettement supérieur sur la durée",
+   "Hearts prend 2,4 points par match sur les 5 derniers"
+  ],
+  "risque": "Hearts encaisse 1,6 but par match à l’extérieur",
+  "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-30",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Fulham",
+  "exterieur": "Arsenal",
+  "marche": "X2",
+  "texte": "Arsenal ne perd pas",
+  "confiance": 0.795,
+  "niveau": "solide",
+  "raisons": [
+   "Arsenal a un niveau nettement supérieur sur la durée",
+   "Fulham ne prend que 0,4 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-30",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Man United",
+  "exterieur": "Sunderland",
+  "marche": "1X",
+  "texte": "Man United ne perd pas",
+  "confiance": 0.776,
+  "niveau": "solide",
+  "raisons": [
+   "Sunderland encaisse 1,6 but par match à l’extérieur",
+   "Man United marque 1,9 but par match à domicile"
+  ],
+  "risque": "Man United traverse une mauvaise passe : 0,6 point par match sur les 5 derniers",
+  "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-30",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Crystal Palace",
+  "exterieur": "Bournemouth",
+  "marche": "X2",
+  "texte": "Bournemouth ne perd pas",
+  "confiance": 0.767,
+  "niveau": "solide",
+  "raisons": [
+   "Bournemouth a un niveau nettement supérieur sur la durée",
+   "Crystal Palace encaisse 1,7 but par match à domicile"
+  ],
+  "risque": "Bournemouth traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
+  "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
  }
 ]
