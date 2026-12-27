@@ -14,8 +14,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null,
+  "score": "1-0",
+  "juste": true,
   "div": "I2"
  },
  {
@@ -298,8 +298,8 @@
   ],
   "risque": "Santa Clara traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "4-0",
+  "juste": true
  },
  {
   "date": "2026-12-26",
@@ -393,8 +393,8 @@
   ],
   "risque": "Un match nul suffit à faire échouer ce pronostic",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "1-0",
+  "juste": true
  },
  {
   "date": "2026-12-27",
@@ -412,8 +412,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
-  "score": null,
-  "juste": null
+  "score": "0-1",
+  "juste": false
  },
  {
   "date": "2026-12-26",
@@ -829,6 +829,25 @@
   ],
   "risque": "Chelsea encaisse 1,8 but par match à l’extérieur",
   "publie_le": "2026-12-26",
+  "score": null,
+  "juste": null
+ },
+ {
+  "date": "2026-12-29",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Blackpool",
+  "exterieur": "Bradford",
+  "marche": "X2",
+  "texte": "Bradford ne perd pas",
+  "confiance": 0.701,
+  "niveau": "solide",
+  "raisons": [
+   "Bradford a un niveau supérieur sur la durée",
+   "Blackpool ne prend que 0,4 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-27",
   "score": null,
   "juste": null
  }
