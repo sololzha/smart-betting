@@ -122,7 +122,8 @@
      "West Brom a un niveau nettement supérieur sur la durée",
      "West Brom prend 2,0 points par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -177,7 +178,8 @@
      "texte": "Preston gagne",
      "chance": 0.1
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Scottish Premiership",
@@ -223,7 +225,8 @@
      "Rangers a un niveau nettement supérieur sur la durée",
      "Rangers prend 3,0 points par match sur les 5 derniers"
     ],
-    "risque": "Un match nul suffit à faire échouer ce pronostic"
+    "risque": "Un match nul suffit à faire échouer ce pronostic",
+    "cote": null
    },
    "marches": [
     {
@@ -278,7 +281,8 @@
      "texte": "Dundee gagne",
      "chance": 0.045
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Scottish Premiership",
@@ -324,7 +328,8 @@
      "Hearts a un niveau nettement supérieur sur la durée",
      "Hearts prend 2,4 points par match sur les 5 derniers"
     ],
-    "risque": "Hearts encaisse 1,6 but par match à l’extérieur"
+    "risque": "Hearts encaisse 1,6 but par match à l’extérieur",
+    "cote": null
    },
    "marches": [
     {
@@ -379,7 +384,8 @@
      "texte": "St Johnstone gagne",
      "chance": 0.149
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -425,7 +431,8 @@
      "Reading a un niveau nettement supérieur sur la durée",
      "Peterboro ne prend que 0,6 point par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -480,7 +487,8 @@
      "texte": "Peterboro gagne",
      "chance": 0.15
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Scottish Premiership",
@@ -526,7 +534,8 @@
      "Celtic a un niveau nettement supérieur sur la durée",
      "Celtic prend 2,4 points par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -581,7 +590,8 @@
      "texte": "Dundee United gagne",
      "chance": 0.152
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -627,7 +637,8 @@
      "Middlesbrough a un niveau supérieur sur la durée",
      "Middlesbrough prend 2,0 points par match sur les 5 derniers"
     ],
-    "risque": "Bolton est en forme : 2,4 points par match sur les 5 derniers"
+    "risque": "Bolton est en forme : 2,4 points par match sur les 5 derniers",
+    "cote": null
    },
    "marches": [
     {
@@ -682,7 +693,8 @@
      "texte": "Bolton gagne",
      "chance": 0.158
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -728,7 +740,8 @@
      "Norwich a un niveau supérieur sur la durée",
      "Charlton encaisse 1,7 but par match à l’extérieur"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -783,7 +796,8 @@
      "texte": "Charlton gagne",
      "chance": 0.15
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Premier League",
@@ -829,7 +843,8 @@
      "Sunderland encaisse 1,6 but par match à l’extérieur",
      "Man United marque 1,9 but par match à domicile"
     ],
-    "risque": "Man United traverse une mauvaise passe : 0,6 point par match sur les 5 derniers"
+    "risque": "Man United traverse une mauvaise passe : 0,6 point par match sur les 5 derniers",
+    "cote": 1.16
    },
    "marches": [
     {
@@ -884,7 +899,12 @@
      "texte": "Sunderland gagne",
      "chance": 0.168
     }
-   ]
+   ],
+   "cotes": {
+    "1": 1.65,
+    "N": 3.96,
+    "2": 5.13
+   }
   },
   {
    "championnat": "Premier League",
@@ -930,7 +950,8 @@
      "Arsenal a un niveau nettement supérieur sur la durée",
      "Fulham ne prend que 0,4 point par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.15
    },
    "marches": [
     {
@@ -985,7 +1006,12 @@
      "texte": "Fulham gagne",
      "chance": 0.172
     }
-   ]
+   ],
+   "cotes": {
+    "1": 5.34,
+    "N": 4.06,
+    "2": 1.61
+   }
   },
   {
    "championnat": "Primeira Liga",
@@ -1031,7 +1057,8 @@
      "Porto a un niveau nettement supérieur sur la durée",
      "Porto prend 2,6 points par match sur les 5 derniers"
     ],
-    "risque": "Nacional est en forme : 2,0 points par match sur les 5 derniers"
+    "risque": "Nacional est en forme : 2,0 points par match sur les 5 derniers",
+    "cote": null
    },
    "marches": [
     {
@@ -1086,7 +1113,8 @@
      "texte": "Nacional gagne",
      "chance": 0.042
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Premier League",
@@ -1132,7 +1160,8 @@
      "Man City a un niveau nettement supérieur sur la durée",
      "Everton ne prend que 0,4 point par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.18
    },
    "marches": [
     {
@@ -1187,7 +1216,12 @@
      "texte": "Everton gagne",
      "chance": 0.171
     }
-   ]
+   ],
+   "cotes": {
+    "1": 4.75,
+    "N": 4.13,
+    "2": 1.66
+   }
   },
   {
    "championnat": "League One",
@@ -1233,7 +1267,8 @@
      "Luton a un niveau nettement supérieur sur la durée",
      "AFC Wimbledon ne prend que 0,8 point par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -1288,7 +1323,8 @@
      "texte": "AFC Wimbledon gagne",
      "chance": 0.189
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Premier League",
@@ -1334,7 +1370,8 @@
      "Bournemouth a un niveau nettement supérieur sur la durée",
      "Crystal Palace encaisse 1,7 but par match à domicile"
     ],
-    "risque": "Bournemouth traverse une mauvaise passe : 1,0 point par match sur les 5 derniers"
+    "risque": "Bournemouth traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
+    "cote": 1.28
    },
    "marches": [
     {
@@ -1389,7 +1426,12 @@
      "texte": "Crystal Palace gagne",
      "chance": 0.216
     }
-   ]
+   ],
+   "cotes": {
+    "1": 3.64,
+    "N": 3.78,
+    "2": 1.94
+   }
   },
   {
    "championnat": "Primeira Liga",
@@ -1435,7 +1477,8 @@
      "Sp Braga a un niveau nettement supérieur sur la durée",
      "Sp Braga prend 2,0 points par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -1490,7 +1533,8 @@
      "texte": "Maritimo gagne",
      "chance": 0.207
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -1536,7 +1580,8 @@
      "Oxford a un niveau nettement supérieur sur la durée",
      "Oxford prend 2,0 points par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -1591,7 +1636,8 @@
      "texte": "Bromley gagne",
      "chance": 0.212
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Premier League",
@@ -1637,7 +1683,8 @@
      "Leeds a un niveau supérieur sur la durée",
      "Leeds prend 2,0 points par match sur les 5 derniers"
     ],
-    "risque": "Hull est en forme : 2,0 points par match sur les 5 derniers"
+    "risque": "Hull est en forme : 2,0 points par match sur les 5 derniers",
+    "cote": 1.17
    },
    "marches": [
     {
@@ -1692,7 +1739,12 @@
      "texte": "Hull gagne",
      "chance": 0.297
     }
-   ]
+   ],
+   "cotes": {
+    "1": 4.97,
+    "N": 3.67,
+    "2": 1.72
+   }
   },
   {
    "championnat": "Championship",
@@ -1737,7 +1789,8 @@
     "raisons": [
      "Wolves a un niveau nettement supérieur sur la durée"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -1792,7 +1845,8 @@
      "texte": "Watford gagne",
      "chance": 0.246
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Premier League",
@@ -1838,7 +1892,8 @@
      "Chelsea a un niveau supérieur sur la durée",
      "Ipswich ne prend que 0,2 point par match sur les 5 derniers"
     ],
-    "risque": "Chelsea encaisse 1,8 but par match à l’extérieur"
+    "risque": "Chelsea encaisse 1,8 but par match à l’extérieur",
+    "cote": 1.21
    },
    "marches": [
     {
@@ -1893,7 +1948,12 @@
      "texte": "Ipswich gagne",
      "chance": 0.265
     }
-   ]
+   ],
+   "cotes": {
+    "1": 4.46,
+    "N": 4.17,
+    "2": 1.7
+   }
   },
   {
    "championnat": "Premier League",
@@ -1939,7 +1999,8 @@
      "Brighton a un niveau nettement supérieur sur la durée",
      "Brighton prend 2,2 points par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.5
    },
    "marches": [
     {
@@ -1994,7 +2055,12 @@
      "texte": "Tottenham gagne",
      "chance": 0.274
     }
-   ]
+   ],
+   "cotes": {
+    "1": 2.58,
+    "N": 3.54,
+    "2": 2.6
+   }
   },
   {
    "championnat": "Primeira Liga",
@@ -2040,7 +2106,8 @@
      "Famalicao a un niveau nettement supérieur sur la durée",
      "Casa Pia ne prend que 0,8 point par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -2095,7 +2162,8 @@
      "texte": "Casa Pia gagne",
      "chance": 0.282
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Primeira Liga",
@@ -2186,7 +2254,8 @@
      "texte": "Arouca gagne",
      "chance": 0.239
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -2277,7 +2346,8 @@
      "texte": "Blackburn gagne",
      "chance": 0.2
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -2368,7 +2438,8 @@
      "texte": "Bristol City gagne",
      "chance": 0.306
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -2459,7 +2530,8 @@
      "texte": "Lincoln gagne",
      "chance": 0.354
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -2550,7 +2622,8 @@
      "texte": "Derby gagne",
      "chance": 0.332
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -2641,7 +2714,8 @@
      "texte": "Portsmouth gagne",
      "chance": 0.286
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -2732,7 +2806,8 @@
      "texte": "QPR gagne",
      "chance": 0.26
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -2823,7 +2898,8 @@
      "texte": "Burton gagne",
      "chance": 0.286
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -2869,7 +2945,8 @@
      "Bradford a un niveau supérieur sur la durée",
      "Blackpool ne prend que 0,4 point par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {
@@ -2924,7 +3001,8 @@
      "texte": "Blackpool gagne",
      "chance": 0.297
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -3015,7 +3093,8 @@
      "texte": "Doncaster gagne",
      "chance": 0.233
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -3106,7 +3185,8 @@
      "texte": "Leyton Orient gagne",
      "chance": 0.306
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -3197,7 +3277,8 @@
      "texte": "Milton Keynes Dons gagne",
      "chance": 0.303
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -3288,7 +3369,8 @@
      "texte": "Mansfield gagne",
      "chance": 0.334
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -3379,7 +3461,8 @@
      "texte": "Huddersfield gagne",
      "chance": 0.248
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -3470,7 +3553,8 @@
      "texte": "Notts County gagne",
      "chance": 0.339
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -3561,7 +3645,8 @@
      "texte": "Stevenage gagne",
      "chance": 0.256
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -3652,7 +3737,8 @@
      "texte": "Cardiff gagne",
      "chance": 0.271
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -3743,7 +3829,8 @@
      "texte": "West Ham gagne",
      "chance": 0.301
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Primeira Liga",
@@ -3789,7 +3876,8 @@
      "Benfica prend 3,0 points par match sur les 5 derniers",
      "Benfica marque 2,6 buts par match à domicile"
     ],
-    "risque": "Sp Lisbon est en forme : 2,4 points par match sur les 5 derniers"
+    "risque": "Sp Lisbon est en forme : 2,4 points par match sur les 5 derniers",
+    "cote": null
    },
    "marches": [
     {
@@ -3844,7 +3932,8 @@
      "texte": "Sp Lisbon gagne",
      "chance": 0.228
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Premier League",
@@ -3935,7 +4024,12 @@
      "texte": "Coventry gagne",
      "chance": 0.321
     }
-   ]
+   ],
+   "cotes": {
+    "1": 3.93,
+    "N": 3.93,
+    "2": 1.83
+   }
   },
   {
    "championnat": "Premier League",
@@ -4026,7 +4120,12 @@
      "texte": "Nott'm Forest gagne",
      "chance": 0.225
     }
-   ]
+   ],
+   "cotes": {
+    "1": 2.14,
+    "N": 3.53,
+    "2": 3.29
+   }
   },
   {
    "championnat": "Scottish Premiership",
@@ -4117,7 +4216,8 @@
      "texte": "Motherwell gagne",
      "chance": 0.323
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Scottish Premiership",
@@ -4208,7 +4308,8 @@
      "texte": "St Mirren gagne",
      "chance": 0.238
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Scottish Premiership",
@@ -4299,7 +4400,8 @@
      "texte": "Falkirk gagne",
      "chance": 0.327
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Premier League",
@@ -4390,7 +4492,12 @@
      "texte": "Liverpool gagne",
      "chance": 0.319
     }
-   ]
+   ],
+   "cotes": {
+    "1": 2.62,
+    "N": 3.9,
+    "2": 2.42
+   }
   },
   {
    "championnat": "Primeira Liga",
@@ -4481,7 +4588,8 @@
      "texte": "Estoril gagne",
      "chance": 0.352
     }
-   ]
+   ],
+   "cotes": null
   },
   {
    "championnat": "Premier League",
@@ -4527,7 +4635,8 @@
      "Arsenal a un niveau nettement supérieur sur la durée",
      "Crystal Palace encaisse 1,7 but par match à domicile"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.1
    },
    "marches": [
     {
@@ -4629,7 +4738,8 @@
      "Gent a un niveau supérieur sur la durée",
      "Antwerp encaisse 1,6 but par match à l’extérieur"
     ],
-    "risque": "Gent traverse une mauvaise passe : 0,8 point par match sur les 5 derniers"
+    "risque": "Gent traverse une mauvaise passe : 0,8 point par match sur les 5 derniers",
+    "cote": null
    },
    "marches": [
     {
@@ -5007,7 +5117,8 @@
      "Hearts a un niveau nettement supérieur sur la durée",
      "Hearts prend 2,4 points par match sur les 5 derniers"
     ],
-    "risque": "Un match nul suffit à faire échouer ce pronostic"
+    "risque": "Un match nul suffit à faire échouer ce pronostic",
+    "cote": null
    },
    "marches": [
     {
@@ -5109,7 +5220,8 @@
      "Mantova a un niveau supérieur sur la durée",
      "Mantova prend 2,2 points par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.1
    },
    "marches": [
     {
@@ -5211,7 +5323,8 @@
      "Santa Clara a un niveau supérieur sur la durée",
      "Estrela encaisse 1,9 but par match à l’extérieur"
     ],
-    "risque": "Santa Clara traverse une mauvaise passe : 1,0 point par match sur les 5 derniers"
+    "risque": "Santa Clara traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
+    "cote": null
    },
    "marches": [
     {
@@ -5313,7 +5426,8 @@
      "Genk a un niveau supérieur sur la durée",
      "Lommel SK ne prend que 0,6 point par match sur les 5 derniers"
     ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas"
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
    },
    "marches": [
     {

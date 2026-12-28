@@ -16,7 +16,8 @@
   "publie_le": "2026-12-23",
   "score": "1-0",
   "juste": true,
-  "div": "I2"
+  "div": "I2",
+  "cote": 1.1
  },
  {
   "date": "2026-12-27",
@@ -35,7 +36,8 @@
   "publie_le": "2026-12-23",
   "score": "1-1",
   "juste": true,
-  "div": "E0"
+  "div": "E0",
+  "cote": 1.1
  },
  {
   "date": "2026-12-26",
@@ -54,7 +56,8 @@
   "publie_le": "2026-12-23",
   "score": "1-1",
   "juste": true,
-  "div": "E1"
+  "div": "E1",
+  "cote": 1.16
  },
  {
   "date": "2026-12-26",
@@ -72,7 +75,8 @@
   "publie_le": "2026-12-23",
   "score": "2-1",
   "juste": false,
-  "div": "E1"
+  "div": "E1",
+  "cote": 1.25
  },
  {
   "date": "2026-12-26",
@@ -90,7 +94,8 @@
   "publie_le": "2026-12-23",
   "score": "1-1",
   "juste": true,
-  "div": "E0"
+  "div": "E0",
+  "cote": 1.14
  },
  {
   "date": "2026-12-26",
@@ -109,7 +114,8 @@
   "publie_le": "2026-12-23",
   "score": "0-4",
   "juste": true,
-  "div": "E0"
+  "div": "E0",
+  "cote": 1.25
  },
  {
   "date": "2026-12-26",
@@ -128,7 +134,8 @@
   "publie_le": "2026-12-23",
   "score": "1-0",
   "juste": false,
-  "div": "E1"
+  "div": "E1",
+  "cote": 1.33
  },
  {
   "date": "2026-12-26",
@@ -147,7 +154,8 @@
   "publie_le": "2026-12-23",
   "score": "1-2",
   "juste": true,
-  "div": "E0"
+  "div": "E0",
+  "cote": 1.27
  },
  {
   "date": "2026-12-26",
@@ -166,7 +174,8 @@
   "publie_le": "2026-12-23",
   "score": "0-0",
   "juste": true,
-  "div": "E0"
+  "div": "E0",
+  "cote": 1.2
  },
  {
   "date": "2026-12-26",
@@ -185,7 +194,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
   "score": "1-1",
-  "juste": true
+  "juste": true,
+  "cote": null
  },
  {
   "date": "2026-12-26",
@@ -204,7 +214,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
   "score": "2-2",
-  "juste": true
+  "juste": true,
+  "cote": null
  },
  {
   "date": "2026-12-26",
@@ -223,7 +234,8 @@
   "risque": "Standard est en forme : 1,8 point par match sur les 5 derniers",
   "publie_le": "2026-12-23",
   "score": "0-3",
-  "juste": true
+  "juste": true,
+  "cote": null
  },
  {
   "date": "2026-12-26",
@@ -242,7 +254,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
   "score": "5-0",
-  "juste": true
+  "juste": true,
+  "cote": null
  },
  {
   "date": "2026-12-26",
@@ -261,7 +274,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
   "score": "4-1",
-  "juste": true
+  "juste": true,
+  "cote": null
  },
  {
   "date": "2026-12-26",
@@ -280,7 +294,8 @@
   "risque": "Un match nul suffit à faire échouer ce pronostic",
   "publie_le": "2026-12-23",
   "score": "1-1",
-  "juste": false
+  "juste": false,
+  "cote": null
  },
  {
   "date": "2026-12-27",
@@ -299,7 +314,8 @@
   "risque": "Santa Clara traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
   "publie_le": "2026-12-23",
   "score": "4-0",
-  "juste": true
+  "juste": true,
+  "cote": null
  },
  {
   "date": "2026-12-26",
@@ -318,7 +334,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
   "score": "2-2",
-  "juste": true
+  "juste": true,
+  "cote": 1.11
  },
  {
   "date": "2026-12-27",
@@ -337,7 +354,8 @@
   "risque": "Gent traverse une mauvaise passe : 0,8 point par match sur les 5 derniers",
   "publie_le": "2026-12-23",
   "score": "3-0",
-  "juste": true
+  "juste": true,
+  "cote": null
  },
  {
   "date": "2026-12-26",
@@ -356,7 +374,8 @@
   "risque": "Kilmarnock est en forme : 1,8 point par match sur les 5 derniers",
   "publie_le": "2026-12-23",
   "score": "1-4",
-  "juste": true
+  "juste": true,
+  "cote": null
  },
  {
   "date": "2026-12-26",
@@ -375,7 +394,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
   "score": "0-0",
-  "juste": true
+  "juste": true,
+  "cote": 1.24
  },
  {
   "date": "2026-12-27",
@@ -394,7 +414,8 @@
   "risque": "Un match nul suffit à faire échouer ce pronostic",
   "publie_le": "2026-12-23",
   "score": "1-0",
-  "juste": true
+  "juste": true,
+  "cote": null
  },
  {
   "date": "2026-12-27",
@@ -413,7 +434,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
   "score": "0-1",
-  "juste": false
+  "juste": false,
+  "cote": null
  },
  {
   "date": "2026-12-26",
@@ -432,7 +454,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-23",
   "score": "0-2",
-  "juste": false
+  "juste": false,
+  "cote": null
  },
  {
   "date": "2026-12-28",
@@ -451,7 +474,8 @@
   "risque": "Nacional est en forme : 2,0 points par match sur les 5 derniers",
   "publie_le": "2026-12-24",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-28",
@@ -470,7 +494,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-24",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-29",
@@ -489,7 +514,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-29",
@@ -508,7 +534,8 @@
   "risque": "Bolton est en forme : 2,4 points par match sur les 5 derniers",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-29",
@@ -527,7 +554,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-29",
@@ -546,7 +574,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-29",
@@ -565,7 +594,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": 1.18
  },
  {
   "date": "2026-12-29",
@@ -584,7 +614,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-29",
@@ -602,7 +633,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-29",
@@ -621,7 +653,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-29",
@@ -640,7 +673,8 @@
   "risque": "Hull est en forme : 2,0 points par match sur les 5 derniers",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": 1.17
  },
  {
   "date": "2026-12-29",
@@ -659,7 +693,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-30",
@@ -678,7 +713,8 @@
   "risque": "Un match nul suffit à faire échouer ce pronostic",
   "publie_le": "2026-12-26",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-30",
@@ -697,7 +733,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-26",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-30",
@@ -716,7 +753,8 @@
   "risque": "Hearts encaisse 1,6 but par match à l’extérieur",
   "publie_le": "2026-12-26",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-30",
@@ -735,7 +773,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-26",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": 1.15
  },
  {
   "date": "2026-12-30",
@@ -754,7 +793,8 @@
   "risque": "Man United traverse une mauvaise passe : 0,6 point par match sur les 5 derniers",
   "publie_le": "2026-12-26",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": 1.16
  },
  {
   "date": "2026-12-30",
@@ -773,7 +813,8 @@
   "risque": "Bournemouth traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
   "publie_le": "2026-12-26",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": 1.28
  },
  {
   "date": "2026-12-29",
@@ -792,7 +833,8 @@
   "risque": "Sp Lisbon est en forme : 2,4 points par match sur les 5 derniers",
   "publie_le": "2026-12-26",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  },
  {
   "date": "2026-12-29",
@@ -811,7 +853,8 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-26",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": 1.5
  },
  {
   "date": "2026-12-30",
@@ -830,7 +873,8 @@
   "risque": "Chelsea encaisse 1,8 but par match à l’extérieur",
   "publie_le": "2026-12-26",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": 1.21
  },
  {
   "date": "2026-12-29",
@@ -849,6 +893,7 @@
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-27",
   "score": null,
-  "juste": null
+  "juste": null,
+  "cote": null
  }
 ]
