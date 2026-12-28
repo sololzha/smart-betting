@@ -1,0 +1,142 @@
+{
+ "tickets": [
+  {
+   "date": "2026-12-28",
+   "genre": "melange",
+   "cote": 2.16,
+   "chance": 0.414,
+   "publie_le": "2026-12-28",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2026-12-28",
+     "div": "P1",
+     "championnat": "Primeira Liga",
+     "domicile": "Maritimo",
+     "exterieur": "Sp Braga",
+     "coup_d_envoi": "2026-12-28T18:00:00+00:00",
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.748,
+     "cote": 1.27,
+     "estimee": true,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2026-12-28",
+     "div": "P1",
+     "championnat": "Primeira Liga",
+     "domicile": "Gil Vicente",
+     "exterieur": "Arouca",
+     "coup_d_envoi": "2026-12-28T18:45:00+00:00",
+     "marche": "U2.5",
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.554,
+     "cote": 1.7,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "genre": "vainqueurs",
+   "cote": 2.08,
+   "chance": 0.424,
+   "publie_le": "2026-12-28",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2026-12-29",
+     "div": "E1",
+     "championnat": "Championship",
+     "domicile": "West Brom",
+     "exterieur": "Preston",
+     "coup_d_envoi": "2026-12-29T19:45:00+00:00",
+     "marche": "1",
+     "texte": "West Brom gagne",
+     "chance": 0.689,
+     "cote": 1.38,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2026-12-29",
+     "div": "E1",
+     "championnat": "Championship",
+     "domicile": "Norwich",
+     "exterieur": "Charlton",
+     "coup_d_envoi": "2026-12-29T19:45:00+00:00",
+     "marche": "1",
+     "texte": "Norwich gagne",
+     "chance": 0.615,
+     "cote": 1.51,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "genre": "vainqueurs",
+   "cote": 2.13,
+   "chance": 0.418,
+   "publie_le": "2026-12-28",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2026-12-30",
+     "div": "SC0",
+     "championnat": "Scottish Premiership",
+     "domicile": "Dundee United",
+     "exterieur": "Celtic",
+     "coup_d_envoi": "2026-12-30T19:45:00+00:00",
+     "marche": "2",
+     "texte": "Celtic gagne",
+     "chance": 0.662,
+     "cote": 1.43,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2026-12-30",
+     "div": "E0",
+     "championnat": "Premier League",
+     "domicile": "Fulham",
+     "exterieur": "Arsenal",
+     "coup_d_envoi": "2026-12-30T19:30:00+00:00",
+     "marche": "2",
+     "texte": "Arsenal gagne",
+     "chance": 0.632,
+     "cote": 1.49,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
+  }
+ ],
+ "test": {
+  "vainqueurs": {
+   "paris": 1228,
+   "justes": 525,
+   "gain": -53.35,
+   "cote": 2.263
+  },
+  "melange": {
+   "paris": 967,
+   "justes": 429,
+   "gain": -65.71,
+   "cote": 2.106
+  }
+ },
+ "direct": {
+  "vainqueurs": null,
+  "melange": null
+ }
+}

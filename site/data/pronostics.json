@@ -127,58 +127,78 @@
    },
    "marches": [
     {
+     "marche": "1X",
      "texte": "West Brom ne perd pas",
      "chance": 0.9
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "West Brom marque",
      "chance": 0.895
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.778
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.725
     },
     {
+     "marche": "1",
      "texte": "West Brom gagne",
      "chance": 0.71
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.702
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.543
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Preston marque",
      "chance": 0.499
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.515
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.485
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.457
     },
     {
+     "marche": "X2",
      "texte": "Preston ne perd pas",
      "chance": 0.29
     },
     {
+     "marche": "2",
      "texte": "Preston gagne",
      "chance": 0.1
     }
    ],
+   "forces": {
+    "dom": 0.71,
+    "ext": 0.1,
+    "plus15": 0.778,
+    "plus25": 0.543,
+    "btts": 0.485
+   },
    "cotes": {
     "1": 1.38,
     "N": 4.9,
@@ -234,58 +254,78 @@
    },
    "marches": [
     {
+     "marche": "1X",
      "texte": "Rangers ne perd pas",
      "chance": 0.955
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Rangers marque",
      "chance": 0.951
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.859
     },
     {
+     "marche": "1",
      "texte": "Rangers gagne",
      "chance": 0.848
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.814
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.666
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.552
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Dundee marque",
      "chance": 0.478
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.507
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.493
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.334
     },
     {
+     "marche": "X2",
      "texte": "Dundee ne perd pas",
      "chance": 0.152
     },
     {
+     "marche": "2",
      "texte": "Dundee gagne",
      "chance": 0.045
     }
    ],
+   "forces": {
+    "dom": 0.848,
+    "ext": 0.045,
+    "plus15": 0.859,
+    "plus25": 0.666,
+    "btts": 0.507
+   },
    "cotes": {
     "1": 1.14,
     "N": 8.5,
@@ -341,58 +381,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Hearts marque",
      "chance": 0.895
     },
     {
+     "marche": "X2",
      "texte": "Hearts ne perd pas",
      "chance": 0.851
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.823
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.753
     },
     {
+     "marche": "2",
      "texte": "Hearts gagne",
      "chance": 0.669
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.633
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.617
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "St Johnstone marque",
      "chance": 0.637
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.615
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.385
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.367
     },
     {
+     "marche": "1X",
      "texte": "St Johnstone ne perd pas",
      "chance": 0.331
     },
     {
+     "marche": "1",
      "texte": "St Johnstone gagne",
      "chance": 0.149
     }
    ],
+   "forces": {
+    "dom": 0.149,
+    "ext": 0.669,
+    "plus15": 0.823,
+    "plus25": 0.633,
+    "btts": 0.615
+   },
    "cotes": {
     "1": 4.8,
     "N": 4.4,
@@ -448,58 +508,78 @@
    },
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Reading marque",
      "chance": 0.887
     },
     {
+     "marche": "1X",
      "texte": "Reading ne perd pas",
      "chance": 0.85
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.809
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.72
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.657
     },
     {
+     "marche": "1",
      "texte": "Reading gagne",
      "chance": 0.621
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Peterboro marque",
      "chance": 0.611
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.589
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.559
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.441
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.411
     },
     {
+     "marche": "X2",
      "texte": "Peterboro ne perd pas",
      "chance": 0.379
     },
     {
+     "marche": "2",
      "texte": "Peterboro gagne",
      "chance": 0.15
     }
    ],
+   "forces": {
+    "dom": 0.621,
+    "ext": 0.15,
+    "plus15": 0.809,
+    "plus25": 0.589,
+    "btts": 0.559
+   },
    "cotes": {
     "1": 1.5,
     "N": 4.6,
@@ -555,58 +635,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Celtic marque",
      "chance": 0.903
     },
     {
+     "marche": "X2",
      "texte": "Celtic ne perd pas",
      "chance": 0.848
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.832
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.783
     },
     {
+     "marche": "2",
      "texte": "Celtic gagne",
      "chance": 0.672
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Dundee United marque",
      "chance": 0.65
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.648
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.618
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.591
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.382
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.352
     },
     {
+     "marche": "1X",
      "texte": "Dundee United ne perd pas",
      "chance": 0.328
     },
     {
+     "marche": "1",
      "texte": "Dundee United gagne",
      "chance": 0.152
     }
    ],
+   "forces": {
+    "dom": 0.152,
+    "ext": 0.672,
+    "plus15": 0.832,
+    "plus25": 0.648,
+    "btts": 0.618
+   },
    "cotes": {
     "1": 6.0,
     "N": 4.9,
@@ -661,58 +761,78 @@
    },
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "West Brom marque",
      "chance": 0.84
     },
     {
+     "marche": "1X",
      "texte": "West Brom ne perd pas",
      "chance": 0.841
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.757
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.748
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.702
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Stoke marque",
      "chance": 0.585
     },
     {
+     "marche": "1",
      "texte": "West Brom gagne",
      "chance": 0.571
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.513
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.505
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.495
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.487
     },
     {
+     "marche": "X2",
      "texte": "Stoke ne perd pas",
      "chance": 0.429
     },
     {
+     "marche": "2",
      "texte": "Stoke gagne",
      "chance": 0.159
     }
    ],
+   "forces": {
+    "dom": 0.571,
+    "ext": 0.159,
+    "plus15": 0.757,
+    "plus25": 0.487,
+    "btts": 0.505
+   },
    "cotes": null
   },
   {
@@ -764,58 +884,78 @@
    },
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Middlesbrough marque",
      "chance": 0.869
     },
     {
+     "marche": "1X",
      "texte": "Middlesbrough ne perd pas",
      "chance": 0.842
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.816
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.753
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Bolton marque",
      "chance": 0.634
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.634
     },
     {
+     "marche": "1",
      "texte": "Middlesbrough gagne",
      "chance": 0.61
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.59
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.561
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.439
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.41
     },
     {
+     "marche": "X2",
      "texte": "Bolton ne perd pas",
      "chance": 0.39
     },
     {
+     "marche": "2",
      "texte": "Bolton gagne",
      "chance": 0.158
     }
    ],
+   "forces": {
+    "dom": 0.61,
+    "ext": 0.158,
+    "plus15": 0.816,
+    "plus25": 0.59,
+    "btts": 0.561
+   },
    "cotes": {
     "1": 1.38,
     "N": 5.5,
@@ -871,58 +1011,78 @@
    },
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Norwich marque",
      "chance": 0.863
     },
     {
+     "marche": "1X",
      "texte": "Norwich ne perd pas",
      "chance": 0.85
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.774
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.717
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.701
     },
     {
+     "marche": "1",
      "texte": "Norwich gagne",
      "chance": 0.62
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Charlton marque",
      "chance": 0.591
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.534
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.531
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.466
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.469
     },
     {
+     "marche": "X2",
      "texte": "Charlton ne perd pas",
      "chance": 0.38
     },
     {
+     "marche": "2",
      "texte": "Charlton gagne",
      "chance": 0.15
     }
    ],
+   "forces": {
+    "dom": 0.62,
+    "ext": 0.15,
+    "plus15": 0.774,
+    "plus25": 0.534,
+    "btts": 0.531
+   },
    "cotes": {
     "1": 1.51,
     "N": 4.6,
@@ -978,58 +1138,78 @@
    },
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Man United marque",
      "chance": 0.869
     },
     {
+     "marche": "1X",
      "texte": "Man United ne perd pas",
      "chance": 0.832
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.808
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.744
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Sunderland marque",
      "chance": 0.643
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.651
     },
     {
+     "marche": "1",
      "texte": "Man United gagne",
      "chance": 0.582
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.585
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.548
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.452
     },
     {
+     "marche": "X2",
      "texte": "Sunderland ne perd pas",
      "chance": 0.418
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.415
     },
     {
+     "marche": "2",
      "texte": "Sunderland gagne",
      "chance": 0.168
     }
    ],
+   "forces": {
+    "dom": 0.582,
+    "ext": 0.168,
+    "plus15": 0.808,
+    "plus25": 0.585,
+    "btts": 0.548
+   },
    "cotes": {
     "1": 1.59,
     "N": 4.4,
@@ -1085,58 +1265,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Arsenal marque",
      "chance": 0.843
     },
     {
+     "marche": "X2",
      "texte": "Arsenal ne perd pas",
      "chance": 0.828
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.737
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.732
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.704
     },
     {
+     "marche": "2",
      "texte": "Arsenal gagne",
      "chance": 0.623
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Fulham marque",
      "chance": 0.578
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.512
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.512
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.488
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.488
     },
     {
+     "marche": "1X",
      "texte": "Fulham ne perd pas",
      "chance": 0.377
     },
     {
+     "marche": "1",
      "texte": "Fulham gagne",
      "chance": 0.172
     }
    ],
+   "forces": {
+    "dom": 0.172,
+    "ext": 0.623,
+    "plus15": 0.737,
+    "plus25": 0.488,
+    "btts": 0.512
+   },
    "cotes": {
     "1": 6.5,
     "N": 4.5,
@@ -1192,62 +1392,84 @@
    },
    "marches": [
     {
+     "marche": "1X",
      "texte": "Porto ne perd pas",
      "chance": 0.958
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Porto marque",
      "chance": 0.943
     },
     {
+     "marche": "1",
      "texte": "Porto gagne",
      "chance": 0.84
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.824
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.774
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.62
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.602
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.535
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.465
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Nacional marque",
      "chance": 0.433
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.398
     },
     {
+     "marche": "X2",
      "texte": "Nacional ne perd pas",
      "chance": 0.16
     },
     {
+     "marche": "2",
      "texte": "Nacional gagne",
      "chance": 0.042
     }
    ],
+   "forces": {
+    "dom": 0.84,
+    "ext": 0.042,
+    "plus15": 0.824,
+    "plus25": 0.602,
+    "btts": 0.465
+   },
    "cotes": {
     "1": 1.09,
     "N": 9.53,
-    "2": 20.22
+    "2": 20.22,
+    "O2.5": 1.32,
+    "U2.5": 3.15
    }
   },
   {
@@ -1299,58 +1521,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Man City marque",
      "chance": 0.867
     },
     {
+     "marche": "X2",
      "texte": "Man City ne perd pas",
      "chance": 0.829
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.789
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.728
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.669
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Everton marque",
      "chance": 0.633
     },
     {
+     "marche": "2",
      "texte": "Man City gagne",
      "chance": 0.622
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.563
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.558
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.442
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.437
     },
     {
+     "marche": "1X",
      "texte": "Everton ne perd pas",
      "chance": 0.378
     },
     {
+     "marche": "1",
      "texte": "Everton gagne",
      "chance": 0.171
     }
    ],
+   "forces": {
+    "dom": 0.171,
+    "ext": 0.622,
+    "plus15": 0.789,
+    "plus25": 0.558,
+    "btts": 0.563
+   },
    "cotes": {
     "1": 4.8,
     "N": 4.2,
@@ -1406,58 +1648,78 @@
    },
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Swansea marque",
      "chance": 0.864
     },
     {
+     "marche": "1X",
      "texte": "Swansea ne perd pas",
      "chance": 0.837
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.775
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.712
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.693
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Charlton marque",
      "chance": 0.603
     },
     {
+     "marche": "1",
      "texte": "Swansea gagne",
      "chance": 0.606
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.545
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.544
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.455
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.456
     },
     {
+     "marche": "X2",
      "texte": "Charlton ne perd pas",
      "chance": 0.394
     },
     {
+     "marche": "2",
      "texte": "Charlton gagne",
      "chance": 0.163
     }
    ],
+   "forces": {
+    "dom": 0.606,
+    "ext": 0.163,
+    "plus15": 0.775,
+    "plus25": 0.545,
+    "btts": 0.544
+   },
    "cotes": null
   },
   {
@@ -1509,58 +1771,78 @@
    },
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Leeds marque",
      "chance": 0.845
     },
     {
+     "marche": "1X",
      "texte": "Leeds ne perd pas",
      "chance": 0.819
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.772
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.72
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.708
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Everton marque",
      "chance": 0.643
     },
     {
+     "marche": "1",
      "texte": "Leeds gagne",
      "chance": 0.557
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.541
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.521
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.479
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.459
     },
     {
+     "marche": "X2",
      "texte": "Everton ne perd pas",
      "chance": 0.443
     },
     {
+     "marche": "2",
      "texte": "Everton gagne",
      "chance": 0.181
     }
    ],
+   "forces": {
+    "dom": 0.557,
+    "ext": 0.181,
+    "plus15": 0.772,
+    "plus25": 0.521,
+    "btts": 0.541
+   },
    "cotes": {
     "1": 1.87,
     "N": 3.45,
@@ -1616,58 +1898,78 @@
    },
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Norwich marque",
      "chance": 0.843
     },
     {
+     "marche": "1X",
      "texte": "Norwich ne perd pas",
      "chance": 0.806
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.79
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.728
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.687
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Lincoln marque",
      "chance": 0.644
     },
     {
+     "marche": "1",
      "texte": "Norwich gagne",
      "chance": 0.552
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.542
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.54
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.458
     },
     {
+     "marche": "X2",
      "texte": "Lincoln ne perd pas",
      "chance": 0.448
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.46
     },
     {
+     "marche": "2",
      "texte": "Lincoln gagne",
      "chance": 0.194
     }
    ],
+   "forces": {
+    "dom": 0.552,
+    "ext": 0.194,
+    "plus15": 0.79,
+    "plus25": 0.54,
+    "btts": 0.542
+   },
    "cotes": null
   },
   {
@@ -1719,58 +2021,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Luton marque",
      "chance": 0.855
     },
     {
+     "marche": "X2",
      "texte": "Luton ne perd pas",
      "chance": 0.811
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.77
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.709
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.7
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "AFC Wimbledon marque",
      "chance": 0.635
     },
     {
+     "marche": "2",
      "texte": "Luton gagne",
      "chance": 0.587
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.562
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.533
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.467
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.438
     },
     {
+     "marche": "1X",
      "texte": "AFC Wimbledon ne perd pas",
      "chance": 0.413
     },
     {
+     "marche": "1",
      "texte": "AFC Wimbledon gagne",
      "chance": 0.189
     }
    ],
+   "forces": {
+    "dom": 0.189,
+    "ext": 0.587,
+    "plus15": 0.77,
+    "plus25": 0.533,
+    "btts": 0.562
+   },
    "cotes": {
     "1": 5.0,
     "N": 4.5,
@@ -1826,58 +2148,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Bournemouth marque",
      "chance": 0.832
     },
     {
+     "marche": "X2",
      "texte": "Bournemouth ne perd pas",
      "chance": 0.784
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.757
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.719
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.703
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Crystal Palace marque",
      "chance": 0.653
     },
     {
+     "marche": "2",
      "texte": "Bournemouth gagne",
      "chance": 0.564
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.556
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.51
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.49
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.444
     },
     {
+     "marche": "1X",
      "texte": "Crystal Palace ne perd pas",
      "chance": 0.436
     },
     {
+     "marche": "1",
      "texte": "Crystal Palace gagne",
      "chance": 0.216
     }
    ],
+   "forces": {
+    "dom": 0.216,
+    "ext": 0.564,
+    "plus15": 0.757,
+    "plus25": 0.51,
+    "btts": 0.556
+   },
    "cotes": {
     "1": 3.6,
     "N": 3.75,
@@ -1933,62 +2275,84 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Sp Braga marque",
      "chance": 0.824
     },
     {
+     "marche": "X2",
      "texte": "Sp Braga ne perd pas",
      "chance": 0.793
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.755
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.714
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.712
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Maritimo marque",
      "chance": 0.644
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.546
     },
     {
+     "marche": "2",
      "texte": "Sp Braga gagne",
      "chance": 0.541
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.517
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.483
     },
     {
+     "marche": "1X",
      "texte": "Maritimo ne perd pas",
      "chance": 0.459
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.454
     },
     {
+     "marche": "1",
      "texte": "Maritimo gagne",
      "chance": 0.207
     }
    ],
+   "forces": {
+    "dom": 0.207,
+    "ext": 0.541,
+    "plus15": 0.755,
+    "plus25": 0.517,
+    "btts": 0.546
+   },
    "cotes": {
     "1": 4.95,
     "N": 3.72,
-    "2": 1.64
+    "2": 1.64,
+    "O2.5": 1.87,
+    "U2.5": 1.84
    }
   },
   {
@@ -2040,58 +2404,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Oxford marque",
      "chance": 0.804
     },
     {
+     "marche": "X2",
      "texte": "Oxford ne perd pas",
      "chance": 0.788
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.753
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.732
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.673
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Bromley marque",
      "chance": 0.616
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.524
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.535
     },
     {
+     "marche": "2",
      "texte": "Oxford gagne",
      "chance": 0.528
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.476
     },
     {
+     "marche": "1X",
      "texte": "Bromley ne perd pas",
      "chance": 0.472
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.465
     },
     {
+     "marche": "1",
      "texte": "Bromley gagne",
      "chance": 0.212
     }
    ],
+   "forces": {
+    "dom": 0.212,
+    "ext": 0.528,
+    "plus15": 0.732,
+    "plus25": 0.476,
+    "btts": 0.535
+   },
    "cotes": {
     "1": 4.3,
     "N": 3.85,
@@ -2147,58 +2531,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Huddersfield marque",
      "chance": 0.828
     },
     {
+     "marche": "X2",
      "texte": "Huddersfield ne perd pas",
      "chance": 0.78
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.761
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.722
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.707
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Sheffield Weds marque",
      "chance": 0.647
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.56
     },
     {
+     "marche": "2",
      "texte": "Huddersfield gagne",
      "chance": 0.53
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.512
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.488
     },
     {
+     "marche": "1X",
      "texte": "Sheffield Weds ne perd pas",
      "chance": 0.47
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.44
     },
     {
+     "marche": "1",
      "texte": "Sheffield Weds gagne",
      "chance": 0.22
     }
    ],
+   "forces": {
+    "dom": 0.22,
+    "ext": 0.53,
+    "plus15": 0.761,
+    "plus25": 0.512,
+    "btts": 0.56
+   },
    "cotes": null
   },
   {
@@ -2250,58 +2654,78 @@
    },
    "marches": [
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.771
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Leeds marque",
      "chance": 0.749
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.728
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Hull marque",
      "chance": 0.697
     },
     {
+     "marche": "X2",
      "texte": "Leeds ne perd pas",
      "chance": 0.703
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.673
     },
     {
+     "marche": "1X",
      "texte": "Hull ne perd pas",
      "chance": 0.573
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.541
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.521
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.479
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.459
     },
     {
+     "marche": "2",
      "texte": "Leeds gagne",
      "chance": 0.427
     },
     {
+     "marche": "1",
      "texte": "Hull gagne",
      "chance": 0.297
     }
    ],
+   "forces": {
+    "dom": 0.297,
+    "ext": 0.427,
+    "plus15": 0.728,
+    "plus25": 0.459,
+    "btts": 0.521
+   },
    "cotes": {
     "1": 4.7,
     "N": 3.65,
@@ -2357,58 +2781,78 @@
    },
    "marches": [
     {
+     "marche": "1X",
      "texte": "Middlesbrough ne perd pas",
      "chance": 0.918
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Middlesbrough marque",
      "chance": 0.918
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.805
     },
     {
+     "marche": "1",
      "texte": "Middlesbrough gagne",
      "chance": 0.754
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.751
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.645
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.588
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Preston marque",
      "chance": 0.501
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.502
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.498
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.412
     },
     {
+     "marche": "X2",
      "texte": "Preston ne perd pas",
      "chance": 0.246
     },
     {
+     "marche": "2",
      "texte": "Preston gagne",
      "chance": 0.082
     }
    ],
+   "forces": {
+    "dom": 0.754,
+    "ext": 0.082,
+    "plus15": 0.805,
+    "plus25": 0.588,
+    "btts": 0.498
+   },
    "cotes": null
   },
   {
@@ -2460,58 +2904,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "West Ham marque",
      "chance": 0.823
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.759
     },
     {
+     "marche": "X2",
      "texte": "West Ham ne perd pas",
      "chance": 0.775
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.712
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.708
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Bristol City marque",
      "chance": 0.65
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.565
     },
     {
+     "marche": "2",
      "texte": "West Ham gagne",
      "chance": 0.549
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.508
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.492
     },
     {
+     "marche": "1X",
      "texte": "Bristol City ne perd pas",
      "chance": 0.451
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.435
     },
     {
+     "marche": "1",
      "texte": "Bristol City gagne",
      "chance": 0.225
     }
    ],
+   "forces": {
+    "dom": 0.225,
+    "ext": 0.549,
+    "plus15": 0.759,
+    "plus25": 0.508,
+    "btts": 0.565
+   },
    "cotes": null
   },
   {
@@ -2562,58 +3026,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Wolves marque",
      "chance": 0.817
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.759
     },
     {
+     "marche": "X2",
      "texte": "Wolves ne perd pas",
      "chance": 0.754
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.717
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.707
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Watford marque",
      "chance": 0.663
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.561
     },
     {
+     "marche": "2",
      "texte": "Wolves gagne",
      "chance": 0.523
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.516
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.484
     },
     {
+     "marche": "1X",
      "texte": "Watford ne perd pas",
      "chance": 0.477
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.439
     },
     {
+     "marche": "1",
      "texte": "Watford gagne",
      "chance": 0.246
     }
    ],
+   "forces": {
+    "dom": 0.246,
+    "ext": 0.523,
+    "plus15": 0.759,
+    "plus25": 0.516,
+    "btts": 0.561
+   },
    "cotes": {
     "1": 6.0,
     "N": 4.5,
@@ -2669,58 +3153,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Chelsea marque",
      "chance": 0.807
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.77
     },
     {
+     "marche": "X2",
      "texte": "Chelsea ne perd pas",
      "chance": 0.735
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.704
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Ipswich marque",
      "chance": 0.699
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.699
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.562
     },
     {
+     "marche": "1X",
      "texte": "Ipswich ne perd pas",
      "chance": 0.541
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.531
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.469
     },
     {
+     "marche": "2",
      "texte": "Chelsea gagne",
      "chance": 0.459
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.438
     },
     {
+     "marche": "1",
      "texte": "Ipswich gagne",
      "chance": 0.265
     }
    ],
+   "forces": {
+    "dom": 0.265,
+    "ext": 0.459,
+    "plus15": 0.77,
+    "plus25": 0.531,
+    "btts": 0.562
+   },
    "cotes": {
     "1": 5.0,
     "N": 4.5,
@@ -2776,58 +3280,78 @@
    },
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Brighton marque",
      "chance": 0.794
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.773
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.727
     },
     {
+     "marche": "X2",
      "texte": "Brighton ne perd pas",
      "chance": 0.726
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.717
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Tottenham marque",
      "chance": 0.705
     },
     {
+     "marche": "1X",
      "texte": "Tottenham ne perd pas",
      "chance": 0.568
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.54
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.518
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.482
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.46
     },
     {
+     "marche": "2",
      "texte": "Brighton gagne",
      "chance": 0.432
     },
     {
+     "marche": "1",
      "texte": "Tottenham gagne",
      "chance": 0.274
     }
    ],
+   "forces": {
+    "dom": 0.274,
+    "ext": 0.432,
+    "plus15": 0.773,
+    "plus25": 0.518,
+    "btts": 0.54
+   },
    "cotes": {
     "1": 2.8,
     "N": 3.4,
@@ -2883,58 +3407,78 @@
    },
    "marches": [
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.763
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Famalicao marque",
      "chance": 0.757
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.714
     },
     {
+     "marche": "X2",
      "texte": "Famalicao ne perd pas",
      "chance": 0.718
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.676
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Casa Pia marque",
      "chance": 0.67
     },
     {
+     "marche": "1X",
      "texte": "Casa Pia ne perd pas",
      "chance": 0.545
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.542
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.515
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.485
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.458
     },
     {
+     "marche": "2",
      "texte": "Famalicao gagne",
      "chance": 0.455
     },
     {
+     "marche": "1",
      "texte": "Casa Pia gagne",
      "chance": 0.282
     }
    ],
+   "forces": {
+    "dom": 0.282,
+    "ext": 0.455,
+    "plus15": 0.714,
+    "plus25": 0.458,
+    "btts": 0.515
+   },
    "cotes": {
     "1": 3.0,
     "N": 3.35,
@@ -2979,62 +3523,84 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.781
     },
     {
+     "marche": "1X",
      "texte": "Gil Vicente ne perd pas",
      "chance": 0.761
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Gil Vicente marque",
      "chance": 0.753
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.709
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.671
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Arouca marque",
      "chance": 0.642
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.56
     },
     {
+     "marche": "X2",
      "texte": "Arouca ne perd pas",
      "chance": 0.558
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.504
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.496
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.44
     },
     {
+     "marche": "1",
      "texte": "Gil Vicente gagne",
      "chance": 0.442
     },
     {
+     "marche": "2",
      "texte": "Arouca gagne",
      "chance": 0.239
     }
    ],
+   "forces": {
+    "dom": 0.442,
+    "ext": 0.239,
+    "plus15": 0.709,
+    "plus25": 0.44,
+    "btts": 0.496
+   },
    "cotes": {
     "1": 2.04,
     "N": 3.28,
-    "2": 3.52
+    "2": 3.52,
+    "O2.5": 2.04,
+    "U2.5": 1.7
    }
   },
   {
@@ -3075,58 +3641,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Wrexham marque",
      "chance": 0.826
     },
     {
+     "marche": "1X",
      "texte": "Wrexham ne perd pas",
      "chance": 0.8
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.748
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.738
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.687
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Blackburn marque",
      "chance": 0.637
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.528
     },
     {
+     "marche": "1",
      "texte": "Wrexham gagne",
      "chance": 0.529
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.509
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.491
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.472
     },
     {
+     "marche": "X2",
      "texte": "Blackburn ne perd pas",
      "chance": 0.471
     },
     {
+     "marche": "2",
      "texte": "Blackburn gagne",
      "chance": 0.2
     }
    ],
+   "forces": {
+    "dom": 0.529,
+    "ext": 0.2,
+    "plus15": 0.748,
+    "plus25": 0.491,
+    "btts": 0.528
+   },
    "cotes": {
     "1": 1.8,
     "N": 3.7,
@@ -3171,58 +3757,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Stoke marque",
      "chance": 0.768
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.742
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.737
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Bristol City marque",
      "chance": 0.7
     },
     {
+     "marche": "X2",
      "texte": "Stoke ne perd pas",
      "chance": 0.694
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.683
     },
     {
+     "marche": "1X",
      "texte": "Bristol City ne perd pas",
      "chance": 0.593
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.551
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.522
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.478
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.449
     },
     {
+     "marche": "2",
      "texte": "Stoke gagne",
      "chance": 0.407
     },
     {
+     "marche": "1",
      "texte": "Bristol City gagne",
      "chance": 0.306
     }
    ],
+   "forces": {
+    "dom": 0.306,
+    "ext": 0.407,
+    "plus15": 0.737,
+    "plus25": 0.478,
+    "btts": 0.551
+   },
    "cotes": {
     "1": 3.15,
     "N": 3.4,
@@ -3267,58 +3873,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.765
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Burnley marque",
      "chance": 0.747
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Lincoln marque",
      "chance": 0.748
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.703
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.697
     },
     {
+     "marche": "1X",
      "texte": "Burnley ne perd pas",
      "chance": 0.646
     },
     {
+     "marche": "X2",
      "texte": "Lincoln ne perd pas",
      "chance": 0.632
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.557
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.528
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.472
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.443
     },
     {
+     "marche": "1",
      "texte": "Burnley gagne",
      "chance": 0.368
     },
     {
+     "marche": "2",
      "texte": "Lincoln gagne",
      "chance": 0.354
     }
    ],
+   "forces": {
+    "dom": 0.368,
+    "ext": 0.354,
+    "plus15": 0.765,
+    "plus25": 0.528,
+    "btts": 0.557
+   },
    "cotes": {
     "1": 2.3,
     "N": 3.45,
@@ -3363,58 +3989,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.744
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Sheffield United marque",
      "chance": 0.73
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.727
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Derby marque",
      "chance": 0.718
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.681
     },
     {
+     "marche": "X2",
      "texte": "Sheffield United ne perd pas",
      "chance": 0.668
     },
     {
+     "marche": "1X",
      "texte": "Derby ne perd pas",
      "chance": 0.618
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.527
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.523
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.477
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.473
     },
     {
+     "marche": "2",
      "texte": "Sheffield United gagne",
      "chance": 0.382
     },
     {
+     "marche": "1",
      "texte": "Derby gagne",
      "chance": 0.332
     }
    ],
+   "forces": {
+    "dom": 0.332,
+    "ext": 0.382,
+    "plus15": 0.727,
+    "plus25": 0.473,
+    "btts": 0.523
+   },
    "cotes": {
     "1": 3.3,
     "N": 3.4,
@@ -3459,58 +4105,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Millwall marque",
      "chance": 0.771
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.747
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.733
     },
     {
+     "marche": "1X",
      "texte": "Millwall ne perd pas",
      "chance": 0.714
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.693
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Portsmouth marque",
      "chance": 0.689
     },
     {
+     "marche": "X2",
      "texte": "Portsmouth ne perd pas",
      "chance": 0.575
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.52
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.511
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.489
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.48
     },
     {
+     "marche": "1",
      "texte": "Millwall gagne",
      "chance": 0.425
     },
     {
+     "marche": "2",
      "texte": "Portsmouth gagne",
      "chance": 0.286
     }
    ],
+   "forces": {
+    "dom": 0.425,
+    "ext": 0.286,
+    "plus15": 0.747,
+    "plus25": 0.489,
+    "btts": 0.52
+   },
    "cotes": {
     "1": 2.1,
     "N": 3.4,
@@ -3555,58 +4221,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Swansea marque",
      "chance": 0.817
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.783
     },
     {
+     "marche": "1X",
      "texte": "Swansea ne perd pas",
      "chance": 0.74
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.714
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.698
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "QPR marque",
      "chance": 0.697
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.563
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.535
     },
     {
+     "marche": "X2",
      "texte": "QPR ne perd pas",
      "chance": 0.533
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.465
     },
     {
+     "marche": "1",
      "texte": "Swansea gagne",
      "chance": 0.467
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.437
     },
     {
+     "marche": "2",
      "texte": "QPR gagne",
      "chance": 0.26
     }
    ],
+   "forces": {
+    "dom": 0.467,
+    "ext": 0.26,
+    "plus15": 0.783,
+    "plus25": 0.535,
+    "btts": 0.563
+   },
    "cotes": {
     "1": 2.25,
     "N": 3.6,
@@ -3651,58 +4337,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Barnsley marque",
      "chance": 0.797
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.767
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Burton marque",
      "chance": 0.715
     },
     {
+     "marche": "1X",
      "texte": "Barnsley ne perd pas",
      "chance": 0.714
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.712
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.705
     },
     {
+     "marche": "X2",
      "texte": "Burton ne perd pas",
      "chance": 0.572
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.552
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.522
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.478
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.448
     },
     {
+     "marche": "1",
      "texte": "Barnsley gagne",
      "chance": 0.428
     },
     {
+     "marche": "2",
      "texte": "Burton gagne",
      "chance": 0.286
     }
    ],
+   "forces": {
+    "dom": 0.428,
+    "ext": 0.286,
+    "plus15": 0.767,
+    "plus25": 0.522,
+    "btts": 0.552
+   },
    "cotes": {
     "1": 1.71,
     "N": 4.2,
@@ -3758,58 +4464,78 @@
    },
    "marches": [
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.769
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Bradford marque",
      "chance": 0.76
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.713
     },
     {
+     "marche": "X2",
      "texte": "Bradford ne perd pas",
      "chance": 0.703
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Blackpool marque",
      "chance": 0.681
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.666
     },
     {
+     "marche": "1X",
      "texte": "Blackpool ne perd pas",
      "chance": 0.564
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.547
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.514
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.486
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.453
     },
     {
+     "marche": "2",
      "texte": "Bradford gagne",
      "chance": 0.436
     },
     {
+     "marche": "1",
      "texte": "Blackpool gagne",
      "chance": 0.297
     }
    ],
+   "forces": {
+    "dom": 0.297,
+    "ext": 0.436,
+    "plus15": 0.713,
+    "plus25": 0.453,
+    "btts": 0.514
+   },
    "cotes": {
     "1": 3.6,
     "N": 3.5,
@@ -3854,58 +4580,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Cambridge marque",
      "chance": 0.802
     },
     {
+     "marche": "1X",
      "texte": "Cambridge ne perd pas",
      "chance": 0.767
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.747
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.736
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.688
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Doncaster marque",
      "chance": 0.647
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.535
     },
     {
+     "marche": "X2",
      "texte": "Doncaster ne perd pas",
      "chance": 0.537
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.502
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.498
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.465
     },
     {
+     "marche": "1",
      "texte": "Cambridge gagne",
      "chance": 0.463
     },
     {
+     "marche": "2",
      "texte": "Doncaster gagne",
      "chance": 0.233
     }
    ],
+   "forces": {
+    "dom": 0.463,
+    "ext": 0.233,
+    "plus15": 0.747,
+    "plus25": 0.502,
+    "btts": 0.535
+   },
    "cotes": {
     "1": 2.05,
     "N": 3.35,
@@ -3950,58 +4696,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Leicester marque",
      "chance": 0.76
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.752
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.737
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Leyton Orient marque",
      "chance": 0.715
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.697
     },
     {
+     "marche": "X2",
      "texte": "Leicester ne perd pas",
      "chance": 0.694
     },
     {
+     "marche": "1X",
      "texte": "Leyton Orient ne perd pas",
      "chance": 0.597
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.548
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.501
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.499
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.452
     },
     {
+     "marche": "2",
      "texte": "Leicester gagne",
      "chance": 0.403
     },
     {
+     "marche": "1",
      "texte": "Leyton Orient gagne",
      "chance": 0.306
     }
    ],
+   "forces": {
+    "dom": 0.306,
+    "ext": 0.403,
+    "plus15": 0.752,
+    "plus25": 0.501,
+    "btts": 0.548
+   },
    "cotes": {
     "1": 3.55,
     "N": 3.75,
@@ -4046,58 +4812,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Plymouth marque",
      "chance": 0.785
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.781
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Milton Keynes Dons marque",
      "chance": 0.721
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.72
     },
     {
+     "marche": "1X",
      "texte": "Plymouth ne perd pas",
      "chance": 0.697
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.688
     },
     {
+     "marche": "X2",
      "texte": "Milton Keynes Dons ne perd pas",
      "chance": 0.581
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.559
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.541
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.441
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.459
     },
     {
+     "marche": "1",
      "texte": "Plymouth gagne",
      "chance": 0.419
     },
     {
+     "marche": "2",
      "texte": "Milton Keynes Dons gagne",
      "chance": 0.303
     }
    ],
+   "forces": {
+    "dom": 0.419,
+    "ext": 0.303,
+    "plus15": 0.781,
+    "plus25": 0.541,
+    "btts": 0.559
+   },
    "cotes": {
     "1": 2.25,
     "N": 3.7,
@@ -4142,58 +4928,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.746
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Sheffield Weds marque",
      "chance": 0.746
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.733
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Mansfield marque",
      "chance": 0.725
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.693
     },
     {
+     "marche": "1X",
      "texte": "Sheffield Weds ne perd pas",
      "chance": 0.666
     },
     {
+     "marche": "X2",
      "texte": "Mansfield ne perd pas",
      "chance": 0.632
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.54
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.505
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.495
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.46
     },
     {
+     "marche": "1",
      "texte": "Sheffield Weds gagne",
      "chance": 0.368
     },
     {
+     "marche": "2",
      "texte": "Mansfield gagne",
      "chance": 0.334
     }
    ],
+   "forces": {
+    "dom": 0.368,
+    "ext": 0.334,
+    "plus15": 0.746,
+    "plus25": 0.495,
+    "btts": 0.54
+   },
    "cotes": {
     "1": 2.1,
     "N": 3.7,
@@ -4238,58 +5044,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Stockport marque",
      "chance": 0.803
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.784
     },
     {
+     "marche": "1X",
      "texte": "Stockport ne perd pas",
      "chance": 0.752
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.734
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Huddersfield marque",
      "chance": 0.711
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.695
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.569
     },
     {
+     "marche": "X2",
      "texte": "Huddersfield ne perd pas",
      "chance": 0.558
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.551
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.449
     },
     {
+     "marche": "1",
      "texte": "Stockport gagne",
      "chance": 0.442
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.431
     },
     {
+     "marche": "2",
      "texte": "Huddersfield gagne",
      "chance": 0.248
     }
    ],
+   "forces": {
+    "dom": 0.442,
+    "ext": 0.248,
+    "plus15": 0.784,
+    "plus25": 0.551,
+    "btts": 0.569
+   },
    "cotes": {
     "1": 2.05,
     "N": 3.55,
@@ -4334,58 +5160,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.787
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Wigan marque",
      "chance": 0.71
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.683
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Notts County marque",
      "chance": 0.676
     },
     {
+     "marche": "1X",
      "texte": "Wigan ne perd pas",
      "chance": 0.661
     },
     {
+     "marche": "X2",
      "texte": "Notts County ne perd pas",
      "chance": 0.649
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.63
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.582
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.505
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.495
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.418
     },
     {
+     "marche": "1",
      "texte": "Wigan gagne",
      "chance": 0.351
     },
     {
+     "marche": "2",
      "texte": "Notts County gagne",
      "chance": 0.339
     }
    ],
+   "forces": {
+    "dom": 0.351,
+    "ext": 0.339,
+    "plus15": 0.683,
+    "plus25": 0.418,
+    "btts": 0.495
+   },
    "cotes": {
     "1": 2.9,
     "N": 3.4,
@@ -4430,58 +5276,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Wycombe marque",
      "chance": 0.797
     },
     {
+     "marche": "1X",
      "texte": "Wycombe ne perd pas",
      "chance": 0.744
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.741
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.741
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.701
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Stevenage marque",
      "chance": 0.664
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.521
     },
     {
+     "marche": "X2",
      "texte": "Stevenage ne perd pas",
      "chance": 0.523
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.502
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.498
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.479
     },
     {
+     "marche": "1",
      "texte": "Wycombe gagne",
      "chance": 0.477
     },
     {
+     "marche": "2",
      "texte": "Stevenage gagne",
      "chance": 0.256
     }
    ],
+   "forces": {
+    "dom": 0.477,
+    "ext": 0.256,
+    "plus15": 0.741,
+    "plus25": 0.498,
+    "btts": 0.521
+   },
    "cotes": {
     "1": 1.91,
     "N": 3.55,
@@ -4526,58 +5392,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Birmingham marque",
      "chance": 0.839
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.831
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.758
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Cardiff marque",
      "chance": 0.762
     },
     {
+     "marche": "1X",
      "texte": "Birmingham ne perd pas",
      "chance": 0.729
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.636
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.617
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.601
     },
     {
+     "marche": "X2",
      "texte": "Cardiff ne perd pas",
      "chance": 0.552
     },
     {
+     "marche": "1",
      "texte": "Birmingham gagne",
      "chance": 0.448
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.364
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.383
     },
     {
+     "marche": "2",
      "texte": "Cardiff gagne",
      "chance": 0.271
     }
    ],
+   "forces": {
+    "dom": 0.448,
+    "ext": 0.271,
+    "plus15": 0.831,
+    "plus25": 0.617,
+    "btts": 0.636
+   },
    "cotes": {
     "1": 1.87,
     "N": 4.1,
@@ -4622,58 +5508,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.825
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Southampton marque",
      "chance": 0.816
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "West Ham marque",
      "chance": 0.776
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.746
     },
     {
+     "marche": "1X",
      "texte": "Southampton ne perd pas",
      "chance": 0.699
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.619
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.618
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.609
     },
     {
+     "marche": "X2",
      "texte": "West Ham ne perd pas",
      "chance": 0.574
     },
     {
+     "marche": "1",
      "texte": "Southampton gagne",
      "chance": 0.426
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.391
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.382
     },
     {
+     "marche": "2",
      "texte": "West Ham gagne",
      "chance": 0.301
     }
    ],
+   "forces": {
+    "dom": 0.426,
+    "ext": 0.301,
+    "plus15": 0.825,
+    "plus25": 0.609,
+    "btts": 0.618
+   },
    "cotes": {
     "1": 2.65,
     "N": 3.8,
@@ -4729,58 +5635,78 @@
    },
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Benfica marque",
      "chance": 0.852
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.848
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.797
     },
     {
+     "marche": "1X",
      "texte": "Benfica ne perd pas",
      "chance": 0.772
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Sp Lisbon marque",
      "chance": 0.727
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.65
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.57
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.566
     },
     {
+     "marche": "1",
      "texte": "Benfica gagne",
      "chance": 0.504
     },
     {
+     "marche": "X2",
      "texte": "Sp Lisbon ne perd pas",
      "chance": 0.496
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.43
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.35
     },
     {
+     "marche": "2",
      "texte": "Sp Lisbon gagne",
      "chance": 0.228
     }
    ],
+   "forces": {
+    "dom": 0.504,
+    "ext": 0.228,
+    "plus15": 0.848,
+    "plus25": 0.65,
+    "btts": 0.57
+   },
    "cotes": {
     "1": 1.65,
     "N": 4.3,
@@ -4825,58 +5751,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.761
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Brentford marque",
      "chance": 0.763
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Coventry marque",
      "chance": 0.73
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.716
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.706
     },
     {
+     "marche": "X2",
      "texte": "Brentford ne perd pas",
      "chance": 0.679
     },
     {
+     "marche": "1X",
      "texte": "Coventry ne perd pas",
      "chance": 0.616
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.557
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.512
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.488
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.443
     },
     {
+     "marche": "2",
      "texte": "Brentford gagne",
      "chance": 0.384
     },
     {
+     "marche": "1",
      "texte": "Coventry gagne",
      "chance": 0.321
     }
    ],
+   "forces": {
+    "dom": 0.321,
+    "ext": 0.384,
+    "plus15": 0.761,
+    "plus25": 0.512,
+    "btts": 0.557
+   },
    "cotes": {
     "1": 3.95,
     "N": 4.1,
@@ -4921,58 +5867,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Newcastle marque",
      "chance": 0.832
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.802
     },
     {
+     "marche": "1X",
      "texte": "Newcastle ne perd pas",
      "chance": 0.775
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.739
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Nott'm Forest marque",
      "chance": 0.689
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.679
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.55
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.564
     },
     {
+     "marche": "1",
      "texte": "Newcastle gagne",
      "chance": 0.507
     },
     {
+     "marche": "X2",
      "texte": "Nott'm Forest ne perd pas",
      "chance": 0.493
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.45
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.436
     },
     {
+     "marche": "2",
      "texte": "Nott'm Forest gagne",
      "chance": 0.225
     }
    ],
+   "forces": {
+    "dom": 0.507,
+    "ext": 0.225,
+    "plus15": 0.802,
+    "plus25": 0.564,
+    "btts": 0.55
+   },
    "cotes": {
     "1": 2.1,
     "N": 3.6,
@@ -5017,58 +5983,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.769
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Aberdeen marque",
      "chance": 0.772
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Motherwell marque",
      "chance": 0.732
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.706
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.705
     },
     {
+     "marche": "1X",
      "texte": "Aberdeen ne perd pas",
      "chance": 0.677
     },
     {
+     "marche": "X2",
      "texte": "Motherwell ne perd pas",
      "chance": 0.626
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.557
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.529
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.471
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.443
     },
     {
+     "marche": "1",
      "texte": "Aberdeen gagne",
      "chance": 0.374
     },
     {
+     "marche": "2",
      "texte": "Motherwell gagne",
      "chance": 0.323
     }
    ],
+   "forces": {
+    "dom": 0.374,
+    "ext": 0.323,
+    "plus15": 0.769,
+    "plus25": 0.529,
+    "btts": 0.557
+   },
    "cotes": {
     "1": 2.15,
     "N": 3.55,
@@ -5113,58 +6099,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Hibernian marque",
      "chance": 0.818
     },
     {
+     "marche": "1X",
      "texte": "Hibernian ne perd pas",
      "chance": 0.762
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.765
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.705
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "St Mirren marque",
      "chance": 0.676
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.687
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.549
     },
     {
+     "marche": "X2",
      "texte": "St Mirren ne perd pas",
      "chance": 0.517
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.524
     },
     {
+     "marche": "1",
      "texte": "Hibernian gagne",
      "chance": 0.483
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.476
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.451
     },
     {
+     "marche": "2",
      "texte": "St Mirren gagne",
      "chance": 0.238
     }
    ],
+   "forces": {
+    "dom": 0.483,
+    "ext": 0.238,
+    "plus15": 0.765,
+    "plus25": 0.524,
+    "btts": 0.549
+   },
    "cotes": {
     "1": 1.67,
     "N": 4.0,
@@ -5209,58 +6215,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Kilmarnock marque",
      "chance": 0.787
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.777
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.74
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Falkirk marque",
      "chance": 0.733
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.677
     },
     {
+     "marche": "1X",
      "texte": "Kilmarnock ne perd pas",
      "chance": 0.673
     },
     {
+     "marche": "X2",
      "texte": "Falkirk ne perd pas",
      "chance": 0.583
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.559
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.541
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.459
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.441
     },
     {
+     "marche": "1",
      "texte": "Kilmarnock gagne",
      "chance": 0.417
     },
     {
+     "marche": "2",
      "texte": "Falkirk gagne",
      "chance": 0.327
     }
    ],
+   "forces": {
+    "dom": 0.417,
+    "ext": 0.327,
+    "plus15": 0.777,
+    "plus25": 0.541,
+    "btts": 0.559
+   },
    "cotes": {
     "1": 1.95,
     "N": 3.75,
@@ -5305,58 +6331,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.826
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Aston Villa marque",
      "chance": 0.819
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Liverpool marque",
      "chance": 0.767
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.757
     },
     {
+     "marche": "1X",
      "texte": "Aston Villa ne perd pas",
      "chance": 0.681
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.635
     },
     {
+     "marche": "X2",
      "texte": "Liverpool ne perd pas",
      "chance": 0.596
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.59
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.591
     },
     {
+     "marche": "1",
      "texte": "Aston Villa gagne",
      "chance": 0.404
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.41
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.409
     },
     {
+     "marche": "2",
      "texte": "Liverpool gagne",
      "chance": 0.319
     }
    ],
+   "forces": {
+    "dom": 0.404,
+    "ext": 0.319,
+    "plus15": 0.826,
+    "plus25": 0.59,
+    "btts": 0.591
+   },
    "cotes": {
     "1": 2.65,
     "N": 3.95,
@@ -5401,58 +6447,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.741
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Estoril marque",
      "chance": 0.734
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Alverca marque",
      "chance": 0.724
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.719
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.692
     },
     {
+     "marche": "X2",
      "texte": "Alverca ne perd pas",
      "chance": 0.648
     },
     {
+     "marche": "1X",
      "texte": "Estoril ne perd pas",
      "chance": 0.644
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.527
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.51
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.49
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.473
     },
     {
+     "marche": "2",
      "texte": "Alverca gagne",
      "chance": 0.356
     },
     {
+     "marche": "1",
      "texte": "Estoril gagne",
      "chance": 0.352
     }
    ],
+   "forces": {
+    "dom": 0.352,
+    "ext": 0.356,
+    "plus15": 0.741,
+    "plus25": 0.51,
+    "btts": 0.527
+   },
    "cotes": {
     "1": 2.55,
     "N": 3.35,
@@ -5497,58 +6563,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Wolves marque",
      "chance": 0.783
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.77
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.725
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Millwall marque",
      "chance": 0.713
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.705
     },
     {
+     "marche": "X2",
      "texte": "Wolves ne perd pas",
      "chance": 0.7
     },
     {
+     "marche": "1X",
      "texte": "Millwall ne perd pas",
      "chance": 0.583
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.551
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.52
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.48
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.449
     },
     {
+     "marche": "2",
      "texte": "Wolves gagne",
      "chance": 0.417
     },
     {
+     "marche": "1",
      "texte": "Millwall gagne",
      "chance": 0.3
     }
    ],
+   "forces": {
+    "dom": 0.3,
+    "ext": 0.417,
+    "plus15": 0.77,
+    "plus25": 0.52,
+    "btts": 0.551
+   },
    "cotes": null
   },
   {
@@ -5589,58 +6675,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Birmingham marque",
      "chance": 0.826
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.772
     },
     {
+     "marche": "1X",
      "texte": "Birmingham ne perd pas",
      "chance": 0.773
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.714
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.695
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Portsmouth marque",
      "chance": 0.658
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.537
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.532
     },
     {
+     "marche": "1",
      "texte": "Birmingham gagne",
      "chance": 0.517
     },
     {
+     "marche": "X2",
      "texte": "Portsmouth ne perd pas",
      "chance": 0.483
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.468
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.463
     },
     {
+     "marche": "2",
      "texte": "Portsmouth gagne",
      "chance": 0.227
     }
    ],
+   "forces": {
+    "dom": 0.517,
+    "ext": 0.227,
+    "plus15": 0.772,
+    "plus25": 0.532,
+    "btts": 0.537
+   },
    "cotes": null
   },
   {
@@ -5681,58 +6787,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Derby marque",
      "chance": 0.785
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.751
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Blackburn marque",
      "chance": 0.716
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.72
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.7
     },
     {
+     "marche": "1X",
      "texte": "Derby ne perd pas",
      "chance": 0.689
     },
     {
+     "marche": "X2",
      "texte": "Blackburn ne perd pas",
      "chance": 0.59
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.551
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.508
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.492
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.449
     },
     {
+     "marche": "1",
      "texte": "Derby gagne",
      "chance": 0.41
     },
     {
+     "marche": "2",
      "texte": "Blackburn gagne",
      "chance": 0.311
     }
    ],
+   "forces": {
+    "dom": 0.41,
+    "ext": 0.311,
+    "plus15": 0.751,
+    "plus25": 0.508,
+    "btts": 0.551
+   },
    "cotes": null
   },
   {
@@ -5773,58 +6899,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Southampton marque",
      "chance": 0.865
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.857
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Cardiff marque",
      "chance": 0.778
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.771
     },
     {
+     "marche": "1X",
      "texte": "Southampton ne perd pas",
      "chance": 0.744
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.669
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.658
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.559
     },
     {
+     "marche": "X2",
      "texte": "Cardiff ne perd pas",
      "chance": 0.505
     },
     {
+     "marche": "1",
      "texte": "Southampton gagne",
      "chance": 0.495
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.342
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.331
     },
     {
+     "marche": "2",
      "texte": "Cardiff gagne",
      "chance": 0.256
     }
    ],
+   "forces": {
+    "dom": 0.495,
+    "ext": 0.256,
+    "plus15": 0.857,
+    "plus25": 0.669,
+    "btts": 0.658
+   },
    "cotes": null
   },
   {
@@ -5865,58 +7011,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.763
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "QPR marque",
      "chance": 0.767
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Watford marque",
      "chance": 0.744
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.717
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.701
     },
     {
+     "marche": "X2",
      "texte": "QPR ne perd pas",
      "chance": 0.668
     },
     {
+     "marche": "1X",
      "texte": "Watford ne perd pas",
      "chance": 0.599
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.555
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.51
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.49
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.445
     },
     {
+     "marche": "2",
      "texte": "QPR gagne",
      "chance": 0.401
     },
     {
+     "marche": "1",
      "texte": "Watford gagne",
      "chance": 0.332
     }
    ],
+   "forces": {
+    "dom": 0.332,
+    "ext": 0.401,
+    "plus15": 0.763,
+    "plus25": 0.51,
+    "btts": 0.555
+   },
    "cotes": null
   },
   {
@@ -5957,58 +7123,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Wrexham marque",
      "chance": 0.779
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.764
     },
     {
+     "marche": "1X",
      "texte": "Wrexham ne perd pas",
      "chance": 0.731
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.73
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Bolton marque",
      "chance": 0.698
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.693
     },
     {
+     "marche": "X2",
      "texte": "Bolton ne perd pas",
      "chance": 0.59
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.556
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.507
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.493
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.444
     },
     {
+     "marche": "1",
      "texte": "Wrexham gagne",
      "chance": 0.41
     },
     {
+     "marche": "2",
      "texte": "Bolton gagne",
      "chance": 0.269
     }
    ],
+   "forces": {
+    "dom": 0.41,
+    "ext": 0.269,
+    "plus15": 0.764,
+    "plus25": 0.493,
+    "btts": 0.556
+   },
    "cotes": null
   },
   {
@@ -6049,58 +7235,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.749
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "AFC Wimbledon marque",
      "chance": 0.743
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.72
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Peterboro marque",
      "chance": 0.716
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.67
     },
     {
+     "marche": "1X",
      "texte": "AFC Wimbledon ne perd pas",
      "chance": 0.664
     },
     {
+     "marche": "X2",
      "texte": "Peterboro ne perd pas",
      "chance": 0.64
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.538
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.528
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.472
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.462
     },
     {
+     "marche": "1",
      "texte": "AFC Wimbledon gagne",
      "chance": 0.36
     },
     {
+     "marche": "2",
      "texte": "Peterboro gagne",
      "chance": 0.336
     }
    ],
+   "forces": {
+    "dom": 0.36,
+    "ext": 0.336,
+    "plus15": 0.72,
+    "plus25": 0.472,
+    "btts": 0.538
+   },
    "cotes": null
   },
   {
@@ -6141,58 +7347,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Notts County marque",
      "chance": 0.738
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.739
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Barnsley marque",
      "chance": 0.732
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.732
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.69
     },
     {
+     "marche": "X2",
      "texte": "Notts County ne perd pas",
      "chance": 0.663
     },
     {
+     "marche": "1X",
      "texte": "Barnsley ne perd pas",
      "chance": 0.636
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.528
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.518
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.482
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.472
     },
     {
+     "marche": "2",
      "texte": "Notts County gagne",
      "chance": 0.364
     },
     {
+     "marche": "1",
      "texte": "Barnsley gagne",
      "chance": 0.337
     }
    ],
+   "forces": {
+    "dom": 0.337,
+    "ext": 0.364,
+    "plus15": 0.739,
+    "plus25": 0.482,
+    "btts": 0.528
+   },
    "cotes": null
   },
   {
@@ -6233,58 +7459,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Blackpool marque",
      "chance": 0.749
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.743
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.735
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Doncaster marque",
      "chance": 0.719
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.672
     },
     {
+     "marche": "1X",
      "texte": "Blackpool ne perd pas",
      "chance": 0.665
     },
     {
+     "marche": "X2",
      "texte": "Doncaster ne perd pas",
      "chance": 0.635
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.545
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.509
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.491
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.455
     },
     {
+     "marche": "1",
      "texte": "Blackpool gagne",
      "chance": 0.365
     },
     {
+     "marche": "2",
      "texte": "Doncaster gagne",
      "chance": 0.335
     }
    ],
+   "forces": {
+    "dom": 0.365,
+    "ext": 0.335,
+    "plus15": 0.735,
+    "plus25": 0.491,
+    "btts": 0.545
+   },
    "cotes": null
   },
   {
@@ -6325,58 +7571,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.795
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Stevenage marque",
      "chance": 0.74
     },
     {
+     "marche": "X2",
      "texte": "Stevenage ne perd pas",
      "chance": 0.72
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.684
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Bromley marque",
      "chance": 0.652
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.641
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.591
     },
     {
+     "marche": "1X",
      "texte": "Bromley ne perd pas",
      "chance": 0.564
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.504
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.496
     },
     {
+     "marche": "2",
      "texte": "Stevenage gagne",
      "chance": 0.436
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.409
     },
     {
+     "marche": "1",
      "texte": "Bromley gagne",
      "chance": 0.28
     }
    ],
+   "forces": {
+    "dom": 0.28,
+    "ext": 0.436,
+    "plus15": 0.684,
+    "plus25": 0.409,
+    "btts": 0.504
+   },
    "cotes": null
   },
   {
@@ -6417,58 +7683,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.753
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Oxford marque",
      "chance": 0.752
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.742
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Leyton Orient marque",
      "chance": 0.719
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.7
     },
     {
+     "marche": "X2",
      "texte": "Oxford ne perd pas",
      "chance": 0.697
     },
     {
+     "marche": "1X",
      "texte": "Leyton Orient ne perd pas",
      "chance": 0.606
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.543
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.503
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.497
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.457
     },
     {
+     "marche": "2",
      "texte": "Oxford gagne",
      "chance": 0.394
     },
     {
+     "marche": "1",
      "texte": "Leyton Orient gagne",
      "chance": 0.303
     }
    ],
+   "forces": {
+    "dom": 0.303,
+    "ext": 0.394,
+    "plus15": 0.753,
+    "plus25": 0.503,
+    "btts": 0.543
+   },
    "cotes": null
   },
   {
@@ -6509,58 +7795,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "DOM_MARQUE",
      "texte": "Reading marque",
      "chance": 0.842
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.797
     },
     {
+     "marche": "1X",
      "texte": "Reading ne perd pas",
      "chance": 0.782
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.721
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Milton Keynes Dons marque",
      "chance": 0.676
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.664
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.572
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.561
     },
     {
+     "marche": "1",
      "texte": "Reading gagne",
      "chance": 0.527
     },
     {
+     "marche": "X2",
      "texte": "Milton Keynes Dons ne perd pas",
      "chance": 0.473
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.439
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.428
     },
     {
+     "marche": "2",
      "texte": "Milton Keynes Dons gagne",
      "chance": 0.218
     }
    ],
+   "forces": {
+    "dom": 0.527,
+    "ext": 0.218,
+    "plus15": 0.797,
+    "plus25": 0.561,
+    "btts": 0.572
+   },
    "cotes": null
   },
   {
@@ -6601,58 +7907,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.796
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Bradford marque",
      "chance": 0.696
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Wigan marque",
      "chance": 0.698
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.684
     },
     {
+     "marche": "X2",
      "texte": "Bradford ne perd pas",
      "chance": 0.65
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.638
     },
     {
+     "marche": "1X",
      "texte": "Wigan ne perd pas",
      "chance": 0.626
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.584
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.504
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.496
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.416
     },
     {
+     "marche": "2",
      "texte": "Bradford gagne",
      "chance": 0.374
     },
     {
+     "marche": "1",
      "texte": "Wigan gagne",
      "chance": 0.35
     }
    ],
+   "forces": {
+    "dom": 0.35,
+    "ext": 0.374,
+    "plus15": 0.684,
+    "plus25": 0.416,
+    "btts": 0.496
+   },
    "cotes": null
   },
   {
@@ -6693,58 +8019,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.78
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Wycombe marque",
      "chance": 0.774
     },
     {
+     "marche": "EXT_MARQUE",
      "texte": "Leicester marque",
      "chance": 0.754
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.73
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.682
     },
     {
+     "marche": "1X",
      "texte": "Wycombe ne perd pas",
      "chance": 0.643
     },
     {
+     "marche": "X2",
      "texte": "Leicester ne perd pas",
      "chance": 0.628
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.565
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.547
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.453
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.435
     },
     {
+     "marche": "1",
      "texte": "Wycombe gagne",
      "chance": 0.372
     },
     {
+     "marche": "2",
      "texte": "Leicester gagne",
      "chance": 0.357
     }
    ],
+   "forces": {
+    "dom": 0.372,
+    "ext": 0.357,
+    "plus15": 0.78,
+    "plus25": 0.547,
+    "btts": 0.565
+   },
    "cotes": null
   },
   {
@@ -6785,58 +8131,78 @@
    "pronostic": null,
    "marches": [
     {
+     "marche": "EXT_MARQUE",
      "texte": "Sheffield United marque",
      "chance": 0.764
     },
     {
+     "marche": "O1.5",
      "texte": "Plus de 1,5 but",
      "chance": 0.758
     },
     {
+     "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
      "chance": 0.718
     },
     {
+     "marche": "DOM_MARQUE",
      "texte": "Burnley marque",
      "chance": 0.731
     },
     {
+     "marche": "U3.5",
      "texte": "Moins de 3,5 buts",
      "chance": 0.706
     },
     {
+     "marche": "X2",
      "texte": "Sheffield United ne perd pas",
      "chance": 0.664
     },
     {
+     "marche": "1X",
      "texte": "Burnley ne perd pas",
      "chance": 0.596
     },
     {
+     "marche": "BTTS",
      "texte": "Les deux équipes marquent",
      "chance": 0.551
     },
     {
+     "marche": "O2.5",
      "texte": "Plus de 2,5 buts",
      "chance": 0.517
     },
     {
+     "marche": "U2.5",
      "texte": "Moins de 2,5 buts",
      "chance": 0.483
     },
     {
+     "marche": "NO_BTTS",
      "texte": "Une équipe ne marque pas",
      "chance": 0.449
     },
     {
+     "marche": "2",
      "texte": "Sheffield United gagne",
      "chance": 0.404
     },
     {
+     "marche": "1",
      "texte": "Burnley gagne",
      "chance": 0.336
     }
    ],
+   "forces": {
+    "dom": 0.336,
+    "ext": 0.404,
+    "plus15": 0.758,
+    "plus25": 0.517,
+    "btts": 0.551
+   },
    "cotes": null
   }
  ]
