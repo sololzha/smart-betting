@@ -54,6 +54,11 @@ def d_espn(competition: dict) -> dict | None:
         lire = lambda camp, champ: americaine((offre.get(champ) or {}).get("moneyLine") or ((lignes.get(camp) or {}).get("close") or (lignes.get(camp) or {}).get("open") or {}).get("odds"))
         trio = {"1": lire("home", "homeTeamOdds"), "N": lire("draw", "drawOdds"), "2": lire("away", "awayTeamOdds")}
         if None not in trio.values() and 1 < sum(1 / c for c in trio.values()) < 1.25:
+            total = offre.get("total") or {}
+            buts = lambda sens: americaine(offre.get(f"{sens}Odds") or ((total.get(sens) or {}).get("close") or (total.get(sens) or {}).get("open") or {}).get("odds"))
+            duo = {"O2.5": buts("over"), "U2.5": buts("under")}
+            if donnees._nombre(offre.get("overUnder")) == 2.5 and None not in duo.values() and 1 < sum(1 / c for c in duo.values()) < 1.25:
+                trio.update(duo)
             return trio
     return None
 

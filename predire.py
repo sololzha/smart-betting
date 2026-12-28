@@ -118,7 +118,7 @@ def figer(fiches, fichier):
 
 def coter(fiches, fichier, lues, secours):
     """Met la cote sur chaque pronostic. Dans le journal, elle est figée la première fois qu'elle est connue."""
-    chercher = lambda l: cotes.trouver(lues, l["date"], l["domicile"], l["exterieur"]) or secours.get((l["domicile"], l["exterieur"]))
+    chercher = lambda l: {**(secours.get((l["domicile"], l["exterieur"])) or {}), **(cotes.trouver(lues, l["date"], l["domicile"], l["exterieur"]) or {})} or None
     journal = json.loads(fichier.read_text(encoding="utf-8"))
     for ligne in journal:
         if not ligne.get("cote"):
@@ -229,6 +229,7 @@ def main():
     risques = risque.tenir(options.sortie / "risque.json", fiches, matchs, aujourd_hui, datetime.now(timezone.utc).isoformat(), suivi.verdict, suivis["marches"])
     print(f"{sum(t['juste'] is None for t in risques['tickets'])} tickets risqués en attente.")
     avec = [f for f in fiches if f["pronostic"]]
+    print(f"Matchs avec cotes : {sum(bool(f.get('cotes')) for f in fiches)} sur {len(fiches)}, dont {sum('O2.5' in (f.get('cotes') or {}) for f in fiches)} avec les buts. ESPN en donne {len(secours)}, dont {sum('O2.5' in c for c in secours.values())} avec les buts.")
     print(f"Cotes connues pour {sum(bool(f['pronostic']['cote']) for f in avec)} pronostics sur {len(avec)}.")
     (options.sortie / "heure.json").write_text(json.dumps({"instant": datetime.now(timezone.utc).isoformat(timespec="seconds")}), encoding="utf-8")
     (options.sortie / "pronostics.json").write_text(json.dumps(

@@ -104,6 +104,9 @@ class Tests(unittest.TestCase):
         self.assertIsNone(cotes.d_espn({"odds": [None]}))
         self.assertIsNone(cotes.d_espn({}))
         self.assertEqual(cotes.d_espn({"odds": [{"homeTeamOdds": {"moneyLine": -110}, "awayTeamOdds": {"moneyLine": 280}, "drawOdds": {"moneyLine": 260}}]}), {"1": 1.91, "N": 3.6, "2": 3.8})
+        camps = {"homeTeamOdds": {"moneyLine": -110}, "awayTeamOdds": {"moneyLine": 280}, "drawOdds": {"moneyLine": 260}, "overOdds": -120, "underOdds": 100}
+        self.assertEqual(cotes.d_espn({"odds": [{**camps, "overUnder": 2.5}]})["O2.5"], 1.83)
+        self.assertNotIn("O2.5", cotes.d_espn({"odds": [{**camps, "overUnder": 3.5}]}))
         self.assertEqual(cotes.d_espn({"odds": [{"moneyline": {"home": {"close": {"odds": "-110"}}, "away": {"close": {"odds": "+280"}}, "draw": {"open": {"odds": "+260"}}}}]})["N"], 3.6)
         self.assertEqual(cotes.bilan([{"cote": 1.5, "juste": True}, {"cote": 1.5, "juste": False}, {"cote": None, "juste": True}, {"cote": 2, "juste": None}]),
                          {"paris": 2, "justes": 1, "gain": -.5, "cote": 1.5})
