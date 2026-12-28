@@ -22,3 +22,12 @@ GitHub refait tout chaque heure (`.github/workflows/actualiser.yml`). Si le tél
 | `evaluer.py` | taux de réussite sur des saisons jamais vues |
 
 Non pris en compte : blessures, suspensions, compositions, météo, coupes.
+
+## Suivre les résultats
+
+`python suivi.py` affiche le point complet : pronostics, argent, tickets risqués et chaque marché, comparés à ce que l'IA attendait.
+
+- `site/data/journal.json` : chaque pronostic publié, sa cote et son résultat
+- `site/data/risque.json` : tickets risqués (`vainqueurs` et `melange`), figés à la publication
+- `site/data/marches.json` : tous les marchés de chaque match analysé
+- `site/data/argent.json` : bilan en argent, en direct et sur les matchs rejoués

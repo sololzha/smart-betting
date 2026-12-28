@@ -11,9 +11,11 @@ import numpy as np
 import cotes
 import donnees
 import espn
+import risque
+import suivi
 from cerveau import Cerveau, reponses
 from connaissance import NOMS, etudier
-from strategie import choisir, composer_tickets, libelle, propositions, resultat
+from strategie import DEBUT_DE_SAISON, choisir, composer_tickets, libelle, propositions, resultat
 
 ICI = Path(__file__).parent
 
@@ -94,7 +96,9 @@ def pronostiquer(matchs, prochains):
         if not ligue.any():
             continue
         liste = propositions(estimations, i, {n: float(np.nanmean(y[ligue])) for n, y in cibles.items()})
-        fiche["marches"] = [{"texte": libelle(p["marche"], match), "chance": round(p["chance"], 3)} for p in liste]
+        fiche["marches"] = [{"marche": p["marche"], "texte": libelle(p["marche"], match), "chance": round(p["chance"], 3)} for p in liste]
+        if min(vecteurs[i, joues]) >= DEBUT_DE_SAISON:
+            fiche["forces"] = {q: round(float(estimations[q][0][i]), 3) for q in ("dom", "ext", "plus15", "plus25", "btts")}
         choix = choisir(liste, *vecteurs[i, joues])
         if choix:
             pour, risque = analyser(choix["marche"], vecteurs[i], match)
@@ -123,7 +127,7 @@ def coter(fiches, fichier, lues, secours):
     figees = {(l["date"], l["domicile"], l["exterieur"]): l["cote"] for l in journal}
     for fiche in fiches:
         if not fiche.get("score"):
-            fiche["cotes"] = {i: c for i, c in (chercher(fiche) or {}).items() if i in ("1", "N", "2")} or None
+            fiche["cotes"] = chercher(fiche)
         if fiche["pronostic"]:
             fiche["pronostic"]["cote"] = figees.get((fiche["date"], fiche["domicile"], fiche["exterieur"]))
     return journal
@@ -187,7 +191,7 @@ def tenir_journal(fichier, fiches, matchs, aujourd_hui):
 def copie_locale(dossier):
     """Les mêmes données en script, pour ouvrir le site par double-clic."""
     contenu = {nom: json.loads((dossier / f"{nom}.json").read_text(encoding="utf-8"))
-               for nom in ("pronostics", "journal", "fiabilite", "heure", "argent") if (dossier / f"{nom}.json").exists()}
+               for nom in ("pronostics", "journal", "fiabilite", "heure", "argent", "risque", "marches") if (dossier / f"{nom}.json").exists()}
     (dossier / "local.js").write_text("window.DONNEES = " + json.dumps(contenu, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
 
 
@@ -221,6 +225,9 @@ def main():
     lues = cotes.charger(options.data)
     journal = coter(fiches, options.sortie / "journal.json", lues, secours)
     (options.sortie / "argent.json").write_text(json.dumps(argent(options.sortie, lues, journal), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    suivis = suivi.tenir(options.sortie / "marches.json", fiches, matchs, aujourd_hui)
+    risques = risque.tenir(options.sortie / "risque.json", fiches, matchs, aujourd_hui, datetime.now(timezone.utc).isoformat(), suivi.verdict, suivis["marches"])
+    print(f"{sum(t['juste'] is None for t in risques['tickets'])} tickets risqués en attente.")
     avec = [f for f in fiches if f["pronostic"]]
     print(f"Cotes connues pour {sum(bool(f['pronostic']['cote']) for f in avec)} pronostics sur {len(avec)}.")
     (options.sortie / "heure.json").write_text(json.dumps({"instant": datetime.now(timezone.utc).isoformat(timespec="seconds")}), encoding="utf-8")
@@ -229,6 +236,7 @@ def main():
          "bilan": {"regles": len(bilan), "justes": sum(bilan)}, "tickets": tickets(fiches, ancien["tickets"]), "matchs": fiches}, ensure_ascii=False, indent=1), encoding="utf-8")
     copie_locale(options.sortie)
     print(f"{len(fiches)} matchs étudiés, {sum(f['pronostic'] is not None for f in fiches)} pronostics retenus.\n")
+    print(suivi.rapport(options.sortie) + "\n")
     for f in fiches:
         if f["pronostic"]:
             p = f["pronostic"]

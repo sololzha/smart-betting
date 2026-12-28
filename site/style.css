@@ -39,9 +39,9 @@ main { padding: max(10px, env(safe-area-inset-top)) 10px calc(100px + env(safe-a
 
 .menu { position: fixed; z-index: 2; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); translate: -50% 0; border-radius: 32px; transition: scale .35s cubic-bezier(.3, 1.6, .5, 1); }
 .menu:active { scale: 1.04; }
-.onglets { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); padding: 4px; }
-.onglets > button { position: relative; width: min(84px, 23vw); min-height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 28px; font-size: 12px; font-weight: 600; }
-.lentille { position: absolute; inset: 4px auto 4px 4px; width: calc((100% - 8px) / 4); border-radius: 28px; background: light-dark(#00000014, #ffffff24); box-shadow: inset 0 1px 1px light-dark(#ffffffb3, #ffffff40), inset 0 -1px 1px light-dark(#0000000f, #ffffff1a); transform: translateX(calc(100% * var(--rang, 0))); transition: transform .5s cubic-bezier(.3, 1.45, .5, 1); }
+.onglets { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); padding: 4px; }
+.onglets > button { position: relative; width: min(76px, 18.400vw); min-height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border-radius: 28px; font-size: 12px; font-weight: 600; }
+.lentille { position: absolute; inset: 4px auto 4px 4px; width: calc((100% - 8px) / 5); border-radius: 28px; background: light-dark(#00000014, #ffffff24); box-shadow: inset 0 1px 1px light-dark(#ffffffb3, #ffffff40), inset 0 -1px 1px light-dark(#0000000f, #ffffff1a); transform: translateX(calc(100% * var(--rang, 0))); transition: transform .5s cubic-bezier(.3, 1.45, .5, 1); }
 .menu svg, .fermer svg, .jour svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 .carte, header { margin-bottom: 10px; background: var(--plan); border-radius: 18px; overflow: hidden; }
@@ -264,7 +264,7 @@ button.case { color: var(--encre); font-weight: 700; }
   .menu { position: fixed; left: 16px; top: 50%; bottom: auto; translate: 0 -50%; width: 88px; border-radius: 44px; }
   .onglets { grid-template-columns: 1fr; }
   .onglets > button { width: 80px; min-height: 80px; border-radius: 40px; font-size: 13px; cursor: pointer; }
-  .lentille { inset: 4px 4px auto; width: auto; height: calc((100% - 8px) / 4); border-radius: 40px; transform: translateY(calc(100% * var(--rang, 0))); }
+  .lentille { inset: 4px 4px auto; width: auto; height: calc((100% - 8px) / 5); border-radius: 40px; transform: translateY(calc(100% * var(--rang, 0))); }
 
   main { grid-column: 2; padding: 16px 0 40px; overflow-y: auto; scrollbar-width: none; }
   .carte, header { margin-bottom: 12px; }
@@ -298,3 +298,25 @@ button.case { color: var(--encre); font-weight: 700; }
 .issues b { display: block; color: var(--encre); font-size: 16px; }
 .taux small { display: block; margin-top: 2px; color: var(--doux); font-size: 13px; }
 .gagne { color: var(--vert-texte); } .perd { color: var(--rouge); }
+
+/* Tickets risqués */
+.risque .ligue { justify-content: space-between; }
+.entete-risque { display: flex; align-items: end; justify-content: space-between; gap: 12px; padding: 16px; }
+.entete-risque b { display: block; font-size: 40px; line-height: 1; font-weight: 700; }
+.entete-risque span { color: var(--doux); font-size: 14px; }
+.entete-risque div:last-child { text-align: right; } .entete-risque div:last-child b { font-size: 22px; line-height: 1.2; }
+.pari-risque { display: grid; grid-template-columns: 34px 1fr auto; gap: 12px; align-items: center; padding: 13px 16px; border-top: 1px solid var(--trait); }
+.pari-risque .blason { width: 34px; height: 34px; }
+.pari-risque h3 { font-size: 16px; font-weight: 700; line-height: 1.25; } .pari-risque p { color: var(--doux); font-size: 13px; line-height: 1.35; }
+.explique { padding: 0 6px 12px; color: var(--doux); font-size: 15px; line-height: 1.4; }
+#risques { max-width: 640px; margin-inline: auto; }
+
+/* Historique : ouvrir un match montre tous ses marchés */
+.marches-regles > summary { display: block; min-height: 0; padding: 0; font-weight: inherit; font-size: inherit; position: relative; }
+.marches-regles > summary::after { position: absolute; left: 50%; bottom: 6px; width: 6px; height: 6px; margin: 0 0 0 -3px; }
+.marches-regles[open] > summary::after { bottom: 3px; }
+.marches-regles > summary > .match { padding-bottom: 18px; }
+.marches-regles + .marches-regles, .match + .marches-regles, .marches-regles + .match { border-top: 1px solid var(--trait); }
+.marches-regles[open] { background: var(--bandeau); }
+.sous-titre { padding: 4px 16px 12px; color: var(--doux); font-size: 13px; line-height: 1.35; }
+.verdict-marche { flex: none; display: flex; gap: 12px; color: var(--doux); } .verdict-marche b { min-width: 48px; text-align: right; }

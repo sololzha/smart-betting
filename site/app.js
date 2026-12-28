@@ -265,7 +265,25 @@
   const moisLong = format({timeZone: 'UTC', month: 'long', year: 'numeric'});
   const cal = {jours: new Map(), mois: null, jour: null, lancement: null};
 
+  // tout ce que l'IA avait annoncé sur ce match, du plus sûr au moins sûr, avec ce qui est vraiment passé
+  let annonces = new Map(), marchesDirect = {};
+  const NOMS = {1: '{d} gagne', 2: '{e} gagne', '1X': '{d} ne perd pas', X2: '{e} ne perd pas', 'O1.5': 'Plus de 1,5 but', 'O2.5': 'Plus de 2,5 buts', 'U2.5': 'Moins de 2,5 buts', 'U3.5': 'Moins de 3,5 buts',
+    BTTS: 'Les deux équipes marquent', NO_BTTS: 'Une équipe ne marque pas', DOM_MARQUE: '{d} marque', EXT_MARQUE: '{e} marque', 'MT_O0.5': 'Au moins 1 but en 1re mi-temps'};
+  const nommer = (m, d, e) => NOMS[m].replace('{d}', d).replace('{e}', e);
   function rangeeReglee(l) {
+    const rangee = rangeeSimple(l), a = annonces.get(cle(l)), buts = l.score?.split('-').map(Number);
+    if (!a || !buts) return rangee;
+    const liste = Object.entries(a.chances).map(([m, chance]) => [m, chance, a.justes?.[m] ?? direct.verdict(m, buts)]).filter(x => x[2] !== null).sort((x, y) => y[1] - x[1]);
+    return el('details', {class: 'marches-regles'}, el('summary', {'aria-label': `Voir tous les marchés de ${l.domicile} – ${l.exterieur}`}, rangee),
+      el('p', {class: 'sous-titre'}, `Tous les marchés : ${liste.filter(x => x[1] >= .5 && x[2]).length} justes sur les ${liste.filter(x => x[1] >= .5).length} que l’IA croyait probables`),
+      ...liste.map(([m, chance, juste]) => el('div', {class: 'taux'}, el('span', {}, nommer(m, l.domicile, l.exterieur)), el('span', {class: 'verdict-marche'}, pct.format(chance), el('b', {class: juste ? 'gagne' : 'perd'}, juste ? 'Passé' : 'Raté')))));
+  }
+  function carteMarches() {
+    const liste = Object.entries(marchesDirect).filter(([, b]) => b.total).sort((a, b) => b[1].justes / b[1].total - a[1].justes / a[1].total);
+    return liste.length ? el('details', {class: 'carte'}, el('summary', {}, 'Tous les marchés, en direct'), el('p', {class: 'sous-titre'}, 'Quand l’IA donnait 50 % ou plus. Un marché qui passe souvent est aussi payé moins cher.'),
+      ...liste.map(([m, b]) => el('div', {class: 'taux'}, el('span', {}, nommer(m, 'L’équipe à domicile', 'L’équipe à l’extérieur'), el('small', {}, `${b.justes} sur ${b.total}, ${pct.format(b.prevu / b.total)} attendus`)), el('b', {}, pct.format(b.justes / b.total))))) : null;
+  }
+  function rangeeSimple(l) {
     const vif = l.juste === null ? direct.de(l) : null, choisie = CHOISIE[l.marche], buts = l.score?.split('-') ?? vif?.buts ?? ['', ''];
     return el('div', {class: 'match regle'},
       el('span', {class: 'equipes'}, ...[['dom', l.domicile], ['ext', l.exterieur]].map(([cote, nom], i) =>
@@ -338,7 +356,7 @@
       choisirJour();
     } else if (cal.jours.size) calendrier();
     const pli = (titre, contenu) => el('details', {class: 'carte'}, el('summary', {}, titre), ...contenu);
-    $('bilan').replaceChildren(...[carteArgent()].filter(Boolean),
+    $('bilan').replaceChildren(...[carteArgent(), carteMarches()].filter(Boolean),
       el('div', {class: 'carte'}, el('h2', {class: 'ligue'}, 'Toutes les saisons testées, depuis 2017'), el('div', {class: 'bloc'}, el('p', {class: 'grand'}, pct.format(somme('justes') / somme('total'))),
         el('p', {}, `${entier.format(somme('justes'))} justes sur ${entier.format(somme('total'))}`)), ...fiabilite.niveaux.map(g => taux({...g, nom: annonce[g.nom]}))),
       pli('Par type de pronostic', fiabilite.types.map(taux)),
@@ -398,6 +416,31 @@
         coteTicket, el('p', {}, 'Un seul match raté et le ticket est perdu.')));
     montrerBillet(Math.min(billetVu, complets.length - 1));
     const manege = orbite(scene, fiches, {depart: billetVu, retourne, surChange: i => { montrerBillet(i); window.vibrer?.(); }, surRetour: oui => { retourne = oui; }});
+  }
+
+  // Tickets risqués : deux vainqueurs, cote totale d'au moins 2.
+  let risques = null;
+  function afficherRisques() {
+    const etat = p => { const d = direct.de(p); return p.juste !== null ? p.juste : d?.etat === 'fini' ? direct.verdict(p.marche, d.buts) : null; };
+    const bilan = (nom, b) => { const g = 100 * b.gain / b.paris; return el('div', {class: 'taux'}, el('span', {}, nom, el('small', {}, `${new Intl.NumberFormat('fr-FR').format(b.justes)} passé${b.justes > 1 ? 's' : ''} sur ${new Intl.NumberFormat('fr-FR').format(b.paris)}, cote moyenne ${deux.format(b.cote)}`)), el('b', {class: g >= 0 ? 'gagne' : 'perd'}, euros.format(g))); };
+    const pari = p => {
+      const choisie = p.marche === '2' ? p.exterieur : p.domicile, autre = p.marche === '2' ? p.domicile : p.exterieur, d = direct.de(p), sort = etat(p), instant = p.coup_d_envoi && new Date(p.coup_d_envoi);
+      const score = p.score?.replace('-', '–') ?? (d?.buts && d.etat !== 'reporte' ? d.buts.join('–') : null);
+      return el('div', {class: 'pari-risque'}, blason(choisie), el('div', {}, el('h3', {}, p.texte), el('p', {}, `${['1', '2'].includes(p.marche) ? `Contre ${autre}` : `${p.domicile} – ${p.exterieur}`}, ${d?.etat === 'reporte' ? 'reporté' : score ? `${score}${d?.etat === 'direct' ? `, ${d.minute}` : ''}` : instant ? heure.format(instant) : 'heure à fixer'}`)),
+        sort === null ? el('b', {class: 'score'}, `${p.estimee ? '≈ ' : ''}${deux.format(p.cote)}`) : el('b', {class: sort ? 'score fort' : 'score rate'}, sort ? 'Juste' : 'Raté'));
+    };
+    const ticket = t => {
+      const sorts = t.paris.map(etat), sort = sorts.includes(false) ? false : sorts.every(Boolean) ? true : null;
+      return el('article', {class: 'carte risque'}, el('h2', {class: 'ligue'}, el('span', {}, `${t.genre === 'melange' ? 'Mélange' : 'Vainqueurs'}, ${jourLong.format(enDate(t.date))}`), sort === null ? null : el('b', {class: sort ? 'gagne' : 'perd'}, sort ? 'Gagné' : 'Perdu')),
+        el('div', {class: 'entete-risque'}, el('div', {}, el('span', {}, t.paris.some(p => p.estimee) ? 'Cote estimée' : 'Cote totale'), el('b', {}, deux.format(t.cote))), el('div', {}, el('span', {}, 'Chances'), el('b', {}, pct.format(t.chance))), el('div', {}, el('span', {}, sort === null ? `Gain pour ${MISE} €` : `Pour ${MISE} €`), el('b', {class: sort === false ? 'perd' : 'gagne'}, euros.format(sort === false ? -MISE : MISE * (t.cote - 1))))), ...t.paris.map(pari));
+    };
+    const jour = cleJour.format(new Date()), liste = risques?.tickets ?? [], venir = liste.filter(t => t.date >= jour), passes = liste.filter(t => t.date < jour).reverse();
+    $('risques').replaceChildren(
+      el('p', {class: 'explique'}, 'Deux paris, cote totale d’au moins 2 : chaque jour, un ticket de vainqueurs et un qui mélange les marchés. Ils ratent plus souvent qu’ils ne passent.'),
+      ...(venir.length ? venir.map(ticket) : [el('p', {class: 'carte vide'}, 'Pas de ticket risqué pour les deux prochains jours.')]),
+      ...(risques?.test ? [el('div', {class: 'carte'}, el('h2', {class: 'ligue'}, 'Gain pour 100 € misés'), ...[['vainqueurs', 'Vainqueurs'], ['melange', 'Mélange']].flatMap(([g, nom]) => [
+        ...(risques.direct?.[g] ? [bilan(`${nom}, en direct`, risques.direct[g])] : []), ...(risques.test[g] ? [bilan(`${nom}, en test depuis 2015`, risques.test[g])] : [])]))] : []),
+      ...(passes.length ? [el('details', {class: 'carte'}, el('summary', {}, `Tickets passés (${passes.length})`), ...passes.slice(0, 30).map(ticket))] : []));
   }
 
   // Profil : pseudo, photo, historique et réglages, tout reste dans ce navigateur.
@@ -481,12 +524,13 @@
     if (donnees) afficher();
     if (cal.jours.size) calendrier();
     billets();
+    afficherRisques();
     profil();
   }
 
   // Direct : une lecture par minute quand un match suivi par l'application se joue, sinon rien.
   let registre = [], bilanSaisons = null;
-  const aSurveiller = () => matchs.filter(m => !m.score);
+  const aSurveiller = () => [...matchs.filter(m => !m.score), ...(risques?.tickets ?? []).flatMap(t => t.paris).filter(p => p.juste === null && p.coup_d_envoi).map(p => ({...p, instant: new Date(p.coup_d_envoi)}))];
   function reporterScores() {
     for (const l of registre) {
       const d = l.juste === null && direct.de(l);
@@ -499,11 +543,12 @@
     reporterScores();
     afficher();
     resultats(registre, bilanSaisons);
+    afficherRisques();
     billets();
     profil();
   }
 
-  const VUES = ['matchs', 'ticket', 'resultats', 'profil'];
+  const VUES = ['matchs', 'ticket', 'risque', 'resultats', 'profil'];
   function montrer(nom) {
     fermer();
     for (const section of VUES) $(section).hidden = section !== nom;
@@ -544,6 +589,10 @@
   async function charger() {
     try {
       const [pronostics, journal, fiabilite, argent] = await Promise.all([lire('pronostics'), lire('journal'), lire('fiabilite'), lire('argent').catch(() => null)]);
+      const suivi = await lire('marches').catch(() => null);
+      annonces = new Map((suivi?.matchs ?? []).map(l => [cle(l), l]));
+      marchesDirect = suivi?.marches ?? {};
+      risques = await lire('risque').catch(() => null);
       caisse = argent;
       donnees = pronostics;
       matchs = pronostics.matchs.map(m => {
@@ -562,6 +611,7 @@
       afficher();
       resultats(journal, fiabilite);
       billets(pronostics.tickets ?? [], fiabilite.tickets);
+      afficherRisques();
       profil();
     } catch (erreur) {
       console.error(erreur);

@@ -13,6 +13,8 @@ import numpy as np
 import cotes
 import donnees
 import espn
+import risque
+import suivi
 from cerveau import reponses
 from connaissance import etudier
 from predire import coter, figer, garder, tenir_journal, tickets
@@ -120,6 +122,44 @@ class Tests(unittest.TestCase):
             lues["2026-12-26", "A", "B"]["1"] = 1.5
             coter([fiche], fichier, lues, {})
             self.assertEqual(fiche["pronostic"]["cote"], 2.0)       # une cote notée ne change plus
+
+    def test_risque(self):
+        jour = date(2026, 12, 29)
+        def f(nom, dom, ext, trio, heure="20:00", buts=(2.6, 1.45)):
+            return {"date": jour.isoformat(), "div": "E0", "championnat": "Premier League", "domicile": nom, "exterieur": nom + "2", "pronostic": None,
+                    "coup_d_envoi": f"2026-12-29T{heure}:00+00:00", "forces": {"dom": dom, "ext": ext, "plus15": .75, "plus25": .5, "btts": .5},
+                    "cotes": {**dict(zip(("1", "N", "2"), trio)), "O2.5": buts[0], "U2.5": buts[1]}}
+        fiches = [f("A", .7, .1, (1.45, 4.5, 7)), f("B", .1, .65, (6, 4.2, 1.55)), f("D", .9, .05, (1.1, 9, 20)), f("E", .8, .1, (1.4, 5, 8), "08:00"),
+                  f("G", .7, .1, (1.44, 4.6, 7), buts=(1.5, 2.5)), f("H", .4, .3, (2.4, 3.3, 3), buts=(1.6, 2.3))]
+        with TemporaryDirectory() as dossier:
+            fichier = Path(dossier) / "risque.json"
+            tenir = lambda fiches, matchs: risque.tenir(fichier, fiches, matchs, jour, "2026-12-29T10:00:00+00:00", suivi.verdict)["tickets"]
+            tickets_ = {t["genre"]: t for t in tenir(fiches, [])}
+            vainqueurs = tickets_["vainqueurs"]
+            self.assertEqual([p["texte"] for p in vainqueurs["paris"]], ["G gagne", "A gagne"])     # D paie trop peu, E a commencé
+            self.assertEqual(len({p["domicile"] for t in tickets_.values() for p in t["paris"]}), 4)
+            self.assertTrue(all(t["cote"] >= 2 for t in tickets_.values()))
+            fiches[0]["cotes"]["1"] = 1.9
+            self.assertEqual({t["cote"] for t in tenir(fiches, [])}, {t["cote"] for t in tickets_.values()})      # figés
+            m = lambda n, b: match(jour, n, n + "2", b)
+            trouver = lambda ts: next(t for t in ts if t["genre"] == "vainqueurs")["juste"]
+            self.assertIsNone(trouver(tenir([], [m("A", (1, 0))])))
+            self.assertIs(trouver(tenir([], [m("A", (1, 0)), m("G", (1, 1))])), False)
+        a, b = risque.buts_attendus(.5, .25, .55)
+        self.assertGreater(a, b)
+        self.assertLess(risque.corriger(.8, "1", {"1": {"justes": 50, "prevu": 80}}), .8)
+        self.assertEqual(risque.corriger(.8, "2", {}), .8)
+
+    def test_suivi(self):
+        jour = date(2026, 12, 29)
+        fiche = lambda c: {"date": jour.isoformat(), "div": "F1", "domicile": "A", "exterieur": "B", "marches": [{"marche": "1X", "chance": c}, {"marche": "O1.5", "chance": .7}, {"marche": "2", "chance": .2}]}
+        with TemporaryDirectory() as dossier:
+            fichier = Path(dossier) / "marches.json"
+            suivi.tenir(fichier, [fiche(.8)], [], jour)
+            d = suivi.tenir(fichier, [fiche(.9)], [match(jour, "A", "B", (1, 0))], jour)
+            ligne, = d["matchs"]
+            self.assertEqual((ligne["chances"]["1X"], ligne["score"], ligne["justes"]), (.8, "1-0", {"1X": True, "O1.5": False, "2": False}))
+            self.assertEqual(d["marches"], {"1X": {"total": 1, "justes": 1, "prevu": .8}, "O1.5": {"total": 1, "justes": 0, "prevu": .7}})
 
     def test_telechargement(self):
         csv = b"Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG\nF1,03/01/2026,20:00,A,B,2,1\n"
