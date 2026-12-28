@@ -7,6 +7,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import cotes
 from donnees import saison_de
 
 ADRESSE = "https://site.api.espn.com/apis/site/v2/sports/soccer/{ligue}/scoreboard?dates={jour:%Y%m%d}"
@@ -37,6 +38,8 @@ def traduire(evenement: dict, div: str, clubs: dict) -> dict | None:
     instant = datetime.fromisoformat(evenement["date"].replace("Z", "+00:00")).astimezone(LONDRES)
     match = {"div": div, "jour": instant.date(), "heure": f"{instant:%H:%M}", "saison": saison_de(instant.date()), "dom": dom, "ext": ext,
              "buts": (int(camps["home"]["score"]), int(camps["away"]["score"])) if fini else None, "mi_temps": None}
+    if not fini and etat["state"] == "pre":
+        match["cotes"] = cotes.d_espn(evenement["competitions"][0])
     for nom, cle in STATS.items():
         valeurs = [next((float(s["displayValue"]) for s in camps[c].get("statistics", []) if s["name"] == cle), None) for c in ("home", "away")]
         match[nom] = tuple(valeurs) if fini and None not in valeurs and sum(valeurs) else None

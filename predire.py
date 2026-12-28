@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 
 import numpy as np
 
+import cotes
 import donnees
 import espn
 from cerveau import Cerveau, reponses
@@ -111,6 +112,37 @@ def figer(fiches, fichier):
             fiche["pronostic"] = {cle: ligne[cle] for cle in ("marche", "texte", "confiance", "niveau", "raisons", "risque")}
 
 
+def coter(fiches, fichier, lues, secours):
+    """Met la cote sur chaque pronostic. Dans le journal, elle est figée la première fois qu'elle est connue."""
+    chercher = lambda l: cotes.trouver(lues, l["date"], l["domicile"], l["exterieur"]) or secours.get((l["domicile"], l["exterieur"]))
+    journal = json.loads(fichier.read_text(encoding="utf-8"))
+    for ligne in journal:
+        if not ligne.get("cote"):
+            ligne["cote"] = cotes.du_pari(ligne["marche"], chercher(ligne) if ligne["juste"] is None else cotes.trouver(lues, ligne["date"], ligne["domicile"], ligne["exterieur"]))
+    fichier.write_text(json.dumps(journal, ensure_ascii=False, indent=1), encoding="utf-8")
+    figees = {(l["date"], l["domicile"], l["exterieur"]): l["cote"] for l in journal}
+    for fiche in fiches:
+        if not fiche.get("score"):
+            fiche["cotes"] = {i: c for i, c in (chercher(fiche) or {}).items() if i in ("1", "N", "2")} or None
+        if fiche["pronostic"]:
+            fiche["pronostic"]["cote"] = figees.get((fiche["date"], fiche["domicile"], fiche["exterieur"]))
+    return journal
+
+
+def argent(dossier, lues, journal):
+    """Le bilan en argent : en direct, et sur les matchs rejoués en test."""
+    fichier, rejoues = dossier / "fiabilite.json", []
+    if fichier.exists():
+        champs = ("date", "championnat", "div", "domicile", "exterieur", "score", "marche", "texte", "confiance", "juste")
+        lancement = min((l["publie_le"] for l in journal), default="9999")
+        rejoues = [dict(zip(champs, l)) for l in json.loads(fichier.read_text(encoding="utf-8"))["calendrier"]]
+        rejoues = [{**l, "cote": cotes.du_pari(l["marche"], cotes.trouver(lues, l["date"], l["domicile"], l["exterieur"]))} for l in rejoues if l["date"] < lancement]
+    valeur = [l for l in rejoues if l["cote"] and l["cote"] * l["confiance"] > 1]
+    return {"direct": cotes.bilan(journal), "test": cotes.bilan(rejoues), "test_bien_payes": cotes.bilan(valeur),
+            "depuis": rejoues[0]["date"] if rejoues else None,
+            "cotes": {f"{l['date']}|{l['domicile']}|{l['exterieur']}": l["cote"] for l in rejoues if l["cote"]}}
+
+
 def garder(fiches, anciennes, matchs, aujourd_hui):
     """Un match du jour reste affiché quand il est terminé, avec son score."""
     presents, joues = {(f["domicile"], f["exterieur"]) for f in fiches}, {(m["dom"], m["ext"], m["jour"].isoformat()): m for m in matchs[-3000:]}
@@ -155,7 +187,7 @@ def tenir_journal(fichier, fiches, matchs, aujourd_hui):
 def copie_locale(dossier):
     """Les mêmes données en script, pour ouvrir le site par double-clic."""
     contenu = {nom: json.loads((dossier / f"{nom}.json").read_text(encoding="utf-8"))
-               for nom in ("pronostics", "journal", "fiabilite", "heure") if (dossier / f"{nom}.json").exists()}
+               for nom in ("pronostics", "journal", "fiabilite", "heure", "argent") if (dossier / f"{nom}.json").exists()}
     (dossier / "local.js").write_text("window.DONNEES = " + json.dumps(contenu, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
 
 
@@ -185,6 +217,12 @@ def main():
     publie = options.sortie / "pronostics.json"
     ancien = {"tickets": [], "matchs": [], **(json.loads(publie.read_text(encoding="utf-8")) if publie.exists() else {})}
     garder(fiches, ancien["matchs"], matchs, aujourd_hui)
+    secours = {(m["dom"], m["ext"]): m["cotes"] for m in recents or [] if m.get("cotes")}
+    lues = cotes.charger(options.data)
+    journal = coter(fiches, options.sortie / "journal.json", lues, secours)
+    (options.sortie / "argent.json").write_text(json.dumps(argent(options.sortie, lues, journal), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    avec = [f for f in fiches if f["pronostic"]]
+    print(f"Cotes connues pour {sum(bool(f['pronostic']['cote']) for f in avec)} pronostics sur {len(avec)}.")
     (options.sortie / "heure.json").write_text(json.dumps({"instant": datetime.now(timezone.utc).isoformat(timespec="seconds")}), encoding="utf-8")
     (options.sortie / "pronostics.json").write_text(json.dumps(
         {"mis_a_jour": aujourd_hui.isoformat(), "dernier_match_connu": matchs[-1]["jour"].isoformat(),

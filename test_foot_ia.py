@@ -10,11 +10,12 @@ from unittest.mock import patch
 
 import numpy as np
 
+import cotes
 import donnees
 import espn
 from cerveau import reponses
 from connaissance import etudier
-from predire import figer, garder, tenir_journal, tickets
+from predire import coter, figer, garder, tenir_journal, tickets
 from strategie import choisir, composer_tickets, resultat
 
 
@@ -92,6 +93,33 @@ class Tests(unittest.TestCase):
             nouvelle = fiche(.9)
             figer([nouvelle], fichier)
             self.assertEqual(nouvelle["pronostic"]["confiance"], .8)   # l'application montre le pronostic publié en premier
+
+    def test_cotes(self):
+        self.assertEqual((cotes.americaine("+120"), cotes.americaine(-150), cotes.americaine("EVEN"), cotes.americaine(None)), (2.2, 1.67, None, None))
+        lues = {"1": 2.0, "N": 3.0, "2": 4.0, "O2.5": 1.9, "U2.5": 1.9}
+        self.assertEqual([cotes.du_pari(m, lues) for m in ("1", "2", "1X", "X2", "U2.5", "BTTS")], [2.0, 4.0, 1.2, 1.71, 1.9, None])
+        self.assertIsNone(cotes.du_pari("1X", None))
+        self.assertIsNone(cotes.d_espn({"odds": [None]}))
+        self.assertIsNone(cotes.d_espn({}))
+        self.assertEqual(cotes.d_espn({"odds": [{"homeTeamOdds": {"moneyLine": -110}, "awayTeamOdds": {"moneyLine": 280}, "drawOdds": {"moneyLine": 260}}]}), {"1": 1.91, "N": 3.6, "2": 3.8})
+        self.assertEqual(cotes.d_espn({"odds": [{"moneyline": {"home": {"close": {"odds": "-110"}}, "away": {"close": {"odds": "+280"}}, "draw": {"open": {"odds": "+260"}}}}]})["N"], 3.6)
+        self.assertEqual(cotes.bilan([{"cote": 1.5, "juste": True}, {"cote": 1.5, "juste": False}, {"cote": None, "juste": True}, {"cote": 2, "juste": None}]),
+                         {"paris": 2, "justes": 1, "gain": -.5, "cote": 1.5})
+        with TemporaryDirectory() as dossier:
+            dossier = Path(dossier)
+            (dossier / "2627").mkdir()
+            tete = "Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,B365H,B365D,B365A,AvgH,AvgD,AvgA\n"
+            (dossier / "2627" / "F1.csv").write_text(tete + "F1,26/12/2026,20:00,A,B,1,0,1.9,3,4,2,3,4\nF1,27/12/2026,20:00,C,D,1,0,1.9,3,4,,,\n")
+            lues = cotes.charger(dossier)
+            self.assertEqual((lues["2026-12-26", "A", "B"]["1"], lues["2026-12-27", "C", "D"]["1"]), (2.0, 1.9))
+            ligne = {"date": "2026-12-26", "domicile": "A", "exterieur": "B", "marche": "1", "juste": None}
+            fichier, fiche = dossier / "journal.json", {**ligne, "pronostic": {"marche": "1"}}
+            fichier.write_text(json.dumps([ligne]))
+            coter([fiche], fichier, lues, {})
+            self.assertEqual((fiche["pronostic"]["cote"], fiche["cotes"]["N"]), (2.0, 3.0))
+            lues["2026-12-26", "A", "B"]["1"] = 1.5
+            coter([fiche], fichier, lues, {})
+            self.assertEqual(fiche["pronostic"]["cote"], 2.0)       # une cote notée ne change plus
 
     def test_telechargement(self):
         csv = b"Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG\nF1,03/01/2026,20:00,A,B,2,1\n"

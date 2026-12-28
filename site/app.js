@@ -9,6 +9,10 @@
   const cleJour = new Intl.DateTimeFormat('en-CA', {...PARIS, year: 'numeric', month: '2-digit', day: '2-digit'});
   const pct = new Intl.NumberFormat('fr-FR', {style: 'percent', maximumFractionDigits: 0});
   const nombre = new Intl.NumberFormat('fr-FR', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+  const deux = new Intl.NumberFormat('fr-FR', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+  const euros = new Intl.NumberFormat('fr-FR', {style: 'currency', currency: 'EUR', signDisplay: 'exceptZero'});
+  const MISE = 10;                                        // tous les bilans en argent supposent la même mise partout
+  const gainDe = l => l.cote && l.juste !== null ? MISE * (l.juste ? l.cote - 1 : -1) : null;
   const enDate = texte => new Date(`${texte}T00:00:00Z`);
   const majuscule = texte => texte[0].toUpperCase() + texte.slice(1);
   const grandEcran = matchMedia('(min-width: 900px)');
@@ -143,13 +147,25 @@
     if (d?.etat === 'direct') return el(balise, {class: 'heure en-direct'}, d.minute);
     return el(balise, {class: 'heure'}, d?.etat === 'fini' ? 'Fini' : d?.etat === 'reporte' ? 'Reporté' : match.instant ? heure.format(match.instant) : '–');
   }
+  const bienPaye = p => p.cote * p.confiance > 1;
+  // la cote dit combien de fois il faut avoir raison ; l'IA dit combien de fois elle pense avoir raison
+  function blocCote(match) {
+    const p = match.pronostic, c = match.cotes;
+    if (!p?.cote) return el('div', {class: 'carte texte'}, el('h3', {}, 'La cote'), el('p', {}, 'Pas encore connue. Elle arrive en général le mardi ou le vendredi avant le match.'));
+    const faut = 1 / p.cote, bon = bienPaye(p), chiffre = (v, t) => el('div', {}, el('b', {}, v), el('span', {}, t));
+    return el('div', {class: 'carte texte'}, el('div', {class: 'verdict'}, el('h3', {}, 'La cote'), el('b', {class: bon ? 'score fort' : 'score'}, bon ? 'Prix correct' : 'Mal payé')),
+      el('div', {class: 'trois'}, chiffre(deux.format(p.cote), 'Cote moyenne'), chiffre(pct.format(faut), 'Il faut avoir raison'), chiffre(pct.format(p.confiance), 'L’IA y croit')),
+      el('p', {}, bon ? `Bon prix à partir de ${deux.format(Math.ceil(100 / p.confiance) / 100)}. Ici tu es au-dessus, mais ce n’est pas une garantie de gain.` : `Même si l’IA estime bien ses chances, tu perds à la longue à ce prix. Il faudrait au moins ${deux.format(Math.ceil(100 / p.confiance) / 100)}.`),
+      ['1X', 'X2'].includes(p.marche) ? el('p', {}, 'Cote calculée en partageant la mise entre la victoire et le nul.') : null,
+      c ? el('p', {class: 'issues'}, ...[['1', match.domicile], ['N', 'Nul'], ['2', match.exterieur]].map(([i, nom]) => el('span', {}, nom, el('b', {}, deux.format(c[i]))))) : null);
+  }
   function rangee(match) {
     const p = match.pronostic, choisie = CHOISIE[p?.marche], d = scoreDe(match);
     const bouton = el('button', {type: 'button', class: 'match', 'data-cle': cle(match), clic: evenement => ouvrir(match, evenement.currentTarget)},
       moment(match),
       el('span', {class: 'equipes'}, ...[['dom', match.domicile], ['ext', match.exterieur]].map(([cote, nom], i) =>
         el('span', {class: choisie === cote ? 'equipe choisie' : 'equipe'}, blason(nom), el('span', {}, nom), d?.buts && d.etat !== 'reporte' ? el('b', {class: 'but'}, String(d.buts[i])) : null))),
-      p && el('span', {class: 'avis'}, d?.etat === 'fini' ? el('b', {class: direct.verdict(p.marche, d.buts) ? 'score fort' : 'score rate'}, direct.verdict(p.marche, d.buts) ? 'Juste' : 'Raté') : note(p), el('span', {}, VERBE[p.marche] ?? p.texte)));
+      p && el('span', {class: 'avis'}, d?.etat === 'fini' ? el('b', {class: direct.verdict(p.marche, d.buts) ? 'score fort' : 'score rate'}, direct.verdict(p.marche, d.buts) ? 'Juste' : 'Raté') : note(p), el('span', {}, VERBE[p.marche] ?? p.texte), p.cote ? el('span', {class: bienPaye(p) ? 'cote bonne' : 'cote'}, deux.format(p.cote)) : null));
     return el('div', {class: 'ligne'}, bouton, p && boutonSuivre(match, false));
   }
   const pays = div => el('i', {class: `pays ${div.replace(/\d/, '')}`, 'aria-hidden': 'true'});
@@ -210,7 +226,7 @@
       return el('tr', {}, case_(a, b), el('th', {scope: 'row'}, texte), case_(b, a));
     };
     const marches = match.marches.filter(m => m.texte !== p?.texte).map(m => el('div', {class: 'taux'}, el('span', {}, m.texte), el('b', {}, pct.format(m.chance))));
-    $('detail').replaceChildren(
+    $('detail').replaceChildren(...[
       verre(el('button', {type: 'button', class: 'fermer', 'aria-label': 'Fermer', clic: fermer}, dessin('M7 7l10 10M17 7L7 17'))),
       el('div', {class: 'barre'}, pays(match.div), match.championnat),
       el('div', {class: 'affiche'}, el('span', {}, blason(match.domicile), match.domicile), el('div', {class: 'tableau'}, scoreDe(match)?.buts && scoreDe(match).etat !== 'reporte' ? el('b', {}, scoreDe(match).buts.join(' – ')) : null, moment(match, scoreDe(match) ? 'span' : 'b')),
@@ -218,11 +234,12 @@
       p ? el('div', {class: 'carte texte'}, el('div', {class: 'verdict'}, el('h2', {}, p.texte), note(p)), ...p.raisons.map(r => el('p', {}, r)),
           el('h3', {}, 'Le risque'), el('p', {}, p.risque), boutonSuivre(match, true))
         : el('div', {class: 'carte texte'}, el('h2', {}, 'Pas de pronostic'), el('p', {}, 'Ce match n’est pas assez clair.')),
+      p ? blocCote(match) : null,
       el('div', {class: 'carte'}, el('h3', {}, 'Face à face'),
         el('table', {}, el('tbody', {}, el('tr', {}, el('td', {}, forme(domicile.forme)), el('th', {scope: 'row'}, 'Forme'), el('td', {}, forme(exterieur.forme))),
           duel('Points par match', 'points_match'), duel('Buts marqués', 'marques'), duel('Buts encaissés', 'encaisses', true), duel('Tirs cadrés', 'tirs_cadres')))),
       ...(marches.length ? [el('div', {class: 'carte'}, el('h3', {}, 'Autres possibilités'), ...marches.slice(0, 4),
-        el('details', {}, el('summary', {}, 'Voir tout'), ...marches.slice(4)))] : []));
+        el('details', {}, el('summary', {}, 'Voir tout'), ...marches.slice(4)))] : [])].filter(Boolean));
     if (!meme) $('detail').scrollTop = 0;
   }
   function ouvrir(match, bouton) {
@@ -254,7 +271,7 @@
       el('span', {class: 'equipes'}, ...[['dom', l.domicile], ['ext', l.exterieur]].map(([cote, nom], i) =>
         el('span', {class: choisie === cote ? 'equipe choisie' : 'equipe'}, blason(nom), el('span', {}, nom), el('b', {class: 'but'}, buts[i])))),
       el('span', {class: 'avis'}, el('b', {class: l.juste === null ? 'score' : l.juste ? 'score fort' : 'score rate'}, l.juste === null ? vif?.etat === 'direct' ? vif.minute : vif?.etat === 'reporte' ? 'Reporté' : 'À venir' : l.juste ? 'Juste' : 'Raté'),
-        el('span', {}, VERBE[l.marche] ?? l.texte)));
+        el('span', {}, VERBE[l.marche] ?? l.texte), l.cote ? el('span', {class: l.juste === null ? 'cote' : l.juste ? 'cote bonne' : 'cote perdue'}, l.juste === null ? deux.format(l.cote) : euros.format(gainDe(l))) : null));
   }
   function changerMois(pas) {
     const mois = [...cal.jours.keys()].map(c => c.slice(0, 7)).sort(), [a, m] = cal.mois.split('-').map(Number);
@@ -289,7 +306,8 @@
       el('div', {class: 'carte'},
         el('div', {class: 'jour'}, fleche('avant', -1, cal.mois <= premier), el('p', {'aria-live': 'polite'}, majuscule(moisLong.format(enDate(`${cal.mois}-01`)))), fleche('apres', 1, cal.mois >= dernier)),
         el('div', {class: 'mois'}, ...['L', 'M', 'M', 'J', 'V', 'S', 'D'].map(j => el('span', {class: 'initiale', 'aria-hidden': 'true'}, j)), ...Array.from({length: vide}, () => el('span')), ...cases),
-        total ? el('p', {class: 'total'}, el('span', {}, `${justes} justes sur ${total}`), el('b', {}, pct.format(justes / total))) : null),
+        total ? el('p', {class: 'total'}, el('span', {}, `${justes} justes sur ${total}`), el('b', {}, pct.format(justes / total))) : null,
+        ...(argentDu => argentDu.length ? [el('p', {class: 'total'}, el('span', {}, `${MISE} € sur chacun des ${argentDu.length} avec cote`), el('b', {class: argentDu.reduce((a, g) => a + g, 0) >= 0 ? 'gagne' : 'perd'}, euros.format(argentDu.reduce((a, g) => a + g, 0))))] : [])(cles.filter(c => c.startsWith(cal.mois)).flatMap(c => cal.jours.get(c)).map(gainDe).filter(g => g !== null))),
       ...(duJour.length ? [el('h2', {class: 'titre-jour'}, majuscule(jourLong.format(enDate(cal.jour))), el('small', {}, cal.jour < cal.lancement ? 'Matchs rejoués en test' : 'En direct')), ...parLigue(duJour, rangeeReglee)] : []));
   }
   // en changeant de mois, on ouvre le dernier jour déjà joué
@@ -298,13 +316,21 @@
     cal.jour = duMois.filter(c => cal.jours.get(c).some(l => l.juste !== null)).at(-1) ?? duMois[0] ?? null;
     calendrier();
   }
+  let caisse = null;
+  // la même mise sur chaque pronostic : avoir raison ne suffit pas, il faut être assez payé
+  function carteArgent() {
+    if (!caisse?.test && !caisse?.direct) return null;
+    const pour100 = b => 100 * b.gain / b.paris, ton = b => b.gain >= 0 ? 'gagne' : 'perd';
+    const ligne = (nom, b) => b ? el('div', {class: 'taux'}, el('span', {}, nom, el('small', {}, `${b.justes} justes sur ${b.paris}, cote moyenne ${deux.format(b.cote)}`)), el('b', {class: ton(b)}, euros.format(pour100(b)))) : null;
+    return el('div', {class: 'carte'}, el('h2', {class: 'ligue'}, 'Gain pour 100 € misés'), ...[ligne('En direct', caisse.direct), ligne('En test, tout jouer', caisse.test), ligne('En test, seulement au bon prix', caisse.test_bien_payes)].filter(Boolean));
+  }
   function resultats(journal, fiabilite) {
     const entier = new Intl.NumberFormat('fr-FR');
     const somme = champ => fiabilite.saisons.reduce((total, g) => total + g[champ], 0);
     const annonce = {'sûr': 'Quand l’IA annonce 80 % ou plus', solide: 'Quand elle annonce 70 à 80 %'};
     const champs = ['date', 'championnat', 'div', 'domicile', 'exterieur', 'score', 'marche', 'texte', 'confiance', 'juste'];
     cal.lancement = journal.map(l => l.publie_le).sort()[0] ?? '9999';
-    const rejoues = fiabilite.calendrier.map(l => Object.fromEntries(champs.map((c, i) => [c, l[i]]))).filter(l => l.date < cal.lancement);
+    const rejoues = fiabilite.calendrier.map(l => Object.fromEntries(champs.map((c, i) => [c, l[i]]))).filter(l => l.date < cal.lancement).map(l => ({...l, cote: caisse?.cotes[cle(l)] ?? null}));
     cal.jours = new Map();
     for (const l of [...rejoues, ...journal]) cal.jours.set(l.date, [...(cal.jours.get(l.date) ?? []), l]);
     if (cal.jours.size && !cal.mois) {
@@ -312,7 +338,7 @@
       choisirJour();
     } else if (cal.jours.size) calendrier();
     const pli = (titre, contenu) => el('details', {class: 'carte'}, el('summary', {}, titre), ...contenu);
-    $('bilan').replaceChildren(
+    $('bilan').replaceChildren(...[carteArgent()].filter(Boolean),
       el('div', {class: 'carte'}, el('h2', {class: 'ligue'}, 'Toutes les saisons testées, depuis 2017'), el('div', {class: 'bloc'}, el('p', {class: 'grand'}, pct.format(somme('justes') / somme('total'))),
         el('p', {}, `${entier.format(somme('justes'))} justes sur ${entier.format(somme('total'))}`)), ...fiabilite.niveaux.map(g => taux({...g, nom: annonce[g.nom]}))),
       pli('Par type de pronostic', fiabilite.types.map(taux)),
@@ -358,15 +384,18 @@
     const complet = () => complets[billetVu].paris.every(suivi);
     const etat = () => { suivre.setAttribute('aria-pressed', String(complet())); suivre.disabled = complets[billetVu].paris.some(commence); suivre.lastChild.textContent = complet() ? 'Paris suivis' : suivre.disabled ? 'Matchs commencés' : `Suivre ces ${complets[billetVu].paris.length} paris`; };
     suivre.addEventListener('click', () => { const cible = !complet(); for (const m of complets[billetVu].paris) if (Boolean(suivi(m)) !== cible) basculer(m); etat(); });
+    const coteTicket = el('p', {class: 'cote-ticket'});
     const montrerBillet = i => {
       billetVu = i;
+      const c = complets[i].paris.map(m => m.pronostic.cote), totale = c.every(Boolean) ? c.reduce((a, x) => a * x, 1) : null;
+      coteTicket.textContent = totale ? `Cote totale ${deux.format(totale)}. Il faudrait au moins ${deux.format(Math.ceil(100 / complets[i].confiance) / 100)}.` : 'Cote pas encore connue.';
       fiches.forEach((f, k) => { f.classList.toggle('net', k === i); f.setAttribute('aria-hidden', String(k !== i)); points[k].setAttribute('aria-current', String(k === i)); });
       etat();
     };
     $('tickets').replaceChildren(scene, el('div', {class: 'points', hidden: complets.length < 2}, ...points),
       el('div', {class: 'sous-billet'}, suivre,
         bilan?.total ? el('p', {}, `En test depuis 2017 : ${entier.format(bilan.justes)} tickets gagnants sur ${entier.format(bilan.total)}, soit ${pct.format(bilan.justes / bilan.total)}.`) : null,
-        el('p', {}, 'Un seul match raté et le ticket est perdu.')));
+        coteTicket, el('p', {}, 'Un seul match raté et le ticket est perdu.')));
     montrerBillet(Math.min(billetVu, complets.length - 1));
     const manege = orbite(scene, fiches, {depart: billetVu, retourne, surChange: i => { montrerBillet(i); window.vibrer?.(); }, surRetour: oui => { retourne = oui; }});
   }
@@ -514,7 +543,8 @@
   }
   async function charger() {
     try {
-      const [pronostics, journal, fiabilite] = await Promise.all([lire('pronostics'), lire('journal'), lire('fiabilite')]);
+      const [pronostics, journal, fiabilite, argent] = await Promise.all([lire('pronostics'), lire('journal'), lire('fiabilite'), lire('argent').catch(() => null)]);
+      caisse = argent;
       donnees = pronostics;
       matchs = pronostics.matchs.map(m => {
         const instant = m.coup_d_envoi ? new Date(m.coup_d_envoi) : null;
