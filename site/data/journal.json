@@ -195,7 +195,7 @@
   "publie_le": "2026-12-23",
   "score": "1-1",
   "juste": true,
-  "cote": null
+  "cote": 1.06
  },
  {
   "date": "2026-12-26",
@@ -215,7 +215,7 @@
   "publie_le": "2026-12-23",
   "score": "2-2",
   "juste": true,
-  "cote": null
+  "cote": 1.08
  },
  {
   "date": "2026-12-26",
@@ -235,7 +235,7 @@
   "publie_le": "2026-12-23",
   "score": "0-3",
   "juste": true,
-  "cote": null
+  "cote": 1.1
  },
  {
   "date": "2026-12-26",
@@ -255,7 +255,7 @@
   "publie_le": "2026-12-23",
   "score": "5-0",
   "juste": true,
-  "cote": null
+  "cote": 1.03
  },
  {
   "date": "2026-12-26",
@@ -275,7 +275,7 @@
   "publie_le": "2026-12-23",
   "score": "4-1",
   "juste": true,
-  "cote": null
+  "cote": 1.04
  },
  {
   "date": "2026-12-26",
@@ -295,7 +295,7 @@
   "publie_le": "2026-12-23",
   "score": "1-1",
   "juste": false,
-  "cote": null
+  "cote": 1.19
  },
  {
   "date": "2026-12-27",
@@ -315,7 +315,7 @@
   "publie_le": "2026-12-23",
   "score": "4-0",
   "juste": true,
-  "cote": null
+  "cote": 1.24
  },
  {
   "date": "2026-12-26",
@@ -355,7 +355,7 @@
   "publie_le": "2026-12-23",
   "score": "3-0",
   "juste": true,
-  "cote": null
+  "cote": 1.16
  },
  {
   "date": "2026-12-26",
@@ -375,7 +375,7 @@
   "publie_le": "2026-12-23",
   "score": "1-4",
   "juste": true,
-  "cote": null
+  "cote": 1.29
  },
  {
   "date": "2026-12-26",
@@ -415,7 +415,7 @@
   "publie_le": "2026-12-23",
   "score": "1-0",
   "juste": true,
-  "cote": null
+  "cote": 1.56
  },
  {
   "date": "2026-12-27",
@@ -435,7 +435,7 @@
   "publie_le": "2026-12-23",
   "score": "0-1",
   "juste": false,
-  "cote": null
+  "cote": 1.07
  },
  {
   "date": "2026-12-26",
@@ -455,7 +455,7 @@
   "publie_le": "2026-12-23",
   "score": "0-2",
   "juste": false,
-  "cote": null
+  "cote": 1.24
  },
  {
   "date": "2026-12-28",
@@ -475,7 +475,7 @@
   "publie_le": "2026-12-24",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.09
  },
  {
   "date": "2026-12-28",
@@ -495,7 +495,7 @@
   "publie_le": "2026-12-24",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.14
  },
  {
   "date": "2026-12-29",
@@ -515,7 +515,7 @@
   "publie_le": "2026-12-25",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.08
  },
  {
   "date": "2026-12-29",
@@ -535,7 +535,7 @@
   "publie_le": "2026-12-25",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.1
  },
  {
   "date": "2026-12-29",
@@ -555,7 +555,7 @@
   "publie_le": "2026-12-25",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.14
  },
  {
   "date": "2026-12-29",
@@ -575,7 +575,7 @@
   "publie_le": "2026-12-25",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.13
  },
  {
   "date": "2026-12-29",
@@ -615,7 +615,7 @@
   "publie_le": "2026-12-25",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.18
  },
  {
   "date": "2026-12-29",
@@ -634,7 +634,7 @@
   "publie_le": "2026-12-25",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.12
  },
  {
   "date": "2026-12-29",
@@ -654,7 +654,7 @@
   "publie_le": "2026-12-25",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.15
  },
  {
   "date": "2026-12-29",
@@ -694,7 +694,7 @@
   "publie_le": "2026-12-25",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.36
  },
  {
   "date": "2026-12-30",
@@ -714,7 +714,7 @@
   "publie_le": "2026-12-26",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.14
  },
  {
   "date": "2026-12-30",
@@ -734,7 +734,7 @@
   "publie_le": "2026-12-26",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.11
  },
  {
   "date": "2026-12-30",
@@ -754,7 +754,7 @@
   "publie_le": "2026-12-26",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.17
  },
  {
   "date": "2026-12-30",
@@ -834,7 +834,7 @@
   "publie_le": "2026-12-26",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.19
  },
  {
   "date": "2026-12-29",
@@ -892,6 +892,145 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-27",
+  "score": null,
+  "juste": null,
+  "cote": 1.27
+ },
+ {
+  "date": "2027-01-01",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "West Brom",
+  "exterieur": "Stoke",
+  "marche": "1X",
+  "texte": "West Brom ne perd pas",
+  "confiance": 0.833,
+  "niveau": "sûr",
+  "raisons": [
+   "West Brom a un niveau supérieur sur la durée"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-28",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-01",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "Swansea",
+  "exterieur": "Charlton",
+  "marche": "1X",
+  "texte": "Swansea ne perd pas",
+  "confiance": 0.812,
+  "niveau": "sûr",
+  "raisons": [
+   "Swansea a un niveau supérieur sur la durée",
+   "Charlton encaisse 1,7 but par match à l’extérieur"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-28",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-01",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Leeds",
+  "exterieur": "Everton",
+  "marche": "1X",
+  "texte": "Leeds ne perd pas",
+  "confiance": 0.804,
+  "niveau": "sûr",
+  "raisons": [
+   "Leeds a un niveau supérieur sur la durée",
+   "Everton ne prend que 0,2 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-28",
+  "score": null,
+  "juste": null,
+  "cote": 1.21
+ },
+ {
+  "date": "2027-01-01",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "Norwich",
+  "exterieur": "Lincoln",
+  "marche": "1X",
+  "texte": "Norwich ne perd pas",
+  "confiance": 0.803,
+  "niveau": "sûr",
+  "raisons": [
+   "Norwich a un niveau supérieur sur la durée",
+   "Norwich marque 1,6 but par match à domicile"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-28",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-01",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Sheffield Weds",
+  "exterieur": "Huddersfield",
+  "marche": "X2",
+  "texte": "Huddersfield ne perd pas",
+  "confiance": 0.76,
+  "niveau": "solide",
+  "raisons": [
+   "Huddersfield a un niveau nettement supérieur sur la durée",
+   "Huddersfield prend 2,6 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-28",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-01",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "Middlesbrough",
+  "exterieur": "Preston",
+  "marche": "1",
+  "texte": "Middlesbrough gagne",
+  "confiance": 0.745,
+  "niveau": "solide",
+  "raisons": [
+   "Middlesbrough a un niveau nettement supérieur sur la durée",
+   "Middlesbrough prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-28",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-01",
+  "championnat": "Championship",
+  "div": "E1",
+  "domicile": "Bristol City",
+  "exterieur": "West Ham",
+  "marche": "X2",
+  "texte": "West Ham ne perd pas",
+  "confiance": 0.732,
+  "niveau": "solide",
+  "raisons": [
+   "West Ham a un niveau nettement supérieur sur la durée",
+   "Bristol City ne prend que 0,2 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-28",
   "score": null,
   "juste": null,
   "cote": null

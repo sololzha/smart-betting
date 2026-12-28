@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27",
+ "mis_a_jour": "2026-12-28",
  "dernier_match_connu": "2026-12-27",
  "bilan": {
   "regles": 23,
@@ -17,20 +17,6 @@
     {
      "domicile": "Middlesbrough",
      "exterieur": "Bolton"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "confiance": 0.729,
-   "matchs": [
-    {
-     "domicile": "Crystal Palace",
-     "exterieur": "Arsenal"
-    },
-    {
-     "domicile": "Mantova",
-     "exterieur": "Padova"
     }
    ]
   },
@@ -59,6 +45,20 @@
     {
      "domicile": "Reading",
      "exterieur": "Peterboro"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "confiance": 0.676,
+   "matchs": [
+    {
+     "domicile": "West Brom",
+     "exterieur": "Stoke"
+    },
+    {
+     "domicile": "Swansea",
+     "exterieur": "Charlton"
     }
    ]
   },
@@ -123,7 +123,7 @@
      "West Brom prend 2,0 points par match sur les 5 derniers"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.08
    },
    "marches": [
     {
@@ -179,7 +179,11 @@
      "chance": 0.1
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.38,
+    "N": 4.9,
+    "2": 8.5
+   }
   },
   {
    "championnat": "Scottish Premiership",
@@ -226,7 +230,7 @@
      "Rangers prend 3,0 points par match sur les 5 derniers"
     ],
     "risque": "Un match nul suffit à faire échouer ce pronostic",
-    "cote": null
+    "cote": 1.14
    },
    "marches": [
     {
@@ -282,7 +286,11 @@
      "chance": 0.045
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.14,
+    "N": 8.5,
+    "2": 13.0
+   }
   },
   {
    "championnat": "Scottish Premiership",
@@ -329,7 +337,7 @@
      "Hearts prend 2,4 points par match sur les 5 derniers"
     ],
     "risque": "Hearts encaisse 1,6 but par match à l’extérieur",
-    "cote": null
+    "cote": 1.17
    },
    "marches": [
     {
@@ -385,7 +393,11 @@
      "chance": 0.149
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 4.8,
+    "N": 4.4,
+    "2": 1.59
+   }
   },
   {
    "championnat": "League One",
@@ -432,7 +444,7 @@
      "Peterboro ne prend que 0,6 point par match sur les 5 derniers"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.13
    },
    "marches": [
     {
@@ -488,7 +500,11 @@
      "chance": 0.15
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.5,
+    "N": 4.6,
+    "2": 5.5
+   }
   },
   {
    "championnat": "Scottish Premiership",
@@ -535,7 +551,7 @@
      "Celtic prend 2,4 points par match sur les 5 derniers"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.11
    },
    "marches": [
     {
@@ -591,6 +607,112 @@
      "chance": 0.152
     }
    ],
+   "cotes": {
+    "1": 6.0,
+    "N": 4.9,
+    "2": 1.43
+   }
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "West Brom",
+   "exterieur": "Stoke",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "N",
+      "D",
+      "V",
+      "N"
+     ],
+     "marques": 1.5,
+     "encaisses": 0.8,
+     "tirs_cadres": 4.6,
+     "points_match": 1.9
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "N",
+      "D"
+     ],
+     "marques": 1.1,
+     "encaisses": 1.6,
+     "tirs_cadres": 4.4,
+     "points_match": 1.8
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "West Brom ne perd pas",
+    "confiance": 0.833,
+    "niveau": "sûr",
+    "raisons": [
+     "West Brom a un niveau supérieur sur la durée"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
+   },
+   "marches": [
+    {
+     "texte": "West Brom marque",
+     "chance": 0.84
+    },
+    {
+     "texte": "West Brom ne perd pas",
+     "chance": 0.841
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.757
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.748
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.702
+    },
+    {
+     "texte": "Stoke marque",
+     "chance": 0.585
+    },
+    {
+     "texte": "West Brom gagne",
+     "chance": 0.571
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.513
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.505
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.495
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.487
+    },
+    {
+     "texte": "Stoke ne perd pas",
+     "chance": 0.429
+    },
+    {
+     "texte": "Stoke gagne",
+     "chance": 0.159
+    }
+   ],
    "cotes": null
   },
   {
@@ -638,7 +760,7 @@
      "Middlesbrough prend 2,0 points par match sur les 5 derniers"
     ],
     "risque": "Bolton est en forme : 2,4 points par match sur les 5 derniers",
-    "cote": null
+    "cote": 1.1
    },
    "marches": [
     {
@@ -694,7 +816,11 @@
      "chance": 0.158
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.38,
+    "N": 5.5,
+    "2": 7.0
+   }
   },
   {
    "championnat": "Championship",
@@ -741,7 +867,7 @@
      "Charlton encaisse 1,7 but par match à l’extérieur"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.14
    },
    "marches": [
     {
@@ -797,7 +923,11 @@
      "chance": 0.15
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.51,
+    "N": 4.6,
+    "2": 6.0
+   }
   },
   {
    "championnat": "Premier League",
@@ -901,9 +1031,9 @@
     }
    ],
    "cotes": {
-    "1": 1.65,
-    "N": 3.96,
-    "2": 5.13
+    "1": 1.59,
+    "N": 4.4,
+    "2": 5.25
    }
   },
   {
@@ -1008,9 +1138,9 @@
     }
    ],
    "cotes": {
-    "1": 5.34,
-    "N": 4.06,
-    "2": 1.61
+    "1": 6.5,
+    "N": 4.5,
+    "2": 1.49
    }
   },
   {
@@ -1058,7 +1188,7 @@
      "Porto prend 2,6 points par match sur les 5 derniers"
     ],
     "risque": "Nacional est en forme : 2,0 points par match sur les 5 derniers",
-    "cote": null
+    "cote": 1.09
    },
    "marches": [
     {
@@ -1114,7 +1244,11 @@
      "chance": 0.042
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.09,
+    "N": 9.53,
+    "2": 20.22
+   }
   },
   {
    "championnat": "Premier League",
@@ -1218,10 +1352,323 @@
     }
    ],
    "cotes": {
-    "1": 4.75,
-    "N": 4.13,
-    "2": 1.66
+    "1": 4.8,
+    "N": 4.2,
+    "2": 1.67
    }
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Swansea",
+   "exterieur": "Charlton",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "D",
+      "N",
+      "N",
+      "N"
+     ],
+     "marques": 1.6,
+     "encaisses": 1.0,
+     "tirs_cadres": 4.6,
+     "points_match": 1.6
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "D",
+      "N",
+      "N",
+      "V"
+     ],
+     "marques": 0.8,
+     "encaisses": 1.7,
+     "tirs_cadres": 3.8,
+     "points_match": 1.2
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Swansea ne perd pas",
+    "confiance": 0.812,
+    "niveau": "sûr",
+    "raisons": [
+     "Swansea a un niveau supérieur sur la durée",
+     "Charlton encaisse 1,7 but par match à l’extérieur"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
+   },
+   "marches": [
+    {
+     "texte": "Swansea marque",
+     "chance": 0.864
+    },
+    {
+     "texte": "Swansea ne perd pas",
+     "chance": 0.837
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.775
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.712
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.693
+    },
+    {
+     "texte": "Charlton marque",
+     "chance": 0.603
+    },
+    {
+     "texte": "Swansea gagne",
+     "chance": 0.606
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.545
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.544
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.455
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.456
+    },
+    {
+     "texte": "Charlton ne perd pas",
+     "chance": 0.394
+    },
+    {
+     "texte": "Charlton gagne",
+     "chance": 0.163
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "Premier League",
+   "div": "E0",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T20:00:00+00:00",
+   "domicile": "Leeds",
+   "exterieur": "Everton",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "V",
+      "D"
+     ],
+     "marques": 1.9,
+     "encaisses": 0.7,
+     "tirs_cadres": 4.0,
+     "points_match": 1.6
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "D",
+      "D"
+     ],
+     "marques": 0.9,
+     "encaisses": 1.5,
+     "tirs_cadres": 4.1,
+     "points_match": 1.1
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Leeds ne perd pas",
+    "confiance": 0.804,
+    "niveau": "sûr",
+    "raisons": [
+     "Leeds a un niveau supérieur sur la durée",
+     "Everton ne prend que 0,2 point par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.21
+   },
+   "marches": [
+    {
+     "texte": "Leeds marque",
+     "chance": 0.845
+    },
+    {
+     "texte": "Leeds ne perd pas",
+     "chance": 0.819
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.772
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.72
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.708
+    },
+    {
+     "texte": "Everton marque",
+     "chance": 0.643
+    },
+    {
+     "texte": "Leeds gagne",
+     "chance": 0.557
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.541
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.521
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.479
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.459
+    },
+    {
+     "texte": "Everton ne perd pas",
+     "chance": 0.443
+    },
+    {
+     "texte": "Everton gagne",
+     "chance": 0.181
+    }
+   ],
+   "cotes": {
+    "1": 1.87,
+    "N": 3.45,
+    "2": 4.2
+   }
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Norwich",
+   "exterieur": "Lincoln",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "N",
+      "N",
+      "V",
+      "N"
+     ],
+     "marques": 1.6,
+     "encaisses": 1.3,
+     "tirs_cadres": 4.4,
+     "points_match": 1.4
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "V",
+      "N",
+      "N",
+      "N"
+     ],
+     "marques": 1.2,
+     "encaisses": 1.4,
+     "tirs_cadres": 3.4,
+     "points_match": 1.0
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Norwich ne perd pas",
+    "confiance": 0.803,
+    "niveau": "sûr",
+    "raisons": [
+     "Norwich a un niveau supérieur sur la durée",
+     "Norwich marque 1,6 but par match à domicile"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
+   },
+   "marches": [
+    {
+     "texte": "Norwich marque",
+     "chance": 0.843
+    },
+    {
+     "texte": "Norwich ne perd pas",
+     "chance": 0.806
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.79
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.728
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.687
+    },
+    {
+     "texte": "Lincoln marque",
+     "chance": 0.644
+    },
+    {
+     "texte": "Norwich gagne",
+     "chance": 0.552
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.542
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.54
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.458
+    },
+    {
+     "texte": "Lincoln ne perd pas",
+     "chance": 0.448
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.46
+    },
+    {
+     "texte": "Lincoln gagne",
+     "chance": 0.194
+    }
+   ],
+   "cotes": null
   },
   {
    "championnat": "League One",
@@ -1268,7 +1715,7 @@
      "AFC Wimbledon ne prend que 0,8 point par match sur les 5 derniers"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.15
    },
    "marches": [
     {
@@ -1324,7 +1771,11 @@
      "chance": 0.189
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 5.0,
+    "N": 4.5,
+    "2": 1.54
+   }
   },
   {
    "championnat": "Premier League",
@@ -1428,9 +1879,9 @@
     }
    ],
    "cotes": {
-    "1": 3.64,
-    "N": 3.78,
-    "2": 1.94
+    "1": 3.6,
+    "N": 3.75,
+    "2": 2.0
    }
   },
   {
@@ -1478,7 +1929,7 @@
      "Sp Braga prend 2,0 points par match sur les 5 derniers"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.14
    },
    "marches": [
     {
@@ -1534,7 +1985,11 @@
      "chance": 0.207
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 4.95,
+    "N": 3.72,
+    "2": 1.64
+   }
   },
   {
    "championnat": "League One",
@@ -1581,7 +2036,7 @@
      "Oxford prend 2,0 points par match sur les 5 derniers"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.18
    },
    "marches": [
     {
@@ -1635,6 +2090,113 @@
     {
      "texte": "Bromley gagne",
      "chance": 0.212
+    }
+   ],
+   "cotes": {
+    "1": 4.3,
+    "N": 3.85,
+    "2": 1.71
+   }
+  },
+  {
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Sheffield Weds",
+   "exterieur": "Huddersfield",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "N",
+      "N"
+     ],
+     "marques": 1.4,
+     "encaisses": 1.3,
+     "tirs_cadres": 3.9,
+     "points_match": 1.4
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "N"
+     ],
+     "marques": 1.9,
+     "encaisses": 1.4,
+     "tirs_cadres": 5.8,
+     "points_match": 2.1
+    }
+   },
+   "pronostic": {
+    "marche": "X2",
+    "texte": "Huddersfield ne perd pas",
+    "confiance": 0.76,
+    "niveau": "solide",
+    "raisons": [
+     "Huddersfield a un niveau nettement supérieur sur la durée",
+     "Huddersfield prend 2,6 points par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
+   },
+   "marches": [
+    {
+     "texte": "Huddersfield marque",
+     "chance": 0.828
+    },
+    {
+     "texte": "Huddersfield ne perd pas",
+     "chance": 0.78
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.761
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.722
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.707
+    },
+    {
+     "texte": "Sheffield Weds marque",
+     "chance": 0.647
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.56
+    },
+    {
+     "texte": "Huddersfield gagne",
+     "chance": 0.53
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.512
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.488
+    },
+    {
+     "texte": "Sheffield Weds ne perd pas",
+     "chance": 0.47
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.44
+    },
+    {
+     "texte": "Sheffield Weds gagne",
+     "chance": 0.22
     }
    ],
    "cotes": null
@@ -1741,10 +2303,216 @@
     }
    ],
    "cotes": {
-    "1": 4.97,
-    "N": 3.67,
-    "2": 1.72
+    "1": 4.7,
+    "N": 3.65,
+    "2": 1.8
    }
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Middlesbrough",
+   "exterieur": "Preston",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "D"
+     ],
+     "marques": 1.8,
+     "encaisses": 0.9,
+     "tirs_cadres": 5.2,
+     "points_match": 2.0
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "N",
+      "N"
+     ],
+     "marques": 1.2,
+     "encaisses": 1.6,
+     "tirs_cadres": 2.9,
+     "points_match": 0.7
+    }
+   },
+   "pronostic": {
+    "marche": "1",
+    "texte": "Middlesbrough gagne",
+    "confiance": 0.745,
+    "niveau": "solide",
+    "raisons": [
+     "Middlesbrough a un niveau nettement supérieur sur la durée",
+     "Middlesbrough prend 2,0 points par match sur les 5 derniers"
+    ],
+    "risque": "Un match nul suffit à faire échouer ce pronostic",
+    "cote": null
+   },
+   "marches": [
+    {
+     "texte": "Middlesbrough ne perd pas",
+     "chance": 0.918
+    },
+    {
+     "texte": "Middlesbrough marque",
+     "chance": 0.918
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.805
+    },
+    {
+     "texte": "Middlesbrough gagne",
+     "chance": 0.754
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.751
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.645
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.588
+    },
+    {
+     "texte": "Preston marque",
+     "chance": 0.501
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.502
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.498
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.412
+    },
+    {
+     "texte": "Preston ne perd pas",
+     "chance": 0.246
+    },
+    {
+     "texte": "Preston gagne",
+     "chance": 0.082
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Bristol City",
+   "exterieur": "West Ham",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "N"
+     ],
+     "marques": 1.0,
+     "encaisses": 1.9,
+     "tirs_cadres": 4.2,
+     "points_match": 0.9
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "D",
+      "V",
+      "V",
+      "N"
+     ],
+     "marques": 1.5,
+     "encaisses": 1.5,
+     "tirs_cadres": 5.5,
+     "points_match": 1.5
+    }
+   },
+   "pronostic": {
+    "marche": "X2",
+    "texte": "West Ham ne perd pas",
+    "confiance": 0.732,
+    "niveau": "solide",
+    "raisons": [
+     "West Ham a un niveau nettement supérieur sur la durée",
+     "Bristol City ne prend que 0,2 point par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": null
+   },
+   "marches": [
+    {
+     "texte": "West Ham marque",
+     "chance": 0.823
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.759
+    },
+    {
+     "texte": "West Ham ne perd pas",
+     "chance": 0.775
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.712
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.708
+    },
+    {
+     "texte": "Bristol City marque",
+     "chance": 0.65
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.565
+    },
+    {
+     "texte": "West Ham gagne",
+     "chance": 0.549
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.508
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.492
+    },
+    {
+     "texte": "Bristol City ne perd pas",
+     "chance": 0.451
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.435
+    },
+    {
+     "texte": "Bristol City gagne",
+     "chance": 0.225
+    }
+   ],
+   "cotes": null
   },
   {
    "championnat": "Championship",
@@ -1790,7 +2558,7 @@
      "Wolves a un niveau nettement supérieur sur la durée"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.12
    },
    "marches": [
     {
@@ -1846,7 +2614,11 @@
      "chance": 0.246
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 6.0,
+    "N": 4.5,
+    "2": 1.5
+   }
   },
   {
    "championnat": "Premier League",
@@ -1950,9 +2722,9 @@
     }
    ],
    "cotes": {
-    "1": 4.46,
-    "N": 4.17,
-    "2": 1.7
+    "1": 5.0,
+    "N": 4.5,
+    "2": 1.59
    }
   },
   {
@@ -2057,9 +2829,9 @@
     }
    ],
    "cotes": {
-    "1": 2.58,
-    "N": 3.54,
-    "2": 2.6
+    "1": 2.8,
+    "N": 3.4,
+    "2": 2.55
    }
   },
   {
@@ -2107,7 +2879,7 @@
      "Casa Pia ne prend que 0,8 point par match sur les 5 derniers"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.36
    },
    "marches": [
     {
@@ -2163,7 +2935,11 @@
      "chance": 0.282
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 3.0,
+    "N": 3.35,
+    "2": 2.3
+   }
   },
   {
    "championnat": "Primeira Liga",
@@ -2255,7 +3031,11 @@
      "chance": 0.239
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.04,
+    "N": 3.28,
+    "2": 3.52
+   }
   },
   {
    "championnat": "Championship",
@@ -2347,7 +3127,11 @@
      "chance": 0.2
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.8,
+    "N": 3.7,
+    "2": 4.6
+   }
   },
   {
    "championnat": "Championship",
@@ -2439,7 +3223,11 @@
      "chance": 0.306
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 3.15,
+    "N": 3.4,
+    "2": 2.3
+   }
   },
   {
    "championnat": "Championship",
@@ -2531,7 +3319,11 @@
      "chance": 0.354
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.3,
+    "N": 3.45,
+    "2": 3.1
+   }
   },
   {
    "championnat": "Championship",
@@ -2623,7 +3415,11 @@
      "chance": 0.332
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 3.3,
+    "N": 3.4,
+    "2": 2.25
+   }
   },
   {
    "championnat": "Championship",
@@ -2715,7 +3511,11 @@
      "chance": 0.286
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.1,
+    "N": 3.4,
+    "2": 3.65
+   }
   },
   {
    "championnat": "Championship",
@@ -2807,7 +3607,11 @@
      "chance": 0.26
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.25,
+    "N": 3.6,
+    "2": 3.05
+   }
   },
   {
    "championnat": "League One",
@@ -2899,7 +3703,11 @@
      "chance": 0.286
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.71,
+    "N": 4.2,
+    "2": 4.0
+   }
   },
   {
    "championnat": "League One",
@@ -2946,7 +3754,7 @@
      "Blackpool ne prend que 0,4 point par match sur les 5 derniers"
     ],
     "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
+    "cote": 1.27
    },
    "marches": [
     {
@@ -3002,7 +3810,11 @@
      "chance": 0.297
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 3.6,
+    "N": 3.5,
+    "2": 2.0
+   }
   },
   {
    "championnat": "League One",
@@ -3094,7 +3906,11 @@
      "chance": 0.233
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.05,
+    "N": 3.35,
+    "2": 3.55
+   }
   },
   {
    "championnat": "League One",
@@ -3186,7 +4002,11 @@
      "chance": 0.306
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 3.55,
+    "N": 3.75,
+    "2": 1.91
+   }
   },
   {
    "championnat": "League One",
@@ -3278,7 +4098,11 @@
      "chance": 0.303
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.25,
+    "N": 3.7,
+    "2": 2.8
+   }
   },
   {
    "championnat": "League One",
@@ -3370,7 +4194,11 @@
      "chance": 0.334
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.1,
+    "N": 3.7,
+    "2": 3.1
+   }
   },
   {
    "championnat": "League One",
@@ -3462,7 +4290,11 @@
      "chance": 0.248
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.05,
+    "N": 3.55,
+    "2": 3.3
+   }
   },
   {
    "championnat": "League One",
@@ -3554,7 +4386,11 @@
      "chance": 0.339
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.9,
+    "N": 3.4,
+    "2": 2.35
+   }
   },
   {
    "championnat": "League One",
@@ -3646,7 +4482,11 @@
      "chance": 0.256
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.91,
+    "N": 3.55,
+    "2": 3.85
+   }
   },
   {
    "championnat": "Championship",
@@ -3738,7 +4578,11 @@
      "chance": 0.271
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.87,
+    "N": 4.1,
+    "2": 3.7
+   }
   },
   {
    "championnat": "Championship",
@@ -3830,7 +4674,11 @@
      "chance": 0.301
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.65,
+    "N": 3.8,
+    "2": 2.45
+   }
   },
   {
    "championnat": "Primeira Liga",
@@ -3877,7 +4725,7 @@
      "Benfica marque 2,6 buts par match à domicile"
     ],
     "risque": "Sp Lisbon est en forme : 2,4 points par match sur les 5 derniers",
-    "cote": null
+    "cote": 1.19
    },
    "marches": [
     {
@@ -3933,7 +4781,11 @@
      "chance": 0.228
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.65,
+    "N": 4.3,
+    "2": 4.4
+   }
   },
   {
    "championnat": "Premier League",
@@ -4026,8 +4878,8 @@
     }
    ],
    "cotes": {
-    "1": 3.93,
-    "N": 3.93,
+    "1": 3.95,
+    "N": 4.1,
     "2": 1.83
    }
   },
@@ -4122,9 +4974,9 @@
     }
    ],
    "cotes": {
-    "1": 2.14,
-    "N": 3.53,
-    "2": 3.29
+    "1": 2.1,
+    "N": 3.6,
+    "2": 3.45
    }
   },
   {
@@ -4217,7 +5069,11 @@
      "chance": 0.323
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.15,
+    "N": 3.55,
+    "2": 3.1
+   }
   },
   {
    "championnat": "Scottish Premiership",
@@ -4309,7 +5165,11 @@
      "chance": 0.238
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.67,
+    "N": 4.0,
+    "2": 4.5
+   }
   },
   {
    "championnat": "Scottish Premiership",
@@ -4401,7 +5261,11 @@
      "chance": 0.327
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 1.95,
+    "N": 3.75,
+    "2": 3.45
+   }
   },
   {
    "championnat": "Premier League",
@@ -4494,9 +5358,9 @@
     }
    ],
    "cotes": {
-    "1": 2.62,
-    "N": 3.9,
-    "2": 2.42
+    "1": 2.65,
+    "N": 3.95,
+    "2": 2.45
    }
   },
   {
@@ -4589,236 +5453,21 @@
      "chance": 0.352
     }
    ],
-   "cotes": null
+   "cotes": {
+    "1": 2.55,
+    "N": 3.35,
+    "2": 2.6
+   }
   },
   {
-   "championnat": "Premier League",
-   "div": "E0",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T19:00:00+00:00",
-   "domicile": "Crystal Palace",
-   "exterieur": "Arsenal",
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T12:30:00+00:00",
+   "domicile": "Millwall",
+   "exterieur": "Wolves",
    "equipes": {
     "domicile": {
-     "forme": [
-      "D",
-      "D",
-      "N",
-      "V",
-      "N"
-     ],
-     "marques": 1.3,
-     "encaisses": 1.7,
-     "tirs_cadres": 3.8,
-     "points_match": 0.8
-    },
-    "exterieur": {
-     "forme": [
-      "N",
-      "N",
-      "N",
-      "V",
-      "V"
-     ],
-     "marques": 1.4,
-     "encaisses": 0.9,
-     "tirs_cadres": 5.2,
-     "points_match": 2.3
-    }
-   },
-   "pronostic": {
-    "marche": "X2",
-    "texte": "Arsenal ne perd pas",
-    "confiance": 0.854,
-    "niveau": "sûr",
-    "raisons": [
-     "Arsenal a un niveau nettement supérieur sur la durée",
-     "Crystal Palace encaisse 1,7 but par match à domicile"
-    ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": 1.1
-   },
-   "marches": [
-    {
-     "texte": "Arsenal marque",
-     "chance": 0.89
-    },
-    {
-     "texte": "Arsenal ne perd pas",
-     "chance": 0.872
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.775
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.714
-    },
-    {
-     "texte": "Arsenal gagne",
-     "chance": 0.713
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.677
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.548
-    },
-    {
-     "texte": "Crystal Palace marque",
-     "chance": 0.542
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.546
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.452
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.454
-    },
-    {
-     "texte": "Crystal Palace ne perd pas",
-     "chance": 0.287
-    },
-    {
-     "texte": "Crystal Palace gagne",
-     "chance": 0.128
-    }
-   ],
-   "score": "1-1"
-  },
-  {
-   "championnat": "Jupiler League",
-   "div": "B1",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T17:30:00+00:00",
-   "domicile": "Gent",
-   "exterieur": "Antwerp",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "D",
-      "D",
-      "N",
-      "D"
-     ],
-     "marques": 1.6,
-     "encaisses": 0.9,
-     "tirs_cadres": 4.6,
-     "points_match": 1.9
-    },
-    "exterieur": {
-     "forme": [
-      "N",
-      "N",
-      "D",
-      "N",
-      "V"
-     ],
-     "marques": 1.2,
-     "encaisses": 1.6,
-     "tirs_cadres": 4.0,
-     "points_match": 1.1
-    }
-   },
-   "pronostic": {
-    "marche": "1X",
-    "texte": "Gent ne perd pas",
-    "confiance": 0.795,
-    "niveau": "solide",
-    "raisons": [
-     "Gent a un niveau supérieur sur la durée",
-     "Antwerp encaisse 1,6 but par match à l’extérieur"
-    ],
-    "risque": "Gent traverse une mauvaise passe : 0,8 point par match sur les 5 derniers",
-    "cote": null
-   },
-   "marches": [
-    {
-     "texte": "Gent marque",
-     "chance": 0.846
-    },
-    {
-     "texte": "Gent ne perd pas",
-     "chance": 0.805
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.789
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.724
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.689
-    },
-    {
-     "texte": "Antwerp marque",
-     "chance": 0.657
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.55
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.554
-    },
-    {
-     "texte": "Gent gagne",
-     "chance": 0.542
-    },
-    {
-     "texte": "Antwerp ne perd pas",
-     "chance": 0.458
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.45
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.446
-    },
-    {
-     "texte": "Antwerp gagne",
-     "chance": 0.195
-    }
-   ],
-   "score": "3-0"
-  },
-  {
-   "championnat": "Premier League",
-   "div": "E0",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T16:30:00+00:00",
-   "domicile": "Man United",
-   "exterieur": "Nott'm Forest",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "D",
-      "D",
-      "V",
-      "D",
-      "D"
-     ],
-     "marques": 1.9,
-     "encaisses": 1.8,
-     "tirs_cadres": 5.9,
-     "points_match": 0.7
-    },
-    "exterieur": {
      "forme": [
       "V",
       "N",
@@ -4827,140 +5476,1077 @@
       "V"
      ],
      "marques": 1.5,
-     "encaisses": 1.6,
-     "tirs_cadres": 4.0,
-     "points_match": 1.1
+     "encaisses": 1.1,
+     "tirs_cadres": 4.2,
+     "points_match": 1.2
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "V",
+      "N",
+      "D",
+      "N"
+     ],
+     "marques": 1.0,
+     "encaisses": 1.5,
+     "tirs_cadres": 4.7,
+     "points_match": 1.9
     }
    },
    "pronostic": null,
    "marches": [
     {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.832
+     "texte": "Wolves marque",
+     "chance": 0.783
     },
     {
-     "texte": "Man United marque",
-     "chance": 0.833
+     "texte": "Plus de 1,5 but",
+     "chance": 0.77
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.763
+     "chance": 0.725
     },
     {
-     "texte": "Nott'm Forest marque",
-     "chance": 0.733
-    },
-    {
-     "texte": "Man United ne perd pas",
-     "chance": 0.732
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.611
+     "texte": "Millwall marque",
+     "chance": 0.713
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.62
+     "chance": 0.705
+    },
+    {
+     "texte": "Wolves ne perd pas",
+     "chance": 0.7
+    },
+    {
+     "texte": "Millwall ne perd pas",
+     "chance": 0.583
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.579
+     "chance": 0.551
     },
     {
-     "texte": "Nott'm Forest ne perd pas",
-     "chance": 0.544
-    },
-    {
-     "texte": "Man United gagne",
-     "chance": 0.456
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.421
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.52
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.389
+     "chance": 0.48
     },
     {
-     "texte": "Nott'm Forest gagne",
-     "chance": 0.268
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.449
+    },
+    {
+     "texte": "Wolves gagne",
+     "chance": 0.417
+    },
+    {
+     "texte": "Millwall gagne",
+     "chance": 0.3
     }
    ],
-   "score": "2-0"
+   "cotes": null
   },
   {
-   "championnat": "Jupiler League",
-   "div": "B1",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T18:15:00+00:00",
-   "domicile": "Mechelen",
-   "exterieur": "Waregem",
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Birmingham",
+   "exterieur": "Portsmouth",
    "equipes": {
     "domicile": {
      "forme": [
       "D",
+      "N",
+      "V",
       "D",
-      "D",
-      "D",
-      "N"
+      "V"
      ],
-     "marques": 1.3,
-     "encaisses": 2.0,
-     "tirs_cadres": 3.3,
-     "points_match": 0.9
+     "marques": 1.9,
+     "encaisses": 1.3,
+     "tirs_cadres": 4.9,
+     "points_match": 1.7
     },
     "exterieur": {
      "forme": [
       "D",
-      "N",
       "V",
-      "V",
+      "D",
+      "D",
       "N"
      ],
-     "marques": 1.4,
-     "encaisses": 1.9,
-     "tirs_cadres": 5.4,
+     "marques": 0.9,
+     "encaisses": 1.2,
+     "tirs_cadres": 3.0,
      "points_match": 1.3
     }
    },
    "pronostic": null,
    "marches": [
     {
+     "texte": "Birmingham marque",
+     "chance": 0.826
+    },
+    {
      "texte": "Plus de 1,5 but",
-     "chance": 0.78
+     "chance": 0.772
     },
     {
-     "texte": "Waregem marque",
-     "chance": 0.764
-    },
-    {
-     "texte": "Mechelen marque",
-     "chance": 0.74
+     "texte": "Birmingham ne perd pas",
+     "chance": 0.773
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.719
+     "chance": 0.714
     },
     {
      "texte": "Moins de 3,5 buts",
+     "chance": 0.695
+    },
+    {
+     "texte": "Portsmouth marque",
+     "chance": 0.658
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.537
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.532
+    },
+    {
+     "texte": "Birmingham gagne",
+     "chance": 0.517
+    },
+    {
+     "texte": "Portsmouth ne perd pas",
+     "chance": 0.483
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.468
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.463
+    },
+    {
+     "texte": "Portsmouth gagne",
+     "chance": 0.227
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Derby",
+   "exterieur": "Blackburn",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "N",
+      "N"
+     ],
+     "marques": 1.2,
+     "encaisses": 1.2,
+     "tirs_cadres": 3.9,
+     "points_match": 0.9
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "D",
+      "D"
+     ],
+     "marques": 1.2,
+     "encaisses": 1.7,
+     "tirs_cadres": 3.8,
+     "points_match": 1.3
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Derby marque",
+     "chance": 0.785
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.751
+    },
+    {
+     "texte": "Blackburn marque",
+     "chance": 0.716
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.72
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.7
+    },
+    {
+     "texte": "Derby ne perd pas",
+     "chance": 0.689
+    },
+    {
+     "texte": "Blackburn ne perd pas",
+     "chance": 0.59
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.551
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.508
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.492
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.449
+    },
+    {
+     "texte": "Derby gagne",
+     "chance": 0.41
+    },
+    {
+     "texte": "Blackburn gagne",
+     "chance": 0.311
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Southampton",
+   "exterieur": "Cardiff",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "V",
+      "D"
+     ],
+     "marques": 2.1,
+     "encaisses": 0.9,
+     "tirs_cadres": 5.2,
+     "points_match": 1.7
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "D"
+     ],
+     "marques": 1.5,
+     "encaisses": 1.7,
+     "tirs_cadres": 6.5,
+     "points_match": 1.2
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Southampton marque",
+     "chance": 0.865
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.857
+    },
+    {
+     "texte": "Cardiff marque",
+     "chance": 0.778
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.771
+    },
+    {
+     "texte": "Southampton ne perd pas",
+     "chance": 0.744
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.669
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.658
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.559
+    },
+    {
+     "texte": "Cardiff ne perd pas",
+     "chance": 0.505
+    },
+    {
+     "texte": "Southampton gagne",
+     "chance": 0.495
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.342
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.331
+    },
+    {
+     "texte": "Cardiff gagne",
+     "chance": 0.256
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Watford",
+   "exterieur": "QPR",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "N",
+      "D",
+      "V",
+      "N"
+     ],
+     "marques": 1.1,
+     "encaisses": 1.3,
+     "tirs_cadres": 4.3,
+     "points_match": 0.9
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "N"
+     ],
+     "marques": 0.9,
+     "encaisses": 1.5,
+     "tirs_cadres": 4.0,
+     "points_match": 1.4
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.763
+    },
+    {
+     "texte": "QPR marque",
+     "chance": 0.767
+    },
+    {
+     "texte": "Watford marque",
+     "chance": 0.744
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.717
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.701
+    },
+    {
+     "texte": "QPR ne perd pas",
      "chance": 0.668
     },
     {
-     "texte": "Waregem ne perd pas",
-     "chance": 0.647
+     "texte": "Watford ne perd pas",
+     "chance": 0.599
     },
     {
-     "texte": "Mechelen ne perd pas",
-     "chance": 0.633
+     "texte": "Les deux équipes marquent",
+     "chance": 0.555
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.51
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.49
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.445
+    },
+    {
+     "texte": "QPR gagne",
+     "chance": 0.401
+    },
+    {
+     "texte": "Watford gagne",
+     "chance": 0.332
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Wrexham",
+   "exterieur": "Bolton",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "V",
+      "D",
+      "V",
+      "V"
+     ],
+     "marques": 1.7,
+     "encaisses": 1.1,
+     "tirs_cadres": 3.2,
+     "points_match": 1.5
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+     ],
+     "marques": 1.6,
+     "encaisses": 1.6,
+     "tirs_cadres": 5.2,
+     "points_match": 1.4
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Wrexham marque",
+     "chance": 0.779
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.764
+    },
+    {
+     "texte": "Wrexham ne perd pas",
+     "chance": 0.731
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.73
+    },
+    {
+     "texte": "Bolton marque",
+     "chance": 0.698
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.693
+    },
+    {
+     "texte": "Bolton ne perd pas",
+     "chance": 0.59
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.556
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.507
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.493
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.444
+    },
+    {
+     "texte": "Wrexham gagne",
+     "chance": 0.41
+    },
+    {
+     "texte": "Bolton gagne",
+     "chance": 0.269
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "AFC Wimbledon",
+   "exterieur": "Peterboro",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "N",
+      "D",
+      "D",
+      "D"
+     ],
+     "marques": 0.9,
+     "encaisses": 1.1,
+     "tirs_cadres": 3.1,
+     "points_match": 1.0
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "N",
+      "D",
+      "N",
+      "V"
+     ],
+     "marques": 1.1,
+     "encaisses": 1.7,
+     "tirs_cadres": 3.7,
+     "points_match": 0.9
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.749
+    },
+    {
+     "texte": "AFC Wimbledon marque",
+     "chance": 0.743
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.72
+    },
+    {
+     "texte": "Peterboro marque",
+     "chance": 0.716
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.67
+    },
+    {
+     "texte": "AFC Wimbledon ne perd pas",
+     "chance": 0.664
+    },
+    {
+     "texte": "Peterboro ne perd pas",
+     "chance": 0.64
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.538
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.528
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.472
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.462
+    },
+    {
+     "texte": "AFC Wimbledon gagne",
+     "chance": 0.36
+    },
+    {
+     "texte": "Peterboro gagne",
+     "chance": 0.336
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Barnsley",
+   "exterieur": "Notts County",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "N",
+      "N",
+      "D",
+      "V"
+     ],
+     "marques": 1.4,
+     "encaisses": 1.9,
+     "tirs_cadres": 4.1,
+     "points_match": 0.7
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "V"
+     ],
+     "marques": 1.0,
+     "encaisses": 1.2,
+     "tirs_cadres": 4.2,
+     "points_match": 1.5
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Notts County marque",
+     "chance": 0.738
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.739
+    },
+    {
+     "texte": "Barnsley marque",
+     "chance": 0.732
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.732
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.69
+    },
+    {
+     "texte": "Notts County ne perd pas",
+     "chance": 0.663
+    },
+    {
+     "texte": "Barnsley ne perd pas",
+     "chance": 0.636
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.528
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.518
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.482
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.472
+    },
+    {
+     "texte": "Notts County gagne",
+     "chance": 0.364
+    },
+    {
+     "texte": "Barnsley gagne",
+     "chance": 0.337
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Blackpool",
+   "exterieur": "Doncaster",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "N"
+     ],
+     "marques": 1.3,
+     "encaisses": 1.4,
+     "tirs_cadres": 3.5,
+     "points_match": 0.8
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "N",
+      "V",
+      "V",
+      "V"
+     ],
+     "marques": 1.3,
+     "encaisses": 1.7,
+     "tirs_cadres": 3.9,
+     "points_match": 1.3
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Blackpool marque",
+     "chance": 0.749
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.743
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.735
+    },
+    {
+     "texte": "Doncaster marque",
+     "chance": 0.719
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.672
+    },
+    {
+     "texte": "Blackpool ne perd pas",
+     "chance": 0.665
+    },
+    {
+     "texte": "Doncaster ne perd pas",
+     "chance": 0.635
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.545
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.509
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.491
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.455
+    },
+    {
+     "texte": "Blackpool gagne",
+     "chance": 0.365
+    },
+    {
+     "texte": "Doncaster gagne",
+     "chance": 0.335
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Bromley",
+   "exterieur": "Stevenage",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "N",
+      "N",
+      "D",
+      "D"
+     ],
+     "marques": 0.7,
+     "encaisses": 1.5,
+     "tirs_cadres": 2.9,
+     "points_match": 0.8
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "D",
+      "N",
+      "D",
+      "D"
+     ],
+     "marques": 0.9,
+     "encaisses": 1.2,
+     "tirs_cadres": 3.1,
+     "points_match": 1.2
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.795
+    },
+    {
+     "texte": "Stevenage marque",
+     "chance": 0.74
+    },
+    {
+     "texte": "Stevenage ne perd pas",
+     "chance": 0.72
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.684
+    },
+    {
+     "texte": "Bromley marque",
+     "chance": 0.652
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.641
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.591
+    },
+    {
+     "texte": "Bromley ne perd pas",
+     "chance": 0.564
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.504
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.496
+    },
+    {
+     "texte": "Stevenage gagne",
+     "chance": 0.436
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.409
+    },
+    {
+     "texte": "Bromley gagne",
+     "chance": 0.28
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Leyton Orient",
+   "exterieur": "Oxford",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "D",
+      "D",
+      "N",
+      "D"
+     ],
+     "marques": 1.5,
+     "encaisses": 1.2,
+     "tirs_cadres": 3.8,
+     "points_match": 1.4
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "V",
+      "D",
+      "V",
+      "D"
+     ],
+     "marques": 1.1,
+     "encaisses": 1.2,
+     "tirs_cadres": 5.0,
+     "points_match": 1.9
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.753
+    },
+    {
+     "texte": "Oxford marque",
+     "chance": 0.752
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.742
+    },
+    {
+     "texte": "Leyton Orient marque",
+     "chance": 0.719
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.7
+    },
+    {
+     "texte": "Oxford ne perd pas",
+     "chance": 0.697
+    },
+    {
+     "texte": "Leyton Orient ne perd pas",
+     "chance": 0.606
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.543
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.503
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.497
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.457
+    },
+    {
+     "texte": "Oxford gagne",
+     "chance": 0.394
+    },
+    {
+     "texte": "Leyton Orient gagne",
+     "chance": 0.303
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Reading",
+   "exterieur": "Milton Keynes Dons",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "V"
+     ],
+     "marques": 1.7,
+     "encaisses": 1.2,
+     "tirs_cadres": 5.6,
+     "points_match": 1.6
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "V",
+      "N",
+      "D",
+      "V"
+     ],
+     "marques": 1.0,
+     "encaisses": 1.4,
+     "tirs_cadres": 4.3,
+     "points_match": 1.5
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Reading marque",
+     "chance": 0.842
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.797
+    },
+    {
+     "texte": "Reading ne perd pas",
+     "chance": 0.782
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.721
+    },
+    {
+     "texte": "Milton Keynes Dons marque",
+     "chance": 0.676
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.664
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.572
     },
     {
      "texte": "Plus de 2,5 buts",
      "chance": 0.561
     },
     {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.559
+     "texte": "Reading gagne",
+     "chance": 0.527
+    },
+    {
+     "texte": "Milton Keynes Dons ne perd pas",
+     "chance": 0.473
     },
     {
      "texte": "Moins de 2,5 buts",
@@ -4968,396 +6554,83 @@
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.441
+     "chance": 0.428
     },
     {
-     "texte": "Waregem gagne",
-     "chance": 0.367
-    },
-    {
-     "texte": "Mechelen gagne",
-     "chance": 0.353
+     "texte": "Milton Keynes Dons gagne",
+     "chance": 0.218
     }
    ],
-   "score": "2-1"
+   "cotes": null
   },
   {
-   "championnat": "Serie B",
-   "div": "I2",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T18:30:00+00:00",
-   "domicile": "Sampdoria",
-   "exterieur": "Verona",
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Wigan",
+   "exterieur": "Bradford",
    "equipes": {
     "domicile": {
      "forme": [
-      "D",
-      "D",
+      "N",
+      "N",
       "V",
-      "V",
+      "N",
       "D"
      ],
-     "marques": 1.3,
+     "marques": 1.1,
      "encaisses": 1.0,
-     "tirs_cadres": 4.1,
-     "points_match": 1.3
+     "tirs_cadres": 3.5,
+     "points_match": 1.1
     },
     "exterieur": {
      "forme": [
       "N",
       "N",
       "V",
-      "D",
-      "N"
+      "V",
+      "D"
      ],
-     "marques": 0.9,
-     "encaisses": 1.5,
-     "tirs_cadres": 4.9,
-     "points_match": 1.2
+     "marques": 1.0,
+     "encaisses": 1.1,
+     "tirs_cadres": 3.6,
+     "points_match": 1.7
     }
    },
    "pronostic": null,
    "marches": [
     {
-     "texte": "Sampdoria marque",
-     "chance": 0.764
-    },
-    {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.746
+     "chance": 0.796
     },
     {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.724
-    },
-    {
-     "texte": "Sampdoria ne perd pas",
-     "chance": 0.705
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.698
-    },
-    {
-     "texte": "Verona marque",
+     "texte": "Bradford marque",
      "chance": 0.696
     },
     {
-     "texte": "Verona ne perd pas",
-     "chance": 0.598
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.535
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.531
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.469
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.465
-    },
-    {
-     "texte": "Sampdoria gagne",
-     "chance": 0.402
-    },
-    {
-     "texte": "Verona gagne",
-     "chance": 0.295
-    }
-   ],
-   "score": "2-3"
-  },
-  {
-   "championnat": "Scottish Premiership",
-   "div": "SC0",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T12:00:00+00:00",
-   "domicile": "Hearts",
-   "exterieur": "Hibernian",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "D"
-     ],
-     "marques": 2.5,
-     "encaisses": 1.0,
-     "tirs_cadres": 6.2,
-     "points_match": 1.9
-    },
-    "exterieur": {
-     "forme": [
-      "V",
-      "D",
-      "V",
-      "D",
-      "N"
-     ],
-     "marques": 1.4,
-     "encaisses": 1.3,
-     "tirs_cadres": 3.6,
-     "points_match": 1.0
-    }
-   },
-   "pronostic": {
-    "marche": "1",
-    "texte": "Hearts gagne",
-    "confiance": 0.704,
-    "niveau": "solide",
-    "raisons": [
-     "Hearts a un niveau nettement supérieur sur la durée",
-     "Hearts prend 2,4 points par match sur les 5 derniers"
-    ],
-    "risque": "Un match nul suffit à faire échouer ce pronostic",
-    "cote": null
-   },
-   "marches": [
-    {
-     "texte": "Hearts marque",
-     "chance": 0.914
-    },
-    {
-     "texte": "Hearts ne perd pas",
-     "chance": 0.879
+     "texte": "Wigan marque",
+     "chance": 0.698
     },
     {
      "texte": "Plus de 1,5 but",
-     "chance": 0.848
+     "chance": 0.684
+    },
+    {
+     "texte": "Bradford ne perd pas",
+     "chance": 0.65
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.797
+     "chance": 0.638
     },
     {
-     "texte": "Hearts gagne",
-     "chance": 0.708
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.657
-    },
-    {
-     "texte": "Hibernian marque",
-     "chance": 0.602
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.543
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.549
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.457
+     "texte": "Wigan ne perd pas",
+     "chance": 0.626
     },
     {
      "texte": "Moins de 2,5 buts",
-     "chance": 0.343
-    },
-    {
-     "texte": "Hibernian ne perd pas",
-     "chance": 0.292
-    },
-    {
-     "texte": "Hibernian gagne",
-     "chance": 0.121
-    }
-   ],
-   "score": "1-0"
-  },
-  {
-   "championnat": "Serie B",
-   "div": "I2",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T14:00:00+00:00",
-   "domicile": "Mantova",
-   "exterieur": "Padova",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "N",
-      "V",
-      "N",
-      "V"
-     ],
-     "marques": 1.4,
-     "encaisses": 1.2,
-     "tirs_cadres": 5.6,
-     "points_match": 1.8
-    },
-    "exterieur": {
-     "forme": [
-      "D",
-      "N",
-      "D",
-      "D",
-      "V"
-     ],
-     "marques": 1.0,
-     "encaisses": 1.7,
-     "tirs_cadres": 3.1,
-     "points_match": 1.1
-    }
-   },
-   "pronostic": {
-    "marche": "1X",
-    "texte": "Mantova ne perd pas",
-    "confiance": 0.854,
-    "niveau": "sûr",
-    "raisons": [
-     "Mantova a un niveau supérieur sur la durée",
-     "Mantova prend 2,2 points par match sur les 5 derniers"
-    ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": 1.1
-   },
-   "marches": [
-    {
-     "texte": "Mantova marque",
-     "chance": 0.877
-    },
-    {
-     "texte": "Mantova ne perd pas",
-     "chance": 0.868
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.776
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.712
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.697
-    },
-    {
-     "texte": "Mantova gagne",
-     "chance": 0.653
-    },
-    {
-     "texte": "Padova marque",
-     "chance": 0.567
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.527
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.541
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.473
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.459
-    },
-    {
-     "texte": "Padova ne perd pas",
-     "chance": 0.347
-    },
-    {
-     "texte": "Padova gagne",
-     "chance": 0.132
-    }
-   ],
-   "score": "1-0"
-  },
-  {
-   "championnat": "Primeira Liga",
-   "div": "P1",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T15:30:00+00:00",
-   "domicile": "Santa Clara",
-   "exterieur": "Estrela",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "D",
-      "V",
-      "N",
-      "D",
-      "N"
-     ],
-     "marques": 1.3,
-     "encaisses": 1.1,
-     "tirs_cadres": 3.5,
-     "points_match": 1.7
-    },
-    "exterieur": {
-     "forme": [
-      "D",
-      "N",
-      "V",
-      "D",
-      "N"
-     ],
-     "marques": 1.2,
-     "encaisses": 1.9,
-     "tirs_cadres": 3.4,
-     "points_match": 1.0
-    }
-   },
-   "pronostic": {
-    "marche": "1X",
-    "texte": "Santa Clara ne perd pas",
-    "confiance": 0.801,
-    "niveau": "sûr",
-    "raisons": [
-     "Santa Clara a un niveau supérieur sur la durée",
-     "Estrela encaisse 1,9 but par match à l’extérieur"
-    ],
-    "risque": "Santa Clara traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
-    "cote": null
-   },
-   "marches": [
-    {
-     "texte": "Santa Clara marque",
-     "chance": 0.828
-    },
-    {
-     "texte": "Santa Clara ne perd pas",
-     "chance": 0.825
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.748
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.721
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.669
-    },
-    {
-     "texte": "Estrela marque",
-     "chance": 0.592
-    },
-    {
-     "texte": "Santa Clara gagne",
-     "chance": 0.559
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.53
+     "chance": 0.584
     },
     {
      "texte": "Une équipe ne marque pas",
@@ -5369,190 +6642,179 @@
     },
     {
      "texte": "Plus de 2,5 buts",
-     "chance": 0.47
+     "chance": 0.416
     },
     {
-     "texte": "Estrela ne perd pas",
-     "chance": 0.441
+     "texte": "Bradford gagne",
+     "chance": 0.374
     },
     {
-     "texte": "Estrela gagne",
-     "chance": 0.175
+     "texte": "Wigan gagne",
+     "chance": 0.35
     }
    ],
-   "score": "4-0"
+   "cotes": null
   },
   {
-   "championnat": "Jupiler League",
-   "div": "B1",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T15:00:00+00:00",
-   "domicile": "Genk",
-   "exterieur": "Lommel SK",
+   "championnat": "League One",
+   "div": "E2",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+   "domicile": "Wycombe",
+   "exterieur": "Leicester",
    "equipes": {
     "domicile": {
      "forme": [
-      "D",
-      "V",
       "N",
+      "N",
+      "V",
       "D",
-      "V"
+      "D"
      ],
      "marques": 1.7,
-     "encaisses": 0.9,
-     "tirs_cadres": 5.0,
-     "points_match": 1.5
+     "encaisses": 1.3,
+     "tirs_cadres": 4.5,
+     "points_match": 1.2
     },
     "exterieur": {
      "forme": [
-      "N",
+      "V",
       "D",
+      "V",
       "D",
-      "N",
-      "N"
+      "V"
      ],
      "marques": 1.2,
-     "encaisses": 1.3,
-     "tirs_cadres": 3.5,
-     "points_match": 1.2
-    }
-   },
-   "pronostic": {
-    "marche": "1X",
-    "texte": "Genk ne perd pas",
-    "confiance": 0.802,
-    "niveau": "sûr",
-    "raisons": [
-     "Genk a un niveau supérieur sur la durée",
-     "Lommel SK ne prend que 0,6 point par match sur les 5 derniers"
-    ],
-    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
-    "cote": null
-   },
-   "marches": [
-    {
-     "texte": "Genk marque",
-     "chance": 0.857
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.807
-    },
-    {
-     "texte": "Genk ne perd pas",
-     "chance": 0.824
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.738
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.64
-    },
-    {
-     "texte": "Lommel SK marque",
-     "chance": 0.638
-    },
-    {
-     "texte": "Genk gagne",
-     "chance": 0.605
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.585
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.54
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.46
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.415
-    },
-    {
-     "texte": "Lommel SK ne perd pas",
-     "chance": 0.395
-    },
-    {
-     "texte": "Lommel SK gagne",
-     "chance": 0.176
-    }
-   ],
-   "score": "0-1"
-  },
-  {
-   "championnat": "Serie B",
-   "div": "I2",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T11:30:00+00:00",
-   "domicile": "Modena",
-   "exterieur": "Palermo",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "V",
-      "D",
-      "V",
-      "V"
-     ],
-     "marques": 1.7,
-     "encaisses": 0.7,
-     "tirs_cadres": 4.6,
-     "points_match": 2.2
-    },
-    "exterieur": {
-     "forme": [
-      "V",
-      "N",
-      "N",
-      "V",
-      "V"
-     ],
-     "marques": 1.6,
      "encaisses": 1.4,
-     "tirs_cadres": 6.0,
-     "points_match": 2.3
+     "tirs_cadres": 5.7,
+     "points_match": 1.6
     }
    },
    "pronostic": null,
    "marches": [
     {
-     "texte": "Modena marque",
-     "chance": 0.779
-    },
-    {
      "texte": "Plus de 1,5 but",
-     "chance": 0.782
+     "chance": 0.78
     },
     {
-     "texte": "Palermo marque",
-     "chance": 0.731
+     "texte": "Wycombe marque",
+     "chance": 0.774
+    },
+    {
+     "texte": "Leicester marque",
+     "chance": 0.754
     },
     {
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.724
-    },
-    {
-     "texte": "Modena ne perd pas",
-     "chance": 0.696
+     "chance": 0.73
     },
     {
      "texte": "Moins de 3,5 buts",
-     "chance": 0.696
+     "chance": 0.682
     },
     {
-     "texte": "Palermo ne perd pas",
-     "chance": 0.627
+     "texte": "Wycombe ne perd pas",
+     "chance": 0.643
+    },
+    {
+     "texte": "Leicester ne perd pas",
+     "chance": 0.628
     },
     {
      "texte": "Les deux équipes marquent",
-     "chance": 0.577
+     "chance": 0.565
+    },
+    {
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.547
+    },
+    {
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.453
+    },
+    {
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.435
+    },
+    {
+     "texte": "Wycombe gagne",
+     "chance": 0.372
+    },
+    {
+     "texte": "Leicester gagne",
+     "chance": 0.357
+    }
+   ],
+   "cotes": null
+  },
+  {
+   "championnat": "Championship",
+   "div": "E1",
+   "date": "2027-01-01",
+   "coup_d_envoi": "2027-01-01T17:30:00+00:00",
+   "domicile": "Burnley",
+   "exterieur": "Sheffield United",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "N",
+      "D",
+      "N",
+      "D"
+     ],
+     "marques": 1.2,
+     "encaisses": 1.6,
+     "tirs_cadres": 4.0,
+     "points_match": 0.7
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "N",
+      "V",
+      "D",
+      "V"
+     ],
+     "marques": 1.3,
+     "encaisses": 1.4,
+     "tirs_cadres": 4.4,
+     "points_match": 1.5
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "texte": "Sheffield United marque",
+     "chance": 0.764
+    },
+    {
+     "texte": "Plus de 1,5 but",
+     "chance": 0.758
+    },
+    {
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.718
+    },
+    {
+     "texte": "Burnley marque",
+     "chance": 0.731
+    },
+    {
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.706
+    },
+    {
+     "texte": "Sheffield United ne perd pas",
+     "chance": 0.664
+    },
+    {
+     "texte": "Burnley ne perd pas",
+     "chance": 0.596
+    },
+    {
+     "texte": "Les deux équipes marquent",
+     "chance": 0.551
     },
     {
      "texte": "Plus de 2,5 buts",
@@ -5564,754 +6826,18 @@
     },
     {
      "texte": "Une équipe ne marque pas",
-     "chance": 0.423
+     "chance": 0.449
     },
     {
-     "texte": "Modena gagne",
-     "chance": 0.373
-    },
-    {
-     "texte": "Palermo gagne",
-     "chance": 0.304
-    }
-   ],
-   "score": "1-1"
-  },
-  {
-   "championnat": "Jupiler League",
-   "div": "B1",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T12:30:00+00:00",
-   "domicile": "Anderlecht",
-   "exterieur": "St Truiden",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "N",
-      "V",
-      "V",
-      "V",
-      "V"
-     ],
-     "marques": 1.9,
-     "encaisses": 0.9,
-     "tirs_cadres": 5.2,
-     "points_match": 2.1
-    },
-    "exterieur": {
-     "forme": [
-      "V",
-      "N",
-      "N",
-      "N",
-      "V"
-     ],
-     "marques": 1.7,
-     "encaisses": 1.8,
-     "tirs_cadres": 5.6,
-     "points_match": 1.1
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Anderlecht marque",
-     "chance": 0.85
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.833
-    },
-    {
-     "texte": "Anderlecht ne perd pas",
-     "chance": 0.787
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.762
-    },
-    {
-     "texte": "St Truiden marque",
-     "chance": 0.731
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.616
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.613
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.606
-    },
-    {
-     "texte": "Anderlecht gagne",
-     "chance": 0.514
-    },
-    {
-     "texte": "St Truiden ne perd pas",
-     "chance": 0.486
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.384
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.387
-    },
-    {
-     "texte": "St Truiden gagne",
-     "chance": 0.213
-    }
-   ],
-   "score": "2-2"
-  },
-  {
-   "championnat": "Premier League",
-   "div": "E0",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T14:00:00+00:00",
-   "domicile": "Coventry",
-   "exterieur": "Chelsea",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "D",
-      "V",
-      "D",
-      "D",
-      "N"
-     ],
-     "marques": 1.9,
-     "encaisses": 1.5,
-     "tirs_cadres": 4.2,
-     "points_match": 1.0
-    },
-    "exterieur": {
-     "forme": [
-      "D",
-      "V",
-      "V",
-      "N",
-      "D"
-     ],
-     "marques": 1.5,
-     "encaisses": 1.8,
-     "tirs_cadres": 5.2,
-     "points_match": 1.4
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.793
-    },
-    {
-     "texte": "Chelsea marque",
-     "chance": 0.797
-    },
-    {
-     "texte": "Coventry marque",
-     "chance": 0.744
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.719
-    },
-    {
-     "texte": "Chelsea ne perd pas",
-     "chance": 0.681
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.664
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.583
-    },
-    {
-     "texte": "Coventry ne perd pas",
-     "chance": 0.587
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.557
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.443
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.417
-    },
-    {
-     "texte": "Chelsea gagne",
-     "chance": 0.413
-    },
-    {
-     "texte": "Coventry gagne",
-     "chance": 0.319
-    }
-   ],
-   "score": "1-3"
-  },
-  {
-   "championnat": "Serie B",
-   "div": "I2",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T14:00:00+00:00",
-   "domicile": "Arezzo",
-   "exterieur": "Vicenza",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "D",
-      "V",
-      "V",
-      "N"
-     ],
-     "marques": 1.5,
-     "encaisses": 2.2,
-     "tirs_cadres": 3.8,
-     "points_match": 1.2
-    },
-    "exterieur": {
-     "forme": [
-      "N",
-      "N",
-      "D",
-      "D",
-      "D"
-     ],
-     "marques": 1.1,
-     "encaisses": 1.7,
-     "tirs_cadres": 3.1,
-     "points_match": 0.7
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Arezzo marque",
-     "chance": 0.819
-    },
-    {
-     "texte": "Arezzo ne perd pas",
-     "chance": 0.79
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.746
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.717
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.687
-    },
-    {
-     "texte": "Vicenza marque",
-     "chance": 0.636
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.531
-    },
-    {
-     "texte": "Arezzo gagne",
-     "chance": 0.524
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.509
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.491
-    },
-    {
-     "texte": "Vicenza ne perd pas",
-     "chance": 0.476
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.469
-    },
-    {
-     "texte": "Vicenza gagne",
-     "chance": 0.21
-    }
-   ],
-   "score": "1-1"
-  },
-  {
-   "championnat": "Serie B",
-   "div": "I2",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T14:00:00+00:00",
-   "domicile": "Catanzaro",
-   "exterieur": "Empoli",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "N",
-      "V",
-      "D",
-      "N"
-     ],
-     "marques": 1.8,
-     "encaisses": 1.5,
-     "tirs_cadres": 4.5,
-     "points_match": 1.1
-    },
-    "exterieur": {
-     "forme": [
-      "N",
-      "N",
-      "D",
-      "D",
-      "V"
-     ],
-     "marques": 1.2,
-     "encaisses": 2.1,
-     "tirs_cadres": 3.9,
-     "points_match": 0.8
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Catanzaro marque",
-     "chance": 0.854
-    },
-    {
-     "texte": "Catanzaro ne perd pas",
-     "chance": 0.81
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.792
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.726
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.666
-    },
-    {
-     "texte": "Empoli marque",
-     "chance": 0.648
-    },
-    {
-     "texte": "Catanzaro gagne",
-     "chance": 0.581
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.556
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.56
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.444
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.44
-    },
-    {
-     "texte": "Empoli ne perd pas",
-     "chance": 0.419
-    },
-    {
-     "texte": "Empoli gagne",
-     "chance": 0.19
-    }
-   ],
-   "score": "0-0"
-  },
-  {
-   "championnat": "Serie B",
-   "div": "I2",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T14:00:00+00:00",
-   "domicile": "Cremonese",
-   "exterieur": "Ascoli",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "V",
-      "N",
-      "N",
-      "N",
-      "N"
-     ],
-     "marques": 1.1,
-     "encaisses": 1.3,
-     "tirs_cadres": 3.8,
-     "points_match": 1.2
-    },
-    "exterieur": {
-     "forme": [
-      "V",
-      "N",
-      "N",
-      "N",
-      "D"
-     ],
-     "marques": 1.3,
-     "encaisses": 1.4,
-     "tirs_cadres": 4.5,
-     "points_match": 1.5
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Cremonese marque",
-     "chance": 0.774
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.742
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.732
-    },
-    {
-     "texte": "Cremonese ne perd pas",
-     "chance": 0.721
-    },
-    {
-     "texte": "Ascoli marque",
-     "chance": 0.703
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.693
-    },
-    {
-     "texte": "Ascoli ne perd pas",
-     "chance": 0.584
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.554
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.519
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.481
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.446
-    },
-    {
-     "texte": "Cremonese gagne",
-     "chance": 0.416
-    },
-    {
-     "texte": "Ascoli gagne",
-     "chance": 0.279
-    }
-   ],
-   "score": "1-1"
-  },
-  {
-   "championnat": "Serie B",
-   "div": "I2",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T14:00:00+00:00",
-   "domicile": "Sudtirol",
-   "exterieur": "Carrarese",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "D",
-      "N",
-      "V",
-      "V",
-      "V"
-     ],
-     "marques": 0.9,
-     "encaisses": 0.9,
-     "tirs_cadres": 3.8,
-     "points_match": 1.6
-    },
-    "exterieur": {
-     "forme": [
-      "V",
-      "V",
-      "V",
-      "N",
-      "N"
-     ],
-     "marques": 1.1,
-     "encaisses": 1.5,
-     "tirs_cadres": 3.9,
-     "points_match": 1.5
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.791
-    },
-    {
-     "texte": "Sudtirol marque",
-     "chance": 0.718
-    },
-    {
-     "texte": "Sudtirol ne perd pas",
-     "chance": 0.681
-    },
-    {
-     "texte": "Carrarese marque",
-     "chance": 0.681
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.686
-    },
-    {
-     "texte": "Carrarese ne perd pas",
-     "chance": 0.655
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.634
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.596
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.512
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.488
-    },
-    {
-     "texte": "Plus de 2,5 buts",
+     "texte": "Sheffield United gagne",
      "chance": 0.404
     },
     {
-     "texte": "Sudtirol gagne",
-     "chance": 0.345
-    },
-    {
-     "texte": "Carrarese gagne",
-     "chance": 0.319
+     "texte": "Burnley gagne",
+     "chance": 0.336
     }
    ],
-   "score": "0-3"
-  },
-  {
-   "championnat": "Serie B",
-   "div": "I2",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T14:00:00+00:00",
-   "domicile": "Virtus Entella",
-   "exterieur": "Benevento",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "D",
-      "N",
-      "D",
-      "D",
-      "D"
-     ],
-     "marques": 1.1,
-     "encaisses": 1.2,
-     "tirs_cadres": 3.4,
-     "points_match": 0.8
-    },
-    "exterieur": {
-     "forme": [
-      "D",
-      "D",
-      "V",
-      "N",
-      "V"
-     ],
-     "marques": 0.9,
-     "encaisses": 1.5,
-     "tirs_cadres": 4.5,
-     "points_match": 1.4
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.76
-    },
-    {
-     "texte": "Benevento marque",
-     "chance": 0.751
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.711
-    },
-    {
-     "texte": "Virtus Entella marque",
-     "chance": 0.685
-    },
-    {
-     "texte": "Benevento ne perd pas",
-     "chance": 0.687
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.674
-    },
-    {
-     "texte": "Virtus Entella ne perd pas",
-     "chance": 0.59
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.536
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.52
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.48
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.464
-    },
-    {
-     "texte": "Benevento gagne",
-     "chance": 0.41
-    },
-    {
-     "texte": "Virtus Entella gagne",
-     "chance": 0.313
-    }
-   ],
-   "score": "1-0"
-  },
-  {
-   "championnat": "Serie B",
-   "div": "I2",
-   "date": "2026-12-27",
-   "coup_d_envoi": "2026-12-27T16:15:00+00:00",
-   "domicile": "Cesena",
-   "exterieur": "Pisa",
-   "equipes": {
-    "domicile": {
-     "forme": [
-      "N",
-      "D",
-      "D",
-      "D",
-      "D"
-     ],
-     "marques": 1.4,
-     "encaisses": 1.3,
-     "tirs_cadres": 4.3,
-     "points_match": 1.2
-    },
-    "exterieur": {
-     "forme": [
-      "D",
-      "V",
-      "D",
-      "N",
-      "D"
-     ],
-     "marques": 0.9,
-     "encaisses": 1.8,
-     "tirs_cadres": 5.1,
-     "points_match": 1.3
-    }
-   },
-   "pronostic": null,
-   "marches": [
-    {
-     "texte": "Cesena marque",
-     "chance": 0.78
-    },
-    {
-     "texte": "Plus de 1,5 but",
-     "chance": 0.77
-    },
-    {
-     "texte": "Pisa marque",
-     "chance": 0.741
-    },
-    {
-     "texte": "Moins de 3,5 buts",
-     "chance": 0.712
-    },
-    {
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.711
-    },
-    {
-     "texte": "Cesena ne perd pas",
-     "chance": 0.673
-    },
-    {
-     "texte": "Pisa ne perd pas",
-     "chance": 0.619
-    },
-    {
-     "texte": "Les deux équipes marquent",
-     "chance": 0.578
-    },
-    {
-     "texte": "Plus de 2,5 buts",
-     "chance": 0.519
-    },
-    {
-     "texte": "Moins de 2,5 buts",
-     "chance": 0.481
-    },
-    {
-     "texte": "Une équipe ne marque pas",
-     "chance": 0.422
-    },
-    {
-     "texte": "Cesena gagne",
-     "chance": 0.381
-    },
-    {
-     "texte": "Pisa gagne",
-     "chance": 0.327
-    }
-   ],
-   "score": "2-0"
+   "cotes": null
   }
  ]
 }
