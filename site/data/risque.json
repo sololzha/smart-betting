@@ -42,6 +42,46 @@
   },
   {
    "date": "2026-12-29",
+   "genre": "melange",
+   "cote": 2.1,
+   "chance": 0.451,
+   "publie_le": "2026-12-28",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2026-12-29",
+     "div": "E1",
+     "championnat": "Championship",
+     "domicile": "Burnley",
+     "exterieur": "Lincoln",
+     "coup_d_envoi": "2026-12-29T19:45:00+00:00",
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.756,
+     "cote": 1.26,
+     "estimee": true,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2026-12-29",
+     "div": "E0",
+     "championnat": "Premier League",
+     "domicile": "Everton",
+     "exterieur": "Man City",
+     "coup_d_envoi": "2026-12-29T20:15:00+00:00",
+     "marche": "2",
+     "texte": "Man City gagne",
+     "chance": 0.597,
+     "cote": 1.67,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
    "genre": "vainqueurs",
    "cote": 2.08,
    "chance": 0.424,
@@ -74,6 +114,46 @@
      "texte": "Norwich gagne",
      "chance": 0.615,
      "cote": 1.51,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "genre": "melange",
+   "cote": 2.06,
+   "chance": 0.426,
+   "publie_le": "2026-12-28",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2026-12-30",
+     "div": "P1",
+     "championnat": "Primeira Liga",
+     "domicile": "Estoril",
+     "exterieur": "Alverca",
+     "coup_d_envoi": "2026-12-30T20:15:00+00:00",
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.748,
+     "cote": 1.25,
+     "estimee": true,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2026-12-30",
+     "div": "E0",
+     "championnat": "Premier League",
+     "domicile": "Man United",
+     "exterieur": "Sunderland",
+     "coup_d_envoi": "2026-12-30T19:30:00+00:00",
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.57,
+     "cote": 1.65,
      "estimee": false,
      "score": null,
      "juste": null
