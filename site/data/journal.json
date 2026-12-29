@@ -473,8 +473,8 @@
   ],
   "risque": "Nacional est en forme : 2,0 points par match sur les 5 derniers",
   "publie_le": "2026-12-24",
-  "score": null,
-  "juste": null,
+  "score": "3-1",
+  "juste": true,
   "cote": 1.09
  },
  {
@@ -493,8 +493,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-24",
-  "score": null,
-  "juste": null,
+  "score": "0-2",
+  "juste": true,
   "cote": 1.14
  },
  {
@@ -1031,6 +1031,385 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-28",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Stockport",
+  "exterieur": "Burton",
+  "marche": "1X",
+  "texte": "Stockport ne perd pas",
+  "confiance": 0.892,
+  "niveau": "sûr",
+  "raisons": [
+   "Stockport a un niveau nettement supérieur sur la durée",
+   "Stockport prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Liverpool",
+  "exterieur": "Coventry",
+  "marche": "1X",
+  "texte": "Liverpool ne perd pas",
+  "confiance": 0.876,
+  "niveau": "sûr",
+  "raisons": [
+   "Liverpool a un niveau nettement supérieur sur la durée",
+   "Coventry ne prend que 0,8 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.05
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Brentford",
+  "exterieur": "Crystal Palace",
+  "marche": "1X",
+  "texte": "Brentford ne perd pas",
+  "confiance": 0.844,
+  "niveau": "sûr",
+  "raisons": [
+   "Brentford a un niveau nettement supérieur sur la durée",
+   "Crystal Palace encaisse 2,1 buts par match à l’extérieur"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.17
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Roma",
+  "exterieur": "Frosinone",
+  "marche": "1X",
+  "texte": "Roma ne perd pas",
+  "confiance": 0.819,
+  "niveau": "sûr",
+  "raisons": [
+   "Roma a un niveau supérieur sur la durée",
+   "Frosinone encaisse 1,6 but par match à l’extérieur"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.11
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Ligue 1",
+  "div": "F1",
+  "domicile": "Toulouse",
+  "exterieur": "Angers",
+  "marche": "1X",
+  "texte": "Toulouse ne perd pas",
+  "confiance": 0.819,
+  "niveau": "sûr",
+  "raisons": [
+   "Toulouse a un niveau nettement supérieur sur la durée",
+   "Angers ne prend que 0,6 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.12
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Ligue 1",
+  "div": "F1",
+  "domicile": "Lorient",
+  "exterieur": "Auxerre",
+  "marche": "1X",
+  "texte": "Lorient ne perd pas",
+  "confiance": 0.81,
+  "niveau": "sûr",
+  "raisons": [
+   "Lorient a un niveau supérieur sur la durée",
+   "Lorient prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.18
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Brighton",
+  "exterieur": "Man United",
+  "marche": "1X",
+  "texte": "Brighton ne perd pas",
+  "confiance": 0.799,
+  "niveau": "solide",
+  "raisons": [
+   "Brighton a un niveau supérieur sur la durée",
+   "Brighton prend 2,2 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.2
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Ligue 2",
+  "div": "F2",
+  "domicile": "Montpellier",
+  "exterieur": "Guingamp",
+  "marche": "1X",
+  "texte": "Montpellier ne perd pas",
+  "confiance": 0.786,
+  "niveau": "solide",
+  "raisons": [
+   "Montpellier a un niveau supérieur sur la durée"
+  ],
+  "risque": "Montpellier traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.25
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Arsenal",
+  "exterieur": "Ipswich",
+  "marche": "1",
+  "texte": "Arsenal gagne",
+  "confiance": 0.783,
+  "niveau": "solide",
+  "raisons": [
+   "Arsenal a un niveau nettement supérieur sur la durée",
+   "Ipswich ne prend que 0,2 point par match sur les 5 derniers"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.19
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Scottish Premiership",
+  "div": "SC0",
+  "domicile": "Motherwell",
+  "exterieur": "St Johnstone",
+  "marche": "1X",
+  "texte": "Motherwell ne perd pas",
+  "confiance": 0.782,
+  "niveau": "solide",
+  "raisons": [
+   "Motherwell a un niveau supérieur sur la durée",
+   "St Johnstone ne prend que 0,8 point par match sur les 5 derniers"
+  ],
+  "risque": "Motherwell traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Ligue 1",
+  "div": "F1",
+  "domicile": "Monaco",
+  "exterieur": "Nice",
+  "marche": "1X",
+  "texte": "Monaco ne perd pas",
+  "confiance": 0.763,
+  "niveau": "solide",
+  "raisons": [
+   "Monaco a un niveau supérieur sur la durée",
+   "Monaco marque 1,8 but par match à domicile"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.28
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "La Liga",
+  "div": "SP1",
+  "domicile": "Espanol",
+  "exterieur": "Barcelona",
+  "marche": "2",
+  "texte": "Barcelona gagne",
+  "confiance": 0.761,
+  "niveau": "solide",
+  "raisons": [
+   "Barcelona a un niveau nettement supérieur sur la durée",
+   "Barcelona prend 3,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Espanol est en forme : 1,8 point par match sur les 5 derniers",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.19
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Fiorentina",
+  "exterieur": "Lazio",
+  "marche": "X2",
+  "texte": "Lazio ne perd pas",
+  "confiance": 0.752,
+  "niveau": "solide",
+  "raisons": [
+   "Lazio a un niveau nettement supérieur sur la durée",
+   "Lazio prend 2,6 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.27
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Sunderland",
+  "exterieur": "Hull",
+  "marche": "U3.5",
+  "texte": "Moins de 3,5 buts",
+  "confiance": 0.752,
+  "niveau": "solide",
+  "raisons": [
+   "Leurs matchs récents donnent 2,5 buts en moyenne",
+   "35 % de leurs 10 derniers matchs ont dépassé 2,5 buts"
+  ],
+  "risque": "Un but très tôt peut changer tout le match",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Nott'm Forest",
+  "exterieur": "Fulham",
+  "marche": "U3.5",
+  "texte": "Moins de 3,5 buts",
+  "confiance": 0.751,
+  "niveau": "solide",
+  "raisons": [
+   "Leurs matchs récents donnent 2,5 buts en moyenne",
+   "40 % de leurs 10 derniers matchs ont dépassé 2,5 buts"
+  ],
+  "risque": "Un but très tôt peut changer tout le match",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "La Liga",
+  "div": "SP1",
+  "domicile": "Vallecano",
+  "exterieur": "Ath Madrid",
+  "marche": "X2",
+  "texte": "Ath Madrid ne perd pas",
+  "confiance": 0.75,
+  "niveau": "solide",
+  "raisons": [
+   "Ath Madrid a un niveau nettement supérieur sur la durée",
+   "Ath Madrid marque 1,7 but par match à l’extérieur"
+  ],
+  "risque": "Vallecano est en forme : 1,8 point par match sur les 5 derniers",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.19
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Scottish Premiership",
+  "div": "SC0",
+  "domicile": "Hearts",
+  "exterieur": "Kilmarnock",
+  "marche": "1",
+  "texte": "Hearts gagne",
+  "confiance": 0.75,
+  "niveau": "solide",
+  "raisons": [
+   "Hearts a un niveau nettement supérieur sur la durée",
+   "Hearts prend 2,4 points par match sur les 5 derniers"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Monza",
+  "exterieur": "Milan",
+  "marche": "X2",
+  "texte": "Milan ne perd pas",
+  "confiance": 0.74,
+  "niveau": "solide",
+  "raisons": [
+   "Milan a un niveau nettement supérieur sur la durée",
+   "Milan prend 2,2 points par match sur les 5 derniers"
+  ],
+  "risque": "Monza est en forme : 2,4 points par match sur les 5 derniers",
+  "publie_le": "2026-12-29",
+  "score": null,
+  "juste": null,
+  "cote": 1.16
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "Primeira Liga",
+  "div": "P1",
+  "domicile": "Sp Lisbon",
+  "exterieur": "Santa Clara",
+  "marche": "1",
+  "texte": "Sp Lisbon gagne",
+  "confiance": 0.707,
+  "niveau": "solide",
+  "raisons": [
+   "Sp Lisbon a un niveau nettement supérieur sur la durée",
+   "Sp Lisbon prend 2,4 points par match sur les 5 derniers"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-29",
   "score": null,
   "juste": null,
   "cote": null
