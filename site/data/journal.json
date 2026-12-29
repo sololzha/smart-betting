@@ -672,8 +672,8 @@
   ],
   "risque": "Hull est en forme : 2,0 points par match sur les 5 derniers",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "0-5",
+  "juste": true,
   "cote": 1.17
  },
  {
@@ -692,8 +692,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "2-2",
+  "juste": true,
   "cote": 1.36
  },
  {
@@ -852,8 +852,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-26",
-  "score": null,
-  "juste": null,
+  "score": "1-1",
+  "juste": true,
   "cote": 1.5
  },
  {
