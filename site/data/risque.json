@@ -46,7 +46,7 @@
    "cote": 2.1,
    "chance": 0.451,
    "publie_le": "2026-12-28",
-   "juste": null,
+   "juste": false,
    "paris": [
     {
      "date": "2026-12-29",
@@ -60,8 +60,8 @@
      "chance": 0.756,
      "cote": 1.26,
      "estimee": true,
-     "score": null,
-     "juste": null
+     "score": "1-0",
+     "juste": false
     },
     {
      "date": "2026-12-29",
@@ -75,8 +75,8 @@
      "chance": 0.597,
      "cote": 1.67,
      "estimee": false,
-     "score": null,
-     "juste": null
+     "score": "0-0",
+     "juste": false
     }
    ]
   },
@@ -86,7 +86,7 @@
    "cote": 2.08,
    "chance": 0.424,
    "publie_le": "2026-12-28",
-   "juste": null,
+   "juste": false,
    "paris": [
     {
      "date": "2026-12-29",
@@ -100,8 +100,8 @@
      "chance": 0.689,
      "cote": 1.38,
      "estimee": false,
-     "score": null,
-     "juste": null
+     "score": "0-6",
+     "juste": false
     },
     {
      "date": "2026-12-29",
@@ -115,8 +115,8 @@
      "chance": 0.615,
      "cote": 1.51,
      "estimee": false,
-     "score": null,
-     "juste": null
+     "score": "1-0",
+     "juste": true
     }
    ]
   },
@@ -199,6 +199,46 @@
      "juste": null
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "genre": "melange",
+   "cote": 2.06,
+   "chance": 0.433,
+   "publie_le": "2026-12-30",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2027-01-01",
+     "div": "E0",
+     "championnat": "Premier League",
+     "domicile": "Leeds",
+     "exterieur": "Everton",
+     "coup_d_envoi": "2027-01-01T20:00:00+00:00",
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.742,
+     "cote": 1.33,
+     "estimee": true,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2027-01-01",
+     "div": "E2",
+     "championnat": "League One",
+     "domicile": "Wycombe",
+     "exterieur": "Leicester",
+     "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.583,
+     "cote": 1.55,
+     "estimee": true,
+     "score": null,
+     "juste": null
+    }
+   ]
   }
  ],
  "test": {
@@ -216,12 +256,17 @@
   }
  },
  "direct": {
-  "vainqueurs": null,
-  "melange": {
+  "vainqueurs": {
    "paris": 1,
+   "justes": 0,
+   "gain": -1.0,
+   "cote": 2.08
+  },
+  "melange": {
+   "paris": 2,
    "justes": 1,
-   "gain": 1.16,
-   "cote": 2.16
+   "gain": 0.16,
+   "cote": 2.13
   }
  }
 }

@@ -513,8 +513,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "0-6",
+  "juste": false,
   "cote": 1.08
  },
  {
@@ -533,8 +533,8 @@
   ],
   "risque": "Bolton est en forme : 2,4 points par match sur les 5 derniers",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "3-2",
+  "juste": true,
   "cote": 1.1
  },
  {
@@ -553,8 +553,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "1-0",
+  "juste": true,
   "cote": 1.14
  },
  {
@@ -573,8 +573,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "1-2",
+  "juste": false,
   "cote": 1.13
  },
  {
@@ -593,8 +593,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "0-0",
+  "juste": true,
   "cote": 1.18
  },
  {
@@ -613,8 +613,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "2-1",
+  "juste": false,
   "cote": 1.18
  },
  {
@@ -632,8 +632,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "0-0",
+  "juste": true,
   "cote": 1.12
  },
  {
@@ -652,8 +652,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-25",
-  "score": null,
-  "juste": null,
+  "score": "1-3",
+  "juste": true,
   "cote": 1.15
  },
  {
@@ -832,8 +832,8 @@
   ],
   "risque": "Sp Lisbon est en forme : 2,4 points par match sur les 5 derniers",
   "publie_le": "2026-12-26",
-  "score": null,
-  "juste": null,
+  "score": "3-1",
+  "juste": true,
   "cote": 1.19
  },
  {
@@ -892,8 +892,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-27",
-  "score": null,
-  "juste": null,
+  "score": "0-3",
+  "juste": true,
   "cote": 1.27
  },
  {
@@ -993,7 +993,7 @@
   "publie_le": "2026-12-28",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.29
  },
  {
   "date": "2027-01-01",
@@ -1053,7 +1053,7 @@
   "publie_le": "2026-12-29",
   "score": null,
   "juste": null,
-  "cote": null
+  "cote": 1.03
  },
  {
   "date": "2027-01-02",
@@ -1413,5 +1413,204 @@
   "score": null,
   "juste": null,
   "cote": null
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Man City",
+  "exterieur": "Tottenham",
+  "marche": "1X",
+  "texte": "Man City ne perd pas",
+  "confiance": 0.853,
+  "niveau": "sûr",
+  "raisons": [
+   "Man City a un niveau nettement supérieur sur la durée",
+   "Man City marque 2,2 buts par match à domicile"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.2
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "Ligue 1",
+  "div": "F1",
+  "domicile": "Paris FC",
+  "exterieur": "Le Havre",
+  "marche": "1X",
+  "texte": "Paris FC ne perd pas",
+  "confiance": 0.843,
+  "niveau": "sûr",
+  "raisons": [
+   "Paris FC a un niveau nettement supérieur sur la durée",
+   "Le Havre encaisse 1,7 but par match à l’extérieur"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.07
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "La Liga",
+  "div": "SP1",
+  "domicile": "Real Madrid",
+  "exterieur": "Getafe",
+  "marche": "1",
+  "texte": "Real Madrid gagne",
+  "confiance": 0.841,
+  "niveau": "sûr",
+  "raisons": [
+   "Real Madrid a un niveau nettement supérieur sur la durée",
+   "Real Madrid prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.08
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "Primeira Liga",
+  "div": "P1",
+  "domicile": "Guimaraes",
+  "exterieur": "Rio Ave",
+  "marche": "1X",
+  "texte": "Guimaraes ne perd pas",
+  "confiance": 0.83,
+  "niveau": "sûr",
+  "raisons": [
+   "Guimaraes a un niveau supérieur sur la durée"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.11
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Inter",
+  "exterieur": "Sassuolo",
+  "marche": "1",
+  "texte": "Inter gagne",
+  "confiance": 0.828,
+  "niveau": "sûr",
+  "raisons": [
+   "Inter a un niveau nettement supérieur sur la durée",
+   "Sassuolo encaisse 1,7 but par match à l’extérieur"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.21
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "La Liga 2",
+  "div": "SP2",
+  "domicile": "Oviedo",
+  "exterieur": "Castellon",
+  "marche": "X2",
+  "texte": "Castellon ne perd pas",
+  "confiance": 0.803,
+  "niveau": "sûr",
+  "raisons": [
+   "Castellon a un niveau nettement supérieur sur la durée",
+   "Castellon prend 2,6 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.21
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Parma",
+  "exterieur": "Napoli",
+  "marche": "X2",
+  "texte": "Napoli ne perd pas",
+  "confiance": 0.796,
+  "niveau": "solide",
+  "raisons": [
+   "Napoli a un niveau nettement supérieur sur la durée",
+   "Parma ne prend que 0,6 point par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.06
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "Ligue 1",
+  "div": "F1",
+  "domicile": "Lens",
+  "exterieur": "Paris SG",
+  "marche": "X2",
+  "texte": "Paris SG ne perd pas",
+  "confiance": 0.76,
+  "niveau": "solide",
+  "raisons": [
+   "Paris SG a un niveau nettement supérieur sur la durée",
+   "Paris SG prend 3,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.19
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Como",
+  "exterieur": "Lecce",
+  "marche": "1",
+  "texte": "Como gagne",
+  "confiance": 0.745,
+  "niveau": "solide",
+  "raisons": [
+   "Como a un niveau nettement supérieur sur la durée",
+   "Como prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Un match nul suffit à faire échouer ce pronostic",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.25
+ },
+ {
+  "date": "2027-01-02",
+  "championnat": "League One",
+  "div": "E2",
+  "domicile": "Plymouth",
+  "exterieur": "Luton",
+  "marche": "X2",
+  "texte": "Luton ne perd pas",
+  "confiance": 0.701,
+  "niveau": "solide",
+  "raisons": [
+   "Luton a un niveau supérieur sur la durée",
+   "Luton prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-30",
+  "score": null,
+  "juste": null,
+  "cote": 1.28
  }
 ]
