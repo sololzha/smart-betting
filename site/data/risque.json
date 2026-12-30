@@ -202,6 +202,46 @@
   },
   {
    "date": "2027-01-01",
+   "genre": "vainqueurs",
+   "cote": 2.01,
+   "chance": 0.435,
+   "publie_le": "2026-12-30",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2027-01-01",
+     "div": "E1",
+     "championnat": "Championship",
+     "domicile": "Middlesbrough",
+     "exterieur": "Preston",
+     "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+     "marche": "1",
+     "texte": "Middlesbrough gagne",
+     "chance": 0.716,
+     "cote": 1.29,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2027-01-01",
+     "div": "E1",
+     "championnat": "Championship",
+     "domicile": "Swansea",
+     "exterieur": "Charlton",
+     "coup_d_envoi": "2027-01-01T15:00:00+00:00",
+     "marche": "1",
+     "texte": "Swansea gagne",
+     "chance": 0.607,
+     "cote": 1.56,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
    "genre": "melange",
    "cote": 2.06,
    "chance": 0.433,
