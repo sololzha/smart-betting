@@ -172,7 +172,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.733
+     "chance": 0.735
     },
     {
      "marche": "1",
@@ -299,7 +299,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.753
+     "chance": 0.763
     },
     {
      "marche": "1",
@@ -357,7 +357,7 @@
    "cotes": {
     "1": 1.29,
     "N": 6.0,
-    "2": 9.0
+    "2": 9.5
    }
   },
   {
@@ -426,7 +426,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.728
+     "chance": 0.73
     },
     {
      "marche": "U3.5",
@@ -553,7 +553,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.732
+     "chance": 0.733
     },
     {
      "marche": "U3.5",
@@ -814,7 +814,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.786
+     "chance": 0.787
     },
     {
      "marche": "O2.5",
@@ -866,8 +866,8 @@
    },
    "cotes": {
     "1": 1.08,
-    "N": 11.0,
-    "2": 21.0
+    "N": 12.0,
+    "2": 23.0
    }
   },
   {
@@ -936,7 +936,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.719
+     "chance": 0.708
     },
     {
      "marche": "U3.5",
@@ -1065,7 +1065,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.721
+     "chance": 0.728
     },
     {
      "marche": "U3.5",
@@ -1199,7 +1199,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.69
+     "chance": 0.697
     },
     {
      "marche": "2",
@@ -1328,7 +1328,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.709
+     "chance": 0.714
     },
     {
      "marche": "EXT_MARQUE",
@@ -1383,7 +1383,7 @@
     "N": 3.55,
     "2": 4.6,
     "O2.5": 2.05,
-    "U2.5": 1.77
+    "U2.5": 1.74
    }
   },
   {
@@ -1452,7 +1452,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.827
+     "chance": 0.824
     },
     {
      "marche": "O2.5",
@@ -1583,7 +1583,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.694
+     "chance": 0.682
     },
     {
      "marche": "1",
@@ -1707,7 +1707,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.723
+     "chance": 0.721
     },
     {
      "marche": "U3.5",
@@ -1836,7 +1836,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.832
+     "chance": 0.829
     },
     {
      "marche": "1",
@@ -1894,7 +1894,7 @@
    "cotes": {
     "1": 1.21,
     "N": 6.5,
-    "2": 9.0
+    "2": 9.5
    }
   },
   {
@@ -1963,7 +1963,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.766
+     "chance": 0.76
     },
     {
      "marche": "EXT_MARQUE",
@@ -2019,9 +2019,9 @@
     "btts": 0.547
    },
    "cotes": {
-    "1": 1.77,
+    "1": 1.8,
     "N": 4.2,
-    "2": 4.1
+    "2": 3.9
    }
   },
   {
@@ -2095,7 +2095,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.696
+     "chance": 0.691
     },
     {
      "marche": "EXT_MARQUE",
@@ -2224,7 +2224,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.698
+     "chance": 0.697
     },
     {
      "marche": "EXT_MARQUE",
@@ -2275,7 +2275,7 @@
     "btts": 0.513
    },
    "cotes": {
-    "1": 1.51,
+    "1": 1.5,
     "N": 4.6,
     "2": 6.0,
     "O2.5": 1.61,
@@ -2353,7 +2353,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.671
+     "chance": 0.68
     },
     {
      "marche": "DOM_MARQUE",
@@ -2456,7 +2456,7 @@
      "St Johnstone ne prend que 0,8 point par match sur les 5 derniers"
     ],
     "risque": "Motherwell traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
-    "cote": null
+    "cote": 1.26
    },
    "marches": [
     {
@@ -2477,7 +2477,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.722
+     "chance": 0.72
     },
     {
      "marche": "U3.5",
@@ -2532,7 +2532,13 @@
     "plus25": 0.499,
     "btts": 0.541
    },
-   "cotes": null
+   "cotes": {
+    "1": 1.95,
+    "N": 3.6,
+    "2": 3.55,
+    "O2.5": 1.8,
+    "U2.5": 1.91
+   }
   },
   {
    "championnat": "Ligue 2",
@@ -2604,7 +2610,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.709
+     "chance": 0.696
     },
     {
      "marche": "EXT_MARQUE",
@@ -2728,7 +2734,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.705
+     "chance": 0.717
     },
     {
      "marche": "U3.5",
@@ -2862,7 +2868,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.748
+     "chance": 0.741
     },
     {
      "marche": "U3.5",
@@ -2913,9 +2919,9 @@
     "btts": 0.486
    },
    "cotes": {
-    "1": 1.2,
-    "N": 7.5,
-    "2": 13.0
+    "1": 1.17,
+    "N": 8.0,
+    "2": 14.0
    }
   },
   {
@@ -2989,7 +2995,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.758
+     "chance": 0.778
     },
     {
      "marche": "O2.5",
@@ -3121,7 +3127,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.663
+     "chance": 0.659
     },
     {
      "marche": "X2",
@@ -3219,7 +3225,7 @@
      "Hearts prend 2,4 points par match sur les 5 derniers"
     ],
     "risque": "Un match nul suffit à faire échouer ce pronostic",
-    "cote": null
+    "cote": 1.32
    },
    "marches": [
     {
@@ -3240,7 +3246,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.786
+     "chance": 0.795
     },
     {
      "marche": "1",
@@ -3295,7 +3301,11 @@
     "plus25": 0.647,
     "btts": 0.554
    },
-   "cotes": null
+   "cotes": {
+    "1": 1.32,
+    "N": 5.5,
+    "2": 7.5
+   }
   },
   {
    "championnat": "Serie A",
@@ -3368,7 +3378,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.704
+     "chance": 0.701
     },
     {
      "marche": "DOM_MARQUE",
@@ -3419,9 +3429,9 @@
     "btts": 0.547
    },
    "cotes": {
-    "1": 4.5,
-    "N": 3.75,
-    "2": 1.69,
+    "1": 4.4,
+    "N": 3.65,
+    "2": 1.74,
     "O2.5": 1.74,
     "U2.5": 2.05
    }
@@ -3492,7 +3502,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.76
+     "chance": 0.766
     },
     {
      "marche": "DOM_MARQUE",
@@ -3619,7 +3629,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.742
+     "chance": 0.739
     },
     {
      "marche": "DOM_MARQUE",
@@ -3675,9 +3685,9 @@
     "btts": 0.562
    },
    "cotes": {
-    "1": 3.25,
+    "1": 3.35,
     "N": 3.7,
-    "2": 2.0,
+    "2": 1.95,
     "O2.5": 1.59,
     "U2.5": 2.35
    }
@@ -3748,7 +3758,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.744
+     "chance": 0.752
     },
     {
      "marche": "DOM_MARQUE",
@@ -4004,7 +4014,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.724
+     "chance": 0.715
     },
     {
      "marche": "U3.5",
@@ -4060,9 +4070,9 @@
     "btts": 0.581
    },
    "cotes": {
-    "1": 3.35,
-    "N": 3.5,
-    "2": 2.05,
+    "1": 3.2,
+    "N": 3.6,
+    "2": 2.1,
     "O2.5": 1.69,
     "U2.5": 2.05
    }
@@ -4133,7 +4143,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.756
+     "chance": 0.763
     },
     {
      "marche": "1",
@@ -4189,9 +4199,9 @@
     "btts": 0.537
    },
    "cotes": {
-    "1": 1.26,
-    "N": 6.5,
-    "2": 10.0
+    "1": 1.24,
+    "N": 7.0,
+    "2": 10.5
    }
   },
   {
@@ -4264,7 +4274,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.684
+     "chance": 0.68
     },
     {
      "marche": "DOM_MARQUE",
@@ -4388,7 +4398,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.778
+     "chance": 0.775
     },
     {
      "marche": "1",
@@ -4444,9 +4454,9 @@
     "btts": 0.504
    },
    "cotes": {
-    "1": 1.36,
-    "N": 5.0,
-    "2": 7.5,
+    "1": 1.32,
+    "N": 5.25,
+    "2": 8.5,
     "O2.5": 1.62,
     "U2.5": 2.15
    }
@@ -4506,7 +4516,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.72
+     "chance": 0.718
     },
     {
      "marche": "X2",
@@ -4562,7 +4572,7 @@
     "btts": 0.561
    },
    "cotes": {
-    "1": 3.4,
+    "1": 3.35,
     "N": 3.65,
     "2": 2.1,
     "O2.5": 1.8,
@@ -4624,7 +4634,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.735
+     "chance": 0.726
     },
     {
      "marche": "U3.5",
@@ -4683,8 +4693,8 @@
     "1": 1.77,
     "N": 3.75,
     "2": 4.6,
-    "O2.5": 1.91,
-    "U2.5": 1.87
+    "O2.5": 2.0,
+    "U2.5": 1.77
    }
   },
   {
@@ -4752,7 +4762,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.688
+     "chance": 0.689
     },
     {
      "marche": "X2",
@@ -4855,7 +4865,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.774
+     "chance": 0.778
     },
     {
      "marche": "EXT_MARQUE",
@@ -4916,9 +4926,9 @@
     "btts": 0.648
    },
    "cotes": {
-    "1": 2.0,
+    "1": 1.95,
     "N": 4.2,
-    "2": 3.2
+    "2": 3.25
    }
   },
   {
@@ -4981,7 +4991,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.691
+     "chance": 0.7
     },
     {
      "marche": "X2",
@@ -5163,8 +5173,8 @@
     "1": 2.25,
     "N": 3.4,
     "2": 3.25,
-    "O2.5": 2.1,
-    "U2.5": 1.71
+    "O2.5": 2.05,
+    "U2.5": 1.74
    }
   },
   {
@@ -5225,14 +5235,14 @@
      "chance": 0.721
     },
     {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.705
+    },
+    {
      "marche": "EXT_MARQUE",
      "texte": "Bolton marque",
      "chance": 0.706
-    },
-    {
-     "marche": "MT_O0.5",
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.695
     },
     {
      "marche": "X2",
@@ -5281,8 +5291,8 @@
     "1": 1.95,
     "N": 3.6,
     "2": 3.85,
-    "O2.5": 1.91,
-    "U2.5": 1.87
+    "O2.5": 2.0,
+    "U2.5": 1.8
    }
   },
   {
@@ -5345,7 +5355,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.681
+     "chance": 0.688
     },
     {
      "marche": "1X",
@@ -5463,7 +5473,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.701
+     "chance": 0.705
     },
     {
      "marche": "1X",
@@ -5581,7 +5591,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.669
+     "chance": 0.676
     },
     {
      "marche": "X2",
@@ -5704,7 +5714,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.644
+     "chance": 0.634
     },
     {
      "marche": "1X",
@@ -5817,7 +5827,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.712
+     "chance": 0.698
     },
     {
      "marche": "X2",
@@ -5930,7 +5940,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.734
+     "chance": 0.735
     },
     {
      "marche": "EXT_MARQUE",
@@ -6058,7 +6068,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.654
+     "chance": 0.64
     },
     {
      "marche": "1X",
@@ -6159,13 +6169,13 @@
      "chance": 0.782
     },
     {
-     "marche": "EXT_MARQUE",
-     "texte": "Leicester marque",
-     "chance": 0.732
-    },
-    {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.738
+    },
+    {
+     "marche": "EXT_MARQUE",
+     "texte": "Leicester marque",
      "chance": 0.732
     },
     {
@@ -6289,7 +6299,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.701
+     "chance": 0.709
     },
     {
      "marche": "X2",
@@ -6412,7 +6422,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.651
+     "chance": 0.647
     },
     {
      "marche": "X2",
@@ -6520,7 +6530,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.717
+     "chance": 0.735
     },
     {
      "marche": "U3.5",
@@ -6575,7 +6585,13 @@
     "plus25": 0.569,
     "btts": 0.601
    },
-   "cotes": null
+   "cotes": {
+    "1": 2.95,
+    "N": 3.55,
+    "2": 2.25,
+    "O2.5": 1.62,
+    "U2.5": 2.15
+   }
   },
   {
    "championnat": "La Liga 2",
@@ -6632,7 +6648,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.717
+     "chance": 0.706
     },
     {
      "marche": "U3.5",
@@ -6884,7 +6900,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.691
+     "chance": 0.687
     },
     {
      "marche": "EXT_MARQUE",
@@ -6938,8 +6954,8 @@
     "1": 1.91,
     "N": 3.5,
     "2": 4.2,
-    "O2.5": 2.05,
-    "U2.5": 1.77
+    "O2.5": 2.0,
+    "U2.5": 1.83
    }
   },
   {
@@ -7002,7 +7018,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.7
+     "chance": 0.699
     },
     {
      "marche": "EXT_MARQUE",
@@ -7247,14 +7263,14 @@
      "chance": 0.712
     },
     {
-     "marche": "MT_O0.5",
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.714
-    },
-    {
      "marche": "1X",
      "texte": "Falkirk ne perd pas",
      "chance": 0.696
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.703
     },
     {
      "marche": "X2",
@@ -7299,7 +7315,13 @@
     "plus25": 0.516,
     "btts": 0.548
    },
-   "cotes": null
+   "cotes": {
+    "1": 3.0,
+    "N": 3.45,
+    "2": 2.2,
+    "O2.5": 1.74,
+    "U2.5": 2.0
+   }
   },
   {
    "championnat": "La Liga",
@@ -7349,14 +7371,14 @@
      "chance": 0.77
     },
     {
-     "marche": "MT_O0.5",
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.713
-    },
-    {
      "marche": "EXT_MARQUE",
      "texte": "Valencia marque",
      "chance": 0.708
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.709
     },
     {
      "marche": "1X",
@@ -7479,7 +7501,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.664
+     "chance": 0.654
     },
     {
      "marche": "EXT_MARQUE",
@@ -7530,9 +7552,9 @@
     "btts": 0.5
    },
    "cotes": {
-    "1": 1.91,
-    "N": 3.55,
-    "2": 3.85,
+    "1": 1.87,
+    "N": 3.5,
+    "2": 3.9,
     "O2.5": 2.1,
     "U2.5": 1.65
    }
@@ -7587,7 +7609,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.716
+     "chance": 0.715
     },
     {
      "marche": "DOM_MARQUE",
@@ -7648,9 +7670,9 @@
     "btts": 0.57
    },
    "cotes": {
-    "1": 2.65,
-    "N": 3.7,
-    "2": 2.55,
+    "1": 2.7,
+    "N": 3.6,
+    "2": 2.5,
     "O2.5": 1.67,
     "U2.5": 2.2
    }
@@ -7710,7 +7732,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.738
+     "chance": 0.745
     },
     {
      "marche": "1X",
@@ -7769,8 +7791,8 @@
     "1": 2.3,
     "N": 3.7,
     "2": 2.9,
-    "O2.5": 1.62,
-    "U2.5": 2.3
+    "O2.5": 1.61,
+    "U2.5": 2.35
    }
   },
   {
@@ -7828,7 +7850,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.728
+     "chance": 0.725
     },
     {
      "marche": "U3.5",
@@ -7951,7 +7973,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.686
+     "chance": 0.683
     },
     {
      "marche": "1X",
@@ -8002,9 +8024,9 @@
     "btts": 0.542
    },
    "cotes": {
-    "1": 1.91,
+    "1": 1.87,
     "N": 3.55,
-    "2": 3.8,
+    "2": 4.0,
     "O2.5": 2.0,
     "U2.5": 1.74
    }
@@ -8064,7 +8086,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.688
+     "chance": 0.687
     },
     {
      "marche": "X2",
@@ -8305,7 +8327,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.692
+     "chance": 0.699
     },
     {
      "marche": "EXT_MARQUE",
@@ -8356,9 +8378,9 @@
     "btts": 0.52
    },
    "cotes": {
-    "1": 2.35,
+    "1": 2.45,
     "N": 3.4,
-    "2": 2.85,
+    "2": 2.7,
     "O2.5": 1.83,
     "U2.5": 1.87
    }
@@ -8536,7 +8558,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.715
+     "chance": 0.718
     },
     {
      "marche": "U3.5",
@@ -8592,11 +8614,11 @@
     "btts": 0.541
    },
    "cotes": {
-    "1": 2.55,
-    "N": 3.6,
-    "2": 2.5,
-    "O2.5": 1.57,
-    "U2.5": 2.25
+    "1": 2.6,
+    "N": 3.35,
+    "2": 2.6,
+    "O2.5": 1.61,
+    "U2.5": 2.15
    }
   },
   {
@@ -8665,7 +8687,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.724
+     "chance": 0.728
     },
     {
      "marche": "EXT_MARQUE",
@@ -8778,7 +8800,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.767
+     "chance": 0.757
     },
     {
      "marche": "DOM_MARQUE",
@@ -8906,7 +8928,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.7
+     "chance": 0.686
     },
     {
      "marche": "1X",
@@ -8957,8 +8979,8 @@
     "btts": 0.536
    },
    "cotes": {
-    "1": 2.5,
-    "N": 3.3,
+    "1": 2.6,
+    "N": 3.2,
     "2": 2.7,
     "O2.5": 1.91,
     "U2.5": 1.8
@@ -9014,7 +9036,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.813
+     "chance": 0.818
     },
     {
      "marche": "1X",
@@ -9074,7 +9096,11 @@
     "plus25": 0.684,
     "btts": 0.607
    },
-   "cotes": null
+   "cotes": {
+    "1": 1.77,
+    "N": 3.9,
+    "2": 4.1
+   }
   },
   {
    "championnat": "La Liga",
@@ -9131,7 +9157,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.747
+     "chance": 0.752
     },
     {
      "marche": "EXT_MARQUE",
@@ -9188,10 +9214,10 @@
    },
    "cotes": {
     "1": 1.91,
-    "N": 3.8,
-    "2": 3.65,
-    "O2.5": 1.59,
-    "U2.5": 2.3
+    "N": 3.85,
+    "2": 3.7,
+    "O2.5": 1.61,
+    "U2.5": 2.35
    }
   },
   {
@@ -9242,14 +9268,14 @@
      "chance": 0.821
     },
     {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.762
+    },
+    {
      "marche": "1X",
      "texte": "Cordoba ne perd pas",
      "chance": 0.767
-    },
-    {
-     "marche": "MT_O0.5",
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.751
     },
     {
      "marche": "EXT_MARQUE",
@@ -9306,10 +9332,10 @@
    },
    "cotes": {
     "1": 1.87,
-    "N": 3.7,
-    "2": 3.6,
-    "O2.5": 1.51,
-    "U2.5": 2.3
+    "N": 3.8,
+    "2": 3.65,
+    "O2.5": 1.53,
+    "U2.5": 2.35
    }
   },
   {
@@ -9360,14 +9386,14 @@
      "chance": 0.831
     },
     {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.769
+    },
+    {
      "marche": "1X",
      "texte": "Chelsea ne perd pas",
      "chance": 0.767
-    },
-    {
-     "marche": "MT_O0.5",
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.761
     },
     {
      "marche": "EXT_MARQUE",
@@ -9423,9 +9449,9 @@
     "btts": 0.591
    },
    "cotes": {
-    "1": 1.77,
+    "1": 1.74,
     "N": 4.1,
-    "2": 4.0
+    "2": 4.1
    }
   },
   {
@@ -9476,14 +9502,14 @@
      "chance": 0.792
     },
     {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.738
+    },
+    {
      "marche": "DOM_MARQUE",
      "texte": "Udinese marque",
      "chance": 0.723
-    },
-    {
-     "marche": "MT_O0.5",
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.717
     },
     {
      "marche": "X2",
@@ -9594,14 +9620,14 @@
      "chance": 0.778
     },
     {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.732
+    },
+    {
      "marche": "EXT_MARQUE",
      "texte": "Aberdeen marque",
      "chance": 0.726
-    },
-    {
-     "marche": "MT_O0.5",
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.721
     },
     {
      "marche": "1X",
@@ -9656,7 +9682,13 @@
     "plus25": 0.535,
     "btts": 0.573
    },
-   "cotes": null
+   "cotes": {
+    "1": 2.35,
+    "N": 3.35,
+    "2": 2.75,
+    "O2.5": 1.69,
+    "U2.5": 2.0
+   }
   },
   {
    "championnat": "La Liga 2",
@@ -9716,14 +9748,14 @@
      "chance": 0.71
     },
     {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.69
+    },
+    {
      "marche": "X2",
      "texte": "Albacete ne perd pas",
      "chance": 0.697
-    },
-    {
-     "marche": "MT_O0.5",
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.682
     },
     {
      "marche": "1X",
@@ -9831,7 +9863,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.709
+     "chance": 0.707
     },
     {
      "marche": "U3.5",
@@ -9949,7 +9981,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.731
+     "chance": 0.72
     },
     {
      "marche": "EXT_MARQUE",
@@ -10067,7 +10099,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.712
+     "chance": 0.716
     },
     {
      "marche": "U3.5",
@@ -10185,7 +10217,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.752
+     "chance": 0.761
     },
     {
      "marche": "X2",
@@ -10306,7 +10338,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.672
+     "chance": 0.667
     },
     {
      "marche": "EXT_MARQUE",
@@ -10412,14 +10444,14 @@
      "chance": 0.775
     },
     {
-     "marche": "MT_O0.5",
-     "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.734
-    },
-    {
      "marche": "DOM_MARQUE",
      "texte": "Bologna marque",
      "chance": 0.742
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.731
     },
     {
      "marche": "U3.5",
@@ -10475,11 +10507,11 @@
     "btts": 0.549
    },
    "cotes": {
-    "1": 3.7,
-    "N": 3.2,
-    "2": 1.95,
-    "O2.5": 2.1,
-    "U2.5": 1.69
+    "1": 3.8,
+    "N": 3.25,
+    "2": 1.91,
+    "O2.5": 2.05,
+    "U2.5": 1.71
    }
   },
   {
@@ -10547,7 +10579,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.687
+     "chance": 0.678
     },
     {
      "marche": "X2",
@@ -10660,7 +10692,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.659
+     "chance": 0.656
     },
     {
      "marche": "EXT_MARQUE",
@@ -10783,7 +10815,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.676
+     "chance": 0.677
     },
     {
      "marche": "X2",
@@ -10890,7 +10922,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.7
+     "chance": 0.692
     },
     {
      "marche": "DOM_MARQUE",
@@ -11008,7 +11040,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.679
+     "chance": 0.681
     },
     {
      "marche": "X2",
@@ -11121,7 +11153,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.734
+     "chance": 0.737
     },
     {
      "marche": "EXT_MARQUE",
@@ -11239,7 +11271,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.721
+     "chance": 0.712
     },
     {
      "marche": "U3.5",
@@ -11342,7 +11374,7 @@
     {
      "marche": "DOM_MARQUE",
      "texte": "Estoril marque",
-     "chance": 0.791
+     "chance": 0.792
     },
     {
      "marche": "O1.5",
@@ -11357,7 +11389,7 @@
     {
      "marche": "1X",
      "texte": "Estoril ne perd pas",
-     "chance": 0.715
+     "chance": 0.716
     },
     {
      "marche": "EXT_MARQUE",
@@ -11367,7 +11399,7 @@
     {
      "marche": "MT_O0.5",
      "texte": "Au moins 1 but en 1re mi-temps",
-     "chance": 0.7
+     "chance": 0.704
     },
     {
      "marche": "X2",
@@ -11402,17 +11434,23 @@
     {
      "marche": "2",
      "texte": "Maritimo gagne",
-     "chance": 0.285
+     "chance": 0.284
     }
    ],
    "forces": {
     "dom": 0.434,
-    "ext": 0.285,
+    "ext": 0.284,
     "plus15": 0.744,
     "plus25": 0.505,
     "btts": 0.546
    },
-   "cotes": null
+   "cotes": {
+    "1": 2.05,
+    "N": 3.5,
+    "2": 3.2,
+    "O2.5": 1.8,
+    "U2.5": 1.87
+   }
   }
  ]
 }
