@@ -126,7 +126,7 @@
    "cote": 2.06,
    "chance": 0.426,
    "publie_le": "2026-12-28",
-   "juste": null,
+   "juste": false,
    "paris": [
     {
      "date": "2026-12-30",
@@ -140,8 +140,8 @@
      "chance": 0.748,
      "cote": 1.25,
      "estimee": true,
-     "score": null,
-     "juste": null
+     "score": "1-1",
+     "juste": true
     },
     {
      "date": "2026-12-30",
@@ -155,8 +155,8 @@
      "chance": 0.57,
      "cote": 1.65,
      "estimee": false,
-     "score": null,
-     "juste": null
+     "score": "2-0",
+     "juste": false
     }
    ]
   },
@@ -166,7 +166,7 @@
    "cote": 2.13,
    "chance": 0.418,
    "publie_le": "2026-12-28",
-   "juste": null,
+   "juste": true,
    "paris": [
     {
      "date": "2026-12-30",
@@ -180,8 +180,8 @@
      "chance": 0.662,
      "cote": 1.43,
      "estimee": false,
-     "score": null,
-     "juste": null
+     "score": "1-2",
+     "juste": true
     },
     {
      "date": "2026-12-30",
@@ -195,8 +195,8 @@
      "chance": 0.632,
      "cote": 1.49,
      "estimee": false,
-     "score": null,
-     "juste": null
+     "score": "1-2",
+     "juste": true
     }
    ]
   },
@@ -279,6 +279,46 @@
      "juste": null
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "genre": "vainqueurs",
+   "cote": 2.04,
+   "chance": 0.449,
+   "publie_le": "2026-12-31",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2027-01-02",
+     "div": "E0",
+     "championnat": "Premier League",
+     "domicile": "Liverpool",
+     "exterieur": "Coventry",
+     "coup_d_envoi": "2027-01-02T15:00:00+00:00",
+     "marche": "1",
+     "texte": "Liverpool gagne",
+     "chance": 0.733,
+     "cote": 1.26,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2027-01-02",
+     "div": "E0",
+     "championnat": "Premier League",
+     "domicile": "Brentford",
+     "exterieur": "Crystal Palace",
+     "coup_d_envoi": "2027-01-02T15:00:00+00:00",
+     "marche": "1",
+     "texte": "Brentford gagne",
+     "chance": 0.612,
+     "cote": 1.62,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
   }
  ],
  "test": {
@@ -297,16 +337,16 @@
  },
  "direct": {
   "vainqueurs": {
-   "paris": 1,
-   "justes": 0,
-   "gain": -1.0,
-   "cote": 2.08
-  },
-  "melange": {
    "paris": 2,
    "justes": 1,
-   "gain": 0.16,
-   "cote": 2.13
+   "gain": 0.13,
+   "cote": 2.105
+  },
+  "melange": {
+   "paris": 3,
+   "justes": 1,
+   "gain": -0.84,
+   "cote": 2.107
   }
  }
 }

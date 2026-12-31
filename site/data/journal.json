@@ -712,8 +712,8 @@
   ],
   "risque": "Un match nul suffit à faire échouer ce pronostic",
   "publie_le": "2026-12-26",
-  "score": null,
-  "juste": null,
+  "score": "3-0",
+  "juste": true,
   "cote": 1.14
  },
  {
@@ -732,8 +732,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-26",
-  "score": null,
-  "juste": null,
+  "score": "1-2",
+  "juste": true,
   "cote": 1.11
  },
  {
@@ -752,8 +752,8 @@
   ],
   "risque": "Hearts encaisse 1,6 but par match à l’extérieur",
   "publie_le": "2026-12-26",
-  "score": null,
-  "juste": null,
+  "score": "0-0",
+  "juste": true,
   "cote": 1.17
  },
  {
@@ -772,8 +772,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-26",
-  "score": null,
-  "juste": null,
+  "score": "1-2",
+  "juste": true,
   "cote": 1.15
  },
  {
@@ -792,8 +792,8 @@
   ],
   "risque": "Man United traverse une mauvaise passe : 0,6 point par match sur les 5 derniers",
   "publie_le": "2026-12-26",
-  "score": null,
-  "juste": null,
+  "score": "2-0",
+  "juste": true,
   "cote": 1.16
  },
  {
@@ -812,8 +812,8 @@
   ],
   "risque": "Bournemouth traverse une mauvaise passe : 1,0 point par match sur les 5 derniers",
   "publie_le": "2026-12-26",
-  "score": null,
-  "juste": null,
+  "score": "0-2",
+  "juste": true,
   "cote": 1.28
  },
  {
@@ -872,8 +872,8 @@
   ],
   "risque": "Chelsea encaisse 1,8 but par match à l’extérieur",
   "publie_le": "2026-12-26",
-  "score": null,
-  "juste": null,
+  "score": "0-4",
+  "juste": true,
   "cote": 1.21
  },
  {
@@ -1612,5 +1612,44 @@
   "score": null,
   "juste": null,
   "cote": 1.28
+ },
+ {
+  "date": "2027-01-04",
+  "championnat": "Ligue 2",
+  "div": "F2",
+  "domicile": "Reims",
+  "exterieur": "Laval",
+  "marche": "1X",
+  "texte": "Reims ne perd pas",
+  "confiance": 0.83,
+  "niveau": "sûr",
+  "raisons": [
+   "Reims a un niveau nettement supérieur sur la durée",
+   "Laval encaisse 1,8 but par match à l’extérieur"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-31",
+  "score": null,
+  "juste": null,
+  "cote": 1.2
+ },
+ {
+  "date": "2027-01-03",
+  "championnat": "Ligue 1",
+  "div": "F1",
+  "domicile": "Le Mans",
+  "exterieur": "Lyon",
+  "marche": "X2",
+  "texte": "Lyon ne perd pas",
+  "confiance": 0.707,
+  "niveau": "solide",
+  "raisons": [
+   "Lyon a un niveau supérieur sur la durée"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2026-12-31",
+  "score": null,
+  "juste": null,
+  "cote": 1.25
  }
 ]
