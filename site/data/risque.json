@@ -206,7 +206,7 @@
    "cote": 2.01,
    "chance": 0.435,
    "publie_le": "2026-12-30",
-   "juste": null,
+   "juste": true,
    "paris": [
     {
      "date": "2027-01-01",
@@ -220,8 +220,8 @@
      "chance": 0.716,
      "cote": 1.29,
      "estimee": false,
-     "score": null,
-     "juste": null
+     "score": "7-1",
+     "juste": true
     },
     {
      "date": "2027-01-01",
@@ -235,8 +235,8 @@
      "chance": 0.607,
      "cote": 1.56,
      "estimee": false,
-     "score": null,
-     "juste": null
+     "score": "3-1",
+     "juste": true
     }
    ]
   },
@@ -246,7 +246,7 @@
    "cote": 2.06,
    "chance": 0.433,
    "publie_le": "2026-12-30",
-   "juste": null,
+   "juste": false,
    "paris": [
     {
      "date": "2027-01-01",
@@ -275,8 +275,8 @@
      "chance": 0.583,
      "cote": 1.55,
      "estimee": true,
-     "score": null,
-     "juste": null
+     "score": "0-2",
+     "juste": false
     }
    ]
   },
@@ -417,16 +417,16 @@
  },
  "direct": {
   "vainqueurs": {
-   "paris": 2,
-   "justes": 1,
-   "gain": 0.13,
-   "cote": 2.105
+   "paris": 3,
+   "justes": 2,
+   "gain": 1.14,
+   "cote": 2.073
   },
   "melange": {
-   "paris": 3,
+   "paris": 4,
    "justes": 1,
-   "gain": -0.84,
-   "cote": 2.107
+   "gain": -1.84,
+   "cote": 2.095
   }
  }
 }

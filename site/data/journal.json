@@ -911,8 +911,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-28",
-  "score": null,
-  "juste": null,
+  "score": "1-0",
+  "juste": true,
   "cote": 1.35
  },
  {
@@ -931,8 +931,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-28",
-  "score": null,
-  "juste": null,
+  "score": "3-1",
+  "juste": true,
   "cote": 1.15
  },
  {
@@ -971,8 +971,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-28",
-  "score": null,
-  "juste": null,
+  "score": "3-0",
+  "juste": true,
   "cote": 1.21
  },
  {
@@ -991,8 +991,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-28",
-  "score": null,
-  "juste": null,
+  "score": "1-1",
+  "juste": true,
   "cote": 1.29
  },
  {
@@ -1011,8 +1011,8 @@
   ],
   "risque": "Un match nul suffit à faire échouer ce pronostic",
   "publie_le": "2026-12-28",
-  "score": null,
-  "juste": null,
+  "score": "7-1",
+  "juste": true,
   "cote": 1.29
  },
  {
@@ -1031,8 +1031,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-28",
-  "score": null,
-  "juste": null,
+  "score": "1-2",
+  "juste": true,
   "cote": 1.18
  },
  {
