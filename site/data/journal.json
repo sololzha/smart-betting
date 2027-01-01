@@ -1651,5 +1651,124 @@
   "score": null,
   "juste": null,
   "cote": 1.25
+ },
+ {
+  "date": "2027-01-05",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Arsenal",
+  "exterieur": "Brentford",
+  "marche": "1X",
+  "texte": "Arsenal ne perd pas",
+  "confiance": 0.857,
+  "niveau": "sûr",
+  "raisons": [
+   "Arsenal a un niveau nettement supérieur sur la durée",
+   "Arsenal prend 2,2 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2027-01-01",
+  "score": null,
+  "juste": null,
+  "cote": 1.14
+ },
+ {
+  "date": "2027-01-05",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Milan",
+  "exterieur": "Fiorentina",
+  "marche": "1X",
+  "texte": "Milan ne perd pas",
+  "confiance": 0.838,
+  "niveau": "sûr",
+  "raisons": [
+   "Milan a un niveau nettement supérieur sur la durée",
+   "Milan prend 2,2 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2027-01-01",
+  "score": null,
+  "juste": null,
+  "cote": 1.19
+ },
+ {
+  "date": "2027-01-05",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Venezia",
+  "exterieur": "Roma",
+  "marche": "X2",
+  "texte": "Roma ne perd pas",
+  "confiance": 0.809,
+  "niveau": "sûr",
+  "raisons": [
+   "Roma a un niveau nettement supérieur sur la durée",
+   "Roma marque 1,9 but par match à l’extérieur"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2027-01-01",
+  "score": null,
+  "juste": null,
+  "cote": 1.1
+ },
+ {
+  "date": "2027-01-05",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Sunderland",
+  "exterieur": "Liverpool",
+  "marche": "X2",
+  "texte": "Liverpool ne perd pas",
+  "confiance": 0.793,
+  "niveau": "solide",
+  "raisons": [
+   "Liverpool a un niveau nettement supérieur sur la durée",
+   "Liverpool marque 1,8 but par match à l’extérieur"
+  ],
+  "risque": "Liverpool encaisse 1,5 but par match à l’extérieur",
+  "publie_le": "2027-01-01",
+  "score": null,
+  "juste": null,
+  "cote": 1.18
+ },
+ {
+  "date": "2027-01-05",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Nott'm Forest",
+  "exterieur": "Hull",
+  "marche": "1X",
+  "texte": "Nott'm Forest ne perd pas",
+  "confiance": 0.791,
+  "niveau": "solide",
+  "raisons": [
+   "L’ensemble des indicateurs va dans ce sens, sans facteur dominant"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2027-01-01",
+  "score": null,
+  "juste": null,
+  "cote": 1.14
+ },
+ {
+  "date": "2027-01-05",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Brighton",
+  "exterieur": "Bournemouth",
+  "marche": "1X",
+  "texte": "Brighton ne perd pas",
+  "confiance": 0.777,
+  "niveau": "solide",
+  "raisons": [
+   "Brighton a un niveau supérieur sur la durée",
+   "Brighton prend 2,2 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2027-01-01",
+  "score": null,
+  "juste": null,
+  "cote": 1.22
  }
 ]

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31",
+ "mis_a_jour": "2027-01-01",
  "dernier_match_connu": "2026-12-30",
  "bilan": {
   "regles": 45,
@@ -31,6 +31,20 @@
     {
      "domicile": "Paris FC",
      "exterieur": "Le Havre"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "confiance": 0.718,
+   "matchs": [
+    {
+     "domicile": "Arsenal",
+     "exterieur": "Brentford"
+    },
+    {
+     "domicile": "Milan",
+     "exterieur": "Fiorentina"
     }
    ]
   },
@@ -617,6 +631,135 @@
   {
    "championnat": "Premier League",
    "div": "E0",
+   "date": "2027-01-05",
+   "coup_d_envoi": "2027-01-05T19:30:00+00:00",
+   "domicile": "Arsenal",
+   "exterieur": "Brentford",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "N",
+      "V"
+     ],
+     "marques": 2.2,
+     "encaisses": 0.8,
+     "tirs_cadres": 5.5,
+     "points_match": 2.3
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "V",
+      "D",
+      "N",
+      "V"
+     ],
+     "marques": 1.5,
+     "encaisses": 1.2,
+     "tirs_cadres": 3.9,
+     "points_match": 1.6
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Arsenal ne perd pas",
+    "confiance": 0.857,
+    "niveau": "sûr",
+    "raisons": [
+     "Arsenal a un niveau nettement supérieur sur la durée",
+     "Arsenal prend 2,2 points par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.14
+   },
+   "marches": [
+    {
+     "marche": "DOM_MARQUE",
+     "texte": "Arsenal marque",
+     "chance": 0.883
+    },
+    {
+     "marche": "1X",
+     "texte": "Arsenal ne perd pas",
+     "chance": 0.866
+    },
+    {
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.804
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.739
+    },
+    {
+     "marche": "U3.5",
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.668
+    },
+    {
+     "marche": "1",
+     "texte": "Arsenal gagne",
+     "chance": 0.657
+    },
+    {
+     "marche": "EXT_MARQUE",
+     "texte": "Brentford marque",
+     "chance": 0.605
+    },
+    {
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.559
+    },
+    {
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.536
+    },
+    {
+     "marche": "NO_BTTS",
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.464
+    },
+    {
+     "marche": "U2.5",
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.441
+    },
+    {
+     "marche": "X2",
+     "texte": "Brentford ne perd pas",
+     "chance": 0.343
+    },
+    {
+     "marche": "2",
+     "texte": "Brentford gagne",
+     "chance": 0.134
+    }
+   ],
+   "forces": {
+    "dom": 0.657,
+    "ext": 0.134,
+    "plus15": 0.804,
+    "plus25": 0.559,
+    "btts": 0.536
+   },
+   "cotes": {
+    "1": 1.53,
+    "N": 4.5,
+    "2": 5.5,
+    "O2.5": 1.59,
+    "U2.5": 2.3
+   }
+  },
+  {
+   "championnat": "Premier League",
+   "div": "E0",
    "date": "2027-01-03",
    "coup_d_envoi": "2027-01-03T16:30:00+00:00",
    "domicile": "Man City",
@@ -868,6 +1011,135 @@
     "1": 1.08,
     "N": 12.0,
     "2": 23.0
+   }
+  },
+  {
+   "championnat": "Serie A",
+   "div": "I1",
+   "date": "2027-01-05",
+   "coup_d_envoi": "2027-01-05T19:45:00+00:00",
+   "domicile": "Milan",
+   "exterieur": "Fiorentina",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "V",
+      "V",
+      "N",
+      "N"
+     ],
+     "marques": 1.9,
+     "encaisses": 1.2,
+     "tirs_cadres": 4.6,
+     "points_match": 2.2
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "D"
+     ],
+     "marques": 1.2,
+     "encaisses": 1.7,
+     "tirs_cadres": 5.1,
+     "points_match": 0.8
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Milan ne perd pas",
+    "confiance": 0.838,
+    "niveau": "sûr",
+    "raisons": [
+     "Milan a un niveau nettement supérieur sur la durée",
+     "Milan prend 2,2 points par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.19
+   },
+   "marches": [
+    {
+     "marche": "DOM_MARQUE",
+     "texte": "Milan marque",
+     "chance": 0.88
+    },
+    {
+     "marche": "1X",
+     "texte": "Milan ne perd pas",
+     "chance": 0.863
+    },
+    {
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.801
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.737
+    },
+    {
+     "marche": "U3.5",
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.65
+    },
+    {
+     "marche": "EXT_MARQUE",
+     "texte": "Fiorentina marque",
+     "chance": 0.63
+    },
+    {
+     "marche": "1",
+     "texte": "Milan gagne",
+     "chance": 0.648
+    },
+    {
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.575
+    },
+    {
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.538
+    },
+    {
+     "marche": "NO_BTTS",
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.462
+    },
+    {
+     "marche": "U2.5",
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.425
+    },
+    {
+     "marche": "X2",
+     "texte": "Fiorentina ne perd pas",
+     "chance": 0.352
+    },
+    {
+     "marche": "2",
+     "texte": "Fiorentina gagne",
+     "chance": 0.137
+    }
+   ],
+   "forces": {
+    "dom": 0.648,
+    "ext": 0.137,
+    "plus15": 0.801,
+    "plus25": 0.575,
+    "btts": 0.538
+   },
+   "cotes": {
+    "1": 1.74,
+    "N": 3.8,
+    "2": 3.95,
+    "O2.5": 1.71,
+    "U2.5": 2.05
    }
   },
   {
@@ -1383,7 +1655,7 @@
     "N": 3.55,
     "2": 4.6,
     "O2.5": 2.05,
-    "U2.5": 1.74
+    "U2.5": 1.77
    }
   },
   {
@@ -1898,6 +2170,135 @@
    }
   },
   {
+   "championnat": "Serie A",
+   "div": "I1",
+   "date": "2027-01-05",
+   "coup_d_envoi": "2027-01-05T17:30:00+00:00",
+   "domicile": "Venezia",
+   "exterieur": "Roma",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "D",
+      "N",
+      "V",
+      "N",
+      "D"
+     ],
+     "marques": 1.5,
+     "encaisses": 1.1,
+     "tirs_cadres": 4.4,
+     "points_match": 0.7
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "D",
+      "D"
+     ],
+     "marques": 1.9,
+     "encaisses": 1.2,
+     "tirs_cadres": 5.7,
+     "points_match": 2.1
+    }
+   },
+   "pronostic": {
+    "marche": "X2",
+    "texte": "Roma ne perd pas",
+    "confiance": 0.809,
+    "niveau": "sûr",
+    "raisons": [
+     "Roma a un niveau nettement supérieur sur la durée",
+     "Roma marque 1,9 but par match à l’extérieur"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.1
+   },
+   "marches": [
+    {
+     "marche": "EXT_MARQUE",
+     "texte": "Roma marque",
+     "chance": 0.865
+    },
+    {
+     "marche": "X2",
+     "texte": "Roma ne perd pas",
+     "chance": 0.823
+    },
+    {
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.8
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.748
+    },
+    {
+     "marche": "U3.5",
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.641
+    },
+    {
+     "marche": "DOM_MARQUE",
+     "texte": "Venezia marque",
+     "chance": 0.629
+    },
+    {
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.594
+    },
+    {
+     "marche": "2",
+     "texte": "Roma gagne",
+     "chance": 0.606
+    },
+    {
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.555
+    },
+    {
+     "marche": "NO_BTTS",
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.445
+    },
+    {
+     "marche": "U2.5",
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.406
+    },
+    {
+     "marche": "1X",
+     "texte": "Venezia ne perd pas",
+     "chance": 0.394
+    },
+    {
+     "marche": "1",
+     "texte": "Venezia gagne",
+     "chance": 0.177
+    }
+   ],
+   "forces": {
+    "dom": 0.177,
+    "ext": 0.606,
+    "plus15": 0.8,
+    "plus25": 0.594,
+    "btts": 0.555
+   },
+   "cotes": {
+    "1": 5.5,
+    "N": 4.4,
+    "2": 1.47,
+    "O2.5": 1.56,
+    "U2.5": 2.35
+   }
+  },
+  {
    "championnat": "Premier League",
    "div": "E0",
    "date": "2027-01-02",
@@ -2149,7 +2550,7 @@
     "1": 1.71,
     "N": 3.75,
     "2": 5.0,
-    "O2.5": 2.0,
+    "O2.5": 2.05,
     "U2.5": 1.77
    }
   },
@@ -2541,6 +2942,263 @@
    }
   },
   {
+   "championnat": "Premier League",
+   "div": "E0",
+   "date": "2027-01-05",
+   "coup_d_envoi": "2027-01-05T20:15:00+00:00",
+   "domicile": "Sunderland",
+   "exterieur": "Liverpool",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "N",
+      "N",
+      "V",
+      "D"
+     ],
+     "marques": 1.0,
+     "encaisses": 1.2,
+     "tirs_cadres": 3.0,
+     "points_match": 0.9
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "N",
+      "V",
+      "N",
+      "V"
+     ],
+     "marques": 1.8,
+     "encaisses": 1.5,
+     "tirs_cadres": 5.8,
+     "points_match": 1.8
+    }
+   },
+   "pronostic": {
+    "marche": "X2",
+    "texte": "Liverpool ne perd pas",
+    "confiance": 0.793,
+    "niveau": "solide",
+    "raisons": [
+     "Liverpool a un niveau nettement supérieur sur la durée",
+     "Liverpool marque 1,8 but par match à l’extérieur"
+    ],
+    "risque": "Liverpool encaisse 1,5 but par match à l’extérieur",
+    "cote": 1.18
+   },
+   "marches": [
+    {
+     "marche": "EXT_MARQUE",
+     "texte": "Liverpool marque",
+     "chance": 0.846
+    },
+    {
+     "marche": "X2",
+     "texte": "Liverpool ne perd pas",
+     "chance": 0.808
+    },
+    {
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.769
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.719
+    },
+    {
+     "marche": "U3.5",
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.673
+    },
+    {
+     "marche": "DOM_MARQUE",
+     "texte": "Sunderland marque",
+     "chance": 0.641
+    },
+    {
+     "marche": "2",
+     "texte": "Liverpool gagne",
+     "chance": 0.586
+    },
+    {
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.557
+    },
+    {
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.549
+    },
+    {
+     "marche": "NO_BTTS",
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.443
+    },
+    {
+     "marche": "U2.5",
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.451
+    },
+    {
+     "marche": "1X",
+     "texte": "Sunderland ne perd pas",
+     "chance": 0.414
+    },
+    {
+     "marche": "1",
+     "texte": "Sunderland gagne",
+     "chance": 0.192
+    }
+   ],
+   "forces": {
+    "dom": 0.192,
+    "ext": 0.586,
+    "plus15": 0.769,
+    "plus25": 0.549,
+    "btts": 0.557
+   },
+   "cotes": {
+    "1": 4.7,
+    "N": 4.0,
+    "2": 1.67,
+    "O2.5": 1.69,
+    "U2.5": 2.15
+   }
+  },
+  {
+   "championnat": "Premier League",
+   "div": "E0",
+   "date": "2027-01-05",
+   "coup_d_envoi": "2027-01-05T19:30:00+00:00",
+   "domicile": "Nott'm Forest",
+   "exterieur": "Hull",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "N",
+      "V",
+      "D",
+      "N"
+     ],
+     "marques": 1.1,
+     "encaisses": 1.0,
+     "tirs_cadres": 4.5,
+     "points_match": 1.1
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "V",
+      "D",
+      "N",
+      "D"
+     ],
+     "marques": 1.3,
+     "encaisses": 1.3,
+     "tirs_cadres": 3.7,
+     "points_match": 1.4
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Nott'm Forest ne perd pas",
+    "confiance": 0.791,
+    "niveau": "solide",
+    "raisons": [
+     "L’ensemble des indicateurs va dans ce sens, sans facteur dominant"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.14
+   },
+   "marches": [
+    {
+     "marche": "DOM_MARQUE",
+     "texte": "Nott'm Forest marque",
+     "chance": 0.821
+    },
+    {
+     "marche": "1X",
+     "texte": "Nott'm Forest ne perd pas",
+     "chance": 0.799
+    },
+    {
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.755
+    },
+    {
+     "marche": "U3.5",
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.736
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.695
+    },
+    {
+     "marche": "EXT_MARQUE",
+     "texte": "Hull marque",
+     "chance": 0.644
+    },
+    {
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.529
+    },
+    {
+     "marche": "1",
+     "texte": "Nott'm Forest gagne",
+     "chance": 0.515
+    },
+    {
+     "marche": "U2.5",
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.506
+    },
+    {
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.494
+    },
+    {
+     "marche": "NO_BTTS",
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.471
+    },
+    {
+     "marche": "X2",
+     "texte": "Hull ne perd pas",
+     "chance": 0.485
+    },
+    {
+     "marche": "2",
+     "texte": "Hull gagne",
+     "chance": 0.201
+    }
+   ],
+   "forces": {
+    "dom": 0.515,
+    "ext": 0.201,
+    "plus15": 0.755,
+    "plus25": 0.494,
+    "btts": 0.529
+   },
+   "cotes": {
+    "1": 1.57,
+    "N": 4.1,
+    "2": 5.75,
+    "O2.5": 1.83,
+    "U2.5": 1.91
+   }
+  },
+  {
    "championnat": "Ligue 2",
    "div": "F2",
    "date": "2027-01-02",
@@ -2793,8 +3451,8 @@
     "1": 5.0,
     "N": 4.1,
     "2": 1.67,
-    "O2.5": 1.8,
-    "U2.5": 2.0
+    "O2.5": 1.83,
+    "U2.5": 1.91
    }
   },
   {
@@ -2922,6 +3580,135 @@
     "1": 1.17,
     "N": 8.0,
     "2": 14.0
+   }
+  },
+  {
+   "championnat": "Premier League",
+   "div": "E0",
+   "date": "2027-01-05",
+   "coup_d_envoi": "2027-01-05T19:30:00+00:00",
+   "domicile": "Brighton",
+   "exterieur": "Bournemouth",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "N"
+     ],
+     "marques": 2.1,
+     "encaisses": 0.8,
+     "tirs_cadres": 5.5,
+     "points_match": 1.9
+    },
+    "exterieur": {
+     "forme": [
+      "D",
+      "D",
+      "N",
+      "D",
+      "V"
+     ],
+     "marques": 1.5,
+     "encaisses": 1.6,
+     "tirs_cadres": 5.1,
+     "points_match": 1.4
+    }
+   },
+   "pronostic": {
+    "marche": "1X",
+    "texte": "Brighton ne perd pas",
+    "confiance": 0.777,
+    "niveau": "solide",
+    "raisons": [
+     "Brighton a un niveau supérieur sur la durée",
+     "Brighton prend 2,2 points par match sur les 5 derniers"
+    ],
+    "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+    "cote": 1.22
+   },
+   "marches": [
+    {
+     "marche": "DOM_MARQUE",
+     "texte": "Brighton marque",
+     "chance": 0.836
+    },
+    {
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.804
+    },
+    {
+     "marche": "1X",
+     "texte": "Brighton ne perd pas",
+     "chance": 0.785
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.742
+    },
+    {
+     "marche": "U3.5",
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.669
+    },
+    {
+     "marche": "EXT_MARQUE",
+     "texte": "Bournemouth marque",
+     "chance": 0.67
+    },
+    {
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.555
+    },
+    {
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.542
+    },
+    {
+     "marche": "1",
+     "texte": "Brighton gagne",
+     "chance": 0.518
+    },
+    {
+     "marche": "X2",
+     "texte": "Bournemouth ne perd pas",
+     "chance": 0.482
+    },
+    {
+     "marche": "NO_BTTS",
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.458
+    },
+    {
+     "marche": "U2.5",
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.445
+    },
+    {
+     "marche": "2",
+     "texte": "Bournemouth gagne",
+     "chance": 0.215
+    }
+   ],
+   "forces": {
+    "dom": 0.518,
+    "ext": 0.215,
+    "plus15": 0.804,
+    "plus25": 0.555,
+    "btts": 0.542
+   },
+   "cotes": {
+    "1": 1.71,
+    "N": 4.2,
+    "2": 4.3,
+    "O2.5": 1.62,
+    "U2.5": 2.25
    }
   },
   {
@@ -3429,10 +4216,10 @@
     "btts": 0.547
    },
    "cotes": {
-    "1": 4.4,
-    "N": 3.65,
+    "1": 4.2,
+    "N": 3.7,
     "2": 1.74,
-    "O2.5": 1.77,
+    "O2.5": 1.74,
     "U2.5": 2.05
    }
   },
@@ -4694,7 +5481,7 @@
     "N": 3.75,
     "2": 4.7,
     "O2.5": 2.0,
-    "U2.5": 1.77
+    "U2.5": 1.8
    }
   },
   {
@@ -4811,8 +5598,8 @@
     "1": 2.35,
     "N": 3.5,
     "2": 2.95,
-    "O2.5": 1.87,
-    "U2.5": 1.91
+    "O2.5": 1.91,
+    "U2.5": 1.87
    }
   },
   {
@@ -6954,7 +7741,7 @@
     "1": 1.87,
     "N": 3.6,
     "2": 4.2,
-    "O2.5": 1.95,
+    "O2.5": 2.0,
     "U2.5": 1.83
    }
   },
@@ -11450,6 +12237,242 @@
     "2": 3.2,
     "O2.5": 1.8,
     "U2.5": 1.87
+   }
+  },
+  {
+   "championnat": "Serie A",
+   "div": "I1",
+   "date": "2027-01-05",
+   "coup_d_envoi": "2027-01-05T17:30:00+00:00",
+   "domicile": "Genoa",
+   "exterieur": "Monza",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "V",
+      "D",
+      "N",
+      "D",
+      "D"
+     ],
+     "marques": 1.2,
+     "encaisses": 1.5,
+     "tirs_cadres": 3.2,
+     "points_match": 1.1
+    },
+    "exterieur": {
+     "forme": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "V"
+     ],
+     "marques": 1.4,
+     "encaisses": 1.9,
+     "tirs_cadres": 4.8,
+     "points_match": 1.2
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "marche": "EXT_MARQUE",
+     "texte": "Monza marque",
+     "chance": 0.737
+    },
+    {
+     "marche": "U3.5",
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.731
+    },
+    {
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.73
+    },
+    {
+     "marche": "DOM_MARQUE",
+     "texte": "Genoa marque",
+     "chance": 0.706
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.695
+    },
+    {
+     "marche": "X2",
+     "texte": "Monza ne perd pas",
+     "chance": 0.667
+    },
+    {
+     "marche": "1X",
+     "texte": "Genoa ne perd pas",
+     "chance": 0.636
+    },
+    {
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.522
+    },
+    {
+     "marche": "U2.5",
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.507
+    },
+    {
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.493
+    },
+    {
+     "marche": "NO_BTTS",
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.478
+    },
+    {
+     "marche": "2",
+     "texte": "Monza gagne",
+     "chance": 0.364
+    },
+    {
+     "marche": "1",
+     "texte": "Genoa gagne",
+     "chance": 0.333
+    }
+   ],
+   "forces": {
+    "dom": 0.333,
+    "ext": 0.364,
+    "plus15": 0.73,
+    "plus25": 0.493,
+    "btts": 0.522
+   },
+   "cotes": {
+    "1": 2.3,
+    "N": 3.15,
+    "2": 2.9,
+    "O2.5": 2.05,
+    "U2.5": 1.71
+   }
+  },
+  {
+   "championnat": "Premier League",
+   "div": "E0",
+   "date": "2027-01-05",
+   "coup_d_envoi": "2027-01-05T19:30:00+00:00",
+   "domicile": "Everton",
+   "exterieur": "Aston Villa",
+   "equipes": {
+    "domicile": {
+     "forme": [
+      "N",
+      "D",
+      "D",
+      "D",
+      "N"
+     ],
+     "marques": 1.3,
+     "encaisses": 1.3,
+     "tirs_cadres": 4.0,
+     "points_match": 1.1
+    },
+    "exterieur": {
+     "forme": [
+      "N",
+      "V",
+      "V",
+      "V",
+      "D"
+     ],
+     "marques": 1.8,
+     "encaisses": 1.4,
+     "tirs_cadres": 5.1,
+     "points_match": 1.6
+    }
+   },
+   "pronostic": null,
+   "marches": [
+    {
+     "marche": "EXT_MARQUE",
+     "texte": "Aston Villa marque",
+     "chance": 0.815
+    },
+    {
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.793
+    },
+    {
+     "marche": "DOM_MARQUE",
+     "texte": "Everton marque",
+     "chance": 0.735
+    },
+    {
+     "marche": "MT_O0.5",
+     "texte": "Au moins 1 but en 1re mi-temps",
+     "chance": 0.731
+    },
+    {
+     "marche": "X2",
+     "texte": "Aston Villa ne perd pas",
+     "chance": 0.711
+    },
+    {
+     "marche": "U3.5",
+     "texte": "Moins de 3,5 buts",
+     "chance": 0.688
+    },
+    {
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.595
+    },
+    {
+     "marche": "1X",
+     "texte": "Everton ne perd pas",
+     "chance": 0.565
+    },
+    {
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.563
+    },
+    {
+     "marche": "U2.5",
+     "texte": "Moins de 2,5 buts",
+     "chance": 0.437
+    },
+    {
+     "marche": "2",
+     "texte": "Aston Villa gagne",
+     "chance": 0.435
+    },
+    {
+     "marche": "NO_BTTS",
+     "texte": "Une équipe ne marque pas",
+     "chance": 0.405
+    },
+    {
+     "marche": "1",
+     "texte": "Everton gagne",
+     "chance": 0.289
+    }
+   ],
+   "forces": {
+    "dom": 0.289,
+    "ext": 0.435,
+    "plus15": 0.793,
+    "plus25": 0.563,
+    "btts": 0.595
+   },
+   "cotes": {
+    "1": 2.8,
+    "N": 3.5,
+    "2": 2.4,
+    "O2.5": 1.74,
+    "U2.5": 2.05
    }
   }
  ]

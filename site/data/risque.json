@@ -319,6 +319,86 @@
      "juste": null
     }
    ]
+  },
+  {
+   "date": "2027-01-03",
+   "genre": "melange",
+   "cote": 2.03,
+   "chance": 0.457,
+   "publie_le": "2027-01-01",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2027-01-03",
+     "div": "F1",
+     "championnat": "Ligue 1",
+     "domicile": "Lille",
+     "exterieur": "Strasbourg",
+     "coup_d_envoi": "2027-01-03T16:15:00+00:00",
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.766,
+     "cote": 1.26,
+     "estimee": true,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2027-01-03",
+     "div": "SP1",
+     "championnat": "La Liga",
+     "domicile": "Villarreal",
+     "exterieur": "Sevilla",
+     "coup_d_envoi": "2027-01-03T13:00:00+00:00",
+     "marche": "O2.5",
+     "texte": "Plus de 2,5 buts",
+     "chance": 0.597,
+     "cote": 1.61,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "genre": "vainqueurs",
+   "cote": 2.26,
+   "chance": 0.41,
+   "publie_le": "2027-01-01",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2027-01-03",
+     "div": "F1",
+     "championnat": "Ligue 1",
+     "domicile": "Paris FC",
+     "exterieur": "Le Havre",
+     "coup_d_envoi": "2027-01-03T16:15:00+00:00",
+     "marche": "1",
+     "texte": "Paris FC gagne",
+     "chance": 0.673,
+     "cote": 1.34,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2027-01-03",
+     "div": "E0",
+     "championnat": "Premier League",
+     "domicile": "Man City",
+     "exterieur": "Tottenham",
+     "coup_d_envoi": "2027-01-03T16:30:00+00:00",
+     "marche": "1",
+     "texte": "Man City gagne",
+     "chance": 0.609,
+     "cote": 1.69,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
   }
  ],
  "test": {
