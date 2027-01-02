@@ -260,8 +260,8 @@
      "chance": 0.742,
      "cote": 1.33,
      "estimee": true,
-     "score": null,
-     "juste": null
+     "score": "3-1",
+     "juste": true
     },
     {
      "date": "2027-01-01",
@@ -394,6 +394,86 @@
      "texte": "Man City gagne",
      "chance": 0.609,
      "cote": 1.69,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "genre": "melange",
+   "cote": 2.19,
+   "chance": 0.409,
+   "publie_le": "2027-01-02",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2027-01-04",
+     "div": "SP2",
+     "championnat": "La Liga 2",
+     "domicile": "Eldense",
+     "exterieur": "Ceuta",
+     "coup_d_envoi": "2027-01-04T20:00:00+00:00",
+     "marche": "O1.5",
+     "texte": "Plus de 1,5 but",
+     "chance": 0.762,
+     "cote": 1.25,
+     "estimee": true,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2027-01-04",
+     "div": "P1",
+     "championnat": "Primeira Liga",
+     "domicile": "Estoril",
+     "exterieur": "Maritimo",
+     "coup_d_envoi": "2027-01-04T20:15:00+00:00",
+     "marche": "BTTS",
+     "texte": "Les deux équipes marquent",
+     "chance": 0.537,
+     "cote": 1.75,
+     "estimee": true,
+     "score": null,
+     "juste": null
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "genre": "vainqueurs",
+   "cote": 2.87,
+   "chance": 0.307,
+   "publie_le": "2027-01-02",
+   "juste": null,
+   "paris": [
+    {
+     "date": "2027-01-04",
+     "div": "F2",
+     "championnat": "Ligue 2",
+     "domicile": "Reims",
+     "exterieur": "Laval",
+     "coup_d_envoi": "2027-01-04T19:45:00+00:00",
+     "marche": "1",
+     "texte": "Reims gagne",
+     "chance": 0.559,
+     "cote": 1.72,
+     "estimee": false,
+     "score": null,
+     "juste": null
+    },
+    {
+     "date": "2027-01-04",
+     "div": "SP1",
+     "championnat": "La Liga",
+     "domicile": "Betis",
+     "exterieur": "Alaves",
+     "coup_d_envoi": "2027-01-04T20:00:00+00:00",
+     "marche": "1",
+     "texte": "Betis gagne",
+     "chance": 0.55,
+     "cote": 1.67,
      "estimee": false,
      "score": null,
      "juste": null

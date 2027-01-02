@@ -951,8 +951,8 @@
   ],
   "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
   "publie_le": "2026-12-28",
-  "score": null,
-  "juste": null,
+  "score": "3-1",
+  "juste": true,
   "cote": 1.21
  },
  {
@@ -1770,5 +1770,105 @@
   "score": null,
   "juste": null,
   "cote": 1.22
+ },
+ {
+  "date": "2027-01-06",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Juventus",
+  "exterieur": "Torino",
+  "marche": "1X",
+  "texte": "Juventus ne perd pas",
+  "confiance": 0.872,
+  "niveau": "sûr",
+  "raisons": [
+   "Juventus a un niveau nettement supérieur sur la durée",
+   "Torino encaisse 1,6 but par match à l’extérieur"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2027-01-02",
+  "score": null,
+  "juste": null,
+  "cote": 1.08
+ },
+ {
+  "date": "2027-01-06",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Crystal Palace",
+  "exterieur": "Chelsea",
+  "marche": "X2",
+  "texte": "Chelsea ne perd pas",
+  "confiance": 0.803,
+  "niveau": "sûr",
+  "raisons": [
+   "Chelsea a un niveau nettement supérieur sur la durée",
+   "Chelsea prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Chelsea encaisse 1,6 but par match à l’extérieur",
+  "publie_le": "2027-01-02",
+  "score": null,
+  "juste": null,
+  "cote": 1.22
+ },
+ {
+  "date": "2027-01-06",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Fulham",
+  "exterieur": "Tottenham",
+  "marche": "U3.5",
+  "texte": "Moins de 3,5 buts",
+  "confiance": 0.737,
+  "niveau": "solide",
+  "raisons": [
+   "Leurs matchs récents donnent 2,4 buts en moyenne",
+   "30 % de leurs 10 derniers matchs ont dépassé 2,5 buts"
+  ],
+  "risque": "Un but très tôt peut changer tout le match",
+  "publie_le": "2027-01-02",
+  "score": null,
+  "juste": null,
+  "cote": null
+ },
+ {
+  "date": "2027-01-06",
+  "championnat": "Serie A",
+  "div": "I1",
+  "domicile": "Atalanta",
+  "exterieur": "Como",
+  "marche": "X2",
+  "texte": "Como ne perd pas",
+  "confiance": 0.713,
+  "niveau": "solide",
+  "raisons": [
+   "Como a un niveau supérieur sur la durée",
+   "Como prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Atalanta est en forme : 1,8 point par match sur les 5 derniers",
+  "publie_le": "2027-01-02",
+  "score": null,
+  "juste": null,
+  "cote": 1.31
+ },
+ {
+  "date": "2027-01-05",
+  "championnat": "Premier League",
+  "div": "E0",
+  "domicile": "Everton",
+  "exterieur": "Aston Villa",
+  "marche": "X2",
+  "texte": "Aston Villa ne perd pas",
+  "confiance": 0.711,
+  "niveau": "solide",
+  "raisons": [
+   "Aston Villa a un niveau supérieur sur la durée",
+   "Aston Villa prend 2,0 points par match sur les 5 derniers"
+  ],
+  "risque": "Rien de net dans les chiffres. Restent les absences, que l’IA ne connaît pas",
+  "publie_le": "2027-01-02",
+  "score": null,
+  "juste": null,
+  "cote": 1.38
  }
 ]
